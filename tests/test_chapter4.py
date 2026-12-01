@@ -181,6 +181,39 @@ class StudyTests(unittest.TestCase):
         self.assertNotIn('nvidia_smi', manifests[0]['deviations']['hardware'])
         self.assertEqual(manifests[0]['deviations']['hardware']['gpus'], ['Quadro RTX 8000, 610.57.04'])
 
+    def test_reproduction_writes_original_logs_into_its_own_folder(self):
+        weights = [n for n in self.study.protocol['hashes'] if n.endswith('model.safetensors')]
+        if not all((chapter4.ROOT / n).is_file() for n in weights):
+            self.skipTest('needs the encoder weights present to reach the reproduction record')
+        written = []
+        ns = {'hardware_snapshot': dict, 'append_jsonl': lambda path, row: written.append(Path(path))}
+        folder = chapter4.ROOT / 'runs' / self.study.reproduction_phase
+        created = [p for p in (chapter4.ROOT / 'runs/reproduction', folder) if not p.exists()]
+        self.addCleanup(lambda: created and shutil.rmtree(created[0], ignore_errors=True))
+        with tempfile.NamedTemporaryFile() as binary, patch.dict(os.environ, {'LLAMA_SERVER': binary.name}), \
+                patch.object(chapter4.syn, 'verify_or_save_manifest'), \
+                patch.object(chapter4, 'gpu_inventory', return_value=[]):
+            self.study._prepare_log = ''
+            self.study._reproduction_context(ns, self.study.protocol, 'fixture', [])
+        ns['append_jsonl'](chapter4.ROOT / 'runs/cache/events.jsonl', {})
+        ns['append_jsonl'](folder / 'journal.jsonl', {})
+        self.assertEqual(written[0], (folder / 'redirected/cache/events.jsonl').resolve())
+        self.assertEqual(written[1], (folder / 'journal.jsonl').resolve())
+
+    def test_unusable_llama_server_override_is_dropped(self):
+        with patch.dict(os.environ, {'LLAMA_SERVER': 'llama-server-that-does-not-exist'}), \
+                patch.object(chapter4, 'say'):
+            chapter4.check_llama_server_override()
+            self.assertNotIn('LLAMA_SERVER', os.environ)
+        with tempfile.NamedTemporaryFile() as binary, patch.dict(os.environ, {'LLAMA_SERVER': binary.name}), \
+                patch.object(chapter4, 'say'):
+            chapter4.check_llama_server_override()
+            self.assertEqual(os.environ['LLAMA_SERVER'], binary.name)
+
+    def test_env_example_sets_no_llama_server(self):
+        lines = (chapter4.ROOT / '.env.example').read_text().splitlines()
+        self.assertFalse([line for line in lines if line.startswith(('LLAMA_SERVER', 'HF_TOKEN'))])
+
     def test_package_comparison_reads_local_builds(self):
         packages = chapter4.installed_packages('Babel==2.11.0\nnumpy @ file:///croot/numpy_1/work\n# note\n')
         self.assertEqual(packages, {'babel': '2.11.0', 'numpy': 'local build'})

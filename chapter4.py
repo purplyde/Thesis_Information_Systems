@@ -78,6 +78,24 @@ def installed_packages(freeze_text):
     return packages
 
 
+def check_llama_server_override():
+    """Drop a LLAMA_SERVER value that names no existing program; warn about a valid one.
+
+    The frozen code loads .env, so a value copied from an old .env.example would otherwise skip the
+    llama.cpp build and break every local run.
+    """
+    override = os.environ.get('LLAMA_SERVER')
+    if override is None:
+        return
+    if not (Path(override).is_file() or shutil.which(override)):
+        say(f'Ignoring LLAMA_SERVER={override!r}: no such program. Using the llama.cpp builds in .runtime/ '
+            'instead (built on first use).')
+        del os.environ['LLAMA_SERVER']
+    else:
+        say(f'Using LLAMA_SERVER={override} for every local model, including GPT-OSS, which needs the '
+            'patched build. Unset it to use the two builds in .runtime/.')
+
+
 def gpu_inventory():
     """GPU names and driver versions; stable between sessions, unlike the full nvidia-smi output."""
     try:
@@ -207,6 +225,7 @@ class Study:
         buffer = io.StringIO()
         capture = contextlib.redirect_stdout(buffer)
         ns, protocol, changes = frozen_source.load(self.root, stage='prepare', capture=capture)
+        check_llama_server_override()
         # The tracked runs/notebook_logs/frozen_prepare.log belongs to the original run. A reproduction
         # writes its own copy into its reproduction folder instead.
         self._prepare_log = buffer.getvalue()
@@ -276,8 +295,20 @@ class Study:
         actual_binary = frozen_source.sha(binary) if binary.is_file() else None
         current = installed_packages(subprocess.check_output([sys.executable, '-m', 'pip', 'freeze'], text=True))
         frozen = installed_packages(protocol['environment'])
-        packages = {k: {'frozen': frozen.get(k), 'here': current.get(k)}
-                    for k in sorted(set(frozen) | set(current)) if frozen.get(k) != current.get(k)}
+        # Most frozen packages are local Conda builds without a version number in pip freeze. The
+        # frozen inventory config/requirements.server.txt (part of the protocol fingerprint) has their
+        # versions, so they are compared too. Any left without a version are counted, not listed.
+        inventory = installed_packages((root / 'config/requirements.server.txt').read_text())
+        for name, version in frozen.items():
+            if version == 'local build' and name in inventory:
+                frozen[name] = inventory[name]
+        unversioned = sorted(k for k in frozen if frozen[k] == 'local build' and k in current)
+        packages = {
+            'different_versions': {k: {'frozen': frozen[k], 'here': current[k]} for k in sorted(frozen)
+                                   if k in current and frozen[k] != 'local build' and frozen[k] != current[k]},
+            'only_in_frozen': {k: frozen[k] for k in sorted(frozen) if k not in current},
+            'only_here': {k: current[k] for k in sorted(current) if k not in frozen},
+            'frozen_local_builds_present_without_version_check': len(unversioned)}
         # The manifest must stay identical between sessions so an interrupted run can resume. Changing
         # telemetry (nvidia-smi readings) and the session's own details go to sessions.jsonl instead.
         hardware = ns['hardware_snapshot']()
@@ -300,6 +331,19 @@ class Study:
         }
         folder = root / 'runs' / self.reproduction_phase
         syn.verify_or_save_manifest(folder / 'manifest.json', manifest)
+        # The frozen code appends logs such as runs/cache/events.jsonl to the original run's records.
+        # In a reproduction those lines go to the same relative path inside the reproduction folder.
+        original_append = ns['append_jsonl']
+        runs = (root / 'runs').resolve()
+
+        def append_jsonl(path, row):
+            target = Path(path).resolve()
+            if target.is_relative_to(runs) and not target.is_relative_to(folder.resolve()):
+                target = folder / 'redirected' / target.relative_to(runs)
+            return original_append(target, row)
+
+        ns['append_jsonl'] = append_jsonl
+        folder.mkdir(parents=True, exist_ok=True)
         with (folder / 'sessions.jsonl').open('a') as stream:
             stream.write(json.dumps({'started_at': now(), 'hardware_snapshot': hardware,
                                      'built_this_session': source_builds}) + '\n')
