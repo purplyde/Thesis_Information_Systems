@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-02T01:29:47.178102+00:00",
+  "extension_id": "banking77_main_v1_synthetic_banking_oos_v4",
+  "runner_sha256": "5194d439d47d9139243427bdf7207b1f6befa0bbc52cb5d7dc8e4cba28dfa924",
+  "profiles": 36,
+  "manifests": {
+    "local": "9e357d6ac085ea4a6f6a921265c6f21db5c44ee95b2be370aff06cb7e36ef9b3",
+    "terra_low": "9fa7ff7a21328886af794df9ad404cbdc47899eb3c569a5092875b7a865ab3ef",
+    "terra_high": "f33106219fe11c0ba77f723a2b8e61636190677f2a3c713f410cbdedf756f357"
+  },
+  "definition": "oos_recall = valid None_of_the_above answers / all 98 cases, invalid responses counted as failures; 95% exact Clopper-Pearson intervals as in the frozen analysis. The frozen banking-OOS columns use the same profile on the 24 frozen test cases; the two sets are not pooled."
+}

@@ -1,0 +1,46 @@
+\begin{tabular}{lllrrrrrrrrr}
+\toprule
+a & b & domain & n & difference\_pp & ci\_low\_pp & ci\_high\_pp & only\_a\_reject & only\_b\_reject & all\_concordant & exploratory & sparse\_banking \\
+\midrule
+llama32:zs\_enforced & encoder\_42:encoder & pooled & 987 & -45.0861 & -48.3283 & -41.7427 & 14 & 459 & False & False & False \\
+llama32:zs\_enforced & encoder\_42:encoder & banking & 24 & -70.8333 & -87.5000 & -54.1667 & 0 & 17 & False & True & True \\
+llama32:zs\_enforced & encoder\_42:encoder & unrelated & 955 & -44.1885 & -47.5419 & -40.8377 & 14 & 436 & False & True & False \\
+llama32:zs\_enforced & encoder\_42:encoder & uncertain & 8 & -75.0000 & -100.0000 & -37.5000 & 0 & 6 & False & True & False \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & pooled & 987 & 6.4843 & 5.0659 & 8.0041 & 64 & 0 & False & False & False \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & banking & 24 & 4.1667 & 0.0000 & 12.5000 & 1 & 0 & False & True & True \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & unrelated & 955 & 6.5969 & 5.1309 & 8.1675 & 63 & 0 & False & True & False \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & pooled & 987 & 94.2249 & 92.9078 & 95.5420 & 930 & 0 & False & False & False \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & banking & 24 & 41.6667 & 20.8333 & 62.5000 & 10 & 0 & False & True & True \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & unrelated & 955 & 95.6021 & 94.2408 & 96.8586 & 913 & 0 & False & True & False \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & uncertain & 8 & 87.5000 & 62.5000 & 100.0000 & 7 & 0 & False & True & False \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & pooled & 987 & 99.6960 & 99.2908 & 100.0000 & 984 & 0 & False & False & False \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & banking & 24 & 95.8333 & 87.5000 & 100.0000 & 23 & 0 & False & True & True \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & unrelated & 955 & 99.7906 & 99.4764 & 100.0000 & 953 & 0 & False & True & False \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & uncertain & 8 & 100.0000 & 100.0000 & 100.0000 & 8 & 0 & False & True & False \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & pooled & 987 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & False & False \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & banking & 24 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & True \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & unrelated & 955 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & pooled & 987 & 0.5066 & 0.1013 & 1.0132 & 5 & 0 & False & False & False \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & banking & 24 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & True \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & unrelated & 955 & 0.5236 & 0.1047 & 1.0471 & 5 & 0 & False & True & False \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+muse:zs\_enforced & muse:zs\_prompt\_only & pooled & 987 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & False & False \\
+muse:zs\_enforced & muse:zs\_prompt\_only & banking & 24 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & True \\
+muse:zs\_enforced & muse:zs\_prompt\_only & unrelated & 955 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+muse:zs\_enforced & muse:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & pooled & 987 & 1.4184 & 0.7092 & 2.2290 & 14 & 0 & False & False & False \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & banking & 24 & 8.3333 & 0.0000 & 20.8333 & 2 & 0 & False & True & True \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & unrelated & 955 & 1.2565 & 0.6283 & 1.9895 & 12 & 0 & False & True & False \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+scout:zs\_enforced & scout:zs\_prompt\_only & pooled & 987 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & False & False \\
+scout:zs\_enforced & scout:zs\_prompt\_only & banking & 24 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & True \\
+scout:zs\_enforced & scout:zs\_prompt\_only & unrelated & 955 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+scout:zs\_enforced & scout:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & pooled & 987 & 0.0000 & -0.4053 & 0.4053 & 2 & 2 & False & False & False \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & banking & 24 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & True \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & unrelated & 955 & 0.0000 & -0.4188 & 0.4188 & 2 & 2 & False & True & False \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & uncertain & 8 & 0.0000 & 0.0000 & 0.0000 & 0 & 0 & True & True & False \\
+\bottomrule
+\end{tabular}

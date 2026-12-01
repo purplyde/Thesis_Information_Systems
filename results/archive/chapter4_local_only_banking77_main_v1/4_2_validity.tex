@@ -1,0 +1,66 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+profile & scope & n & valid\_n & valid\_rate & json\_parse\_n & schema\_compliant\_payload\_n & valid\_correct\_n \\
+\midrule
+llama32:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 1713 \\
+llama32:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 483 \\
+llama32:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 1970 \\
+llama32:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 465 \\
+llama32:zs\_prompt\_only & in & 3080 & 2270 & 0.7370 & 2441 & 2270 & 1242 \\
+llama32:zs\_prompt\_only & oos & 987 & 811 & 0.8217 & 940 & 811 & 419 \\
+ministral3:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2371 \\
+ministral3:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 930 \\
+ministral3:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2406 \\
+ministral3:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 969 \\
+ministral3:zs\_prompt\_only & in & 3080 & 36 & 0.0117 & 36 & 36 & 20 \\
+ministral3:zs\_prompt\_only & oos & 987 & 1 & 0.0010 & 1 & 1 & 0 \\
+phi4:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2243 \\
+phi4:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 984 \\
+phi4:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2247 \\
+phi4:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 984 \\
+phi4:zs\_prompt\_only & in & 3080 & 0 & 0.0000 & 0 & 0 & 0 \\
+phi4:zs\_prompt\_only & oos & 987 & 0 & 0.0000 & 0 & 0 & 0 \\
+magistral:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2397 \\
+magistral:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 982 \\
+magistral:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2463 \\
+magistral:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 981 \\
+magistral:zs\_prompt\_only & in & 3080 & 3040 & 0.9870 & 3078 & 3040 & 2371 \\
+magistral:zs\_prompt\_only & oos & 987 & 987 & 1.0000 & 987 & 987 & 982 \\
+qwen38:zs\_enforced & in & 3080 & 3072 & 0.9974 & 3072 & 3072 & 2579 \\
+qwen38:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 976 \\
+qwen38:five\_enforced & in & 3080 & 2742 & 0.8903 & 2742 & 2742 & 2321 \\
+qwen38:five\_enforced & oos & 987 & 975 & 0.9878 & 975 & 975 & 966 \\
+qwen38:zs\_prompt\_only & in & 3080 & 3072 & 0.9974 & 3073 & 3072 & 2579 \\
+qwen38:zs\_prompt\_only & oos & 987 & 982 & 0.9949 & 982 & 982 & 971 \\
+muse:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2414 \\
+muse:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 985 \\
+muse:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2525 \\
+muse:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 984 \\
+muse:zs\_prompt\_only & in & 3080 & 3074 & 0.9981 & 3080 & 3074 & 2409 \\
+muse:zs\_prompt\_only & oos & 987 & 987 & 1.0000 & 987 & 987 & 985 \\
+exaone4:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2305 \\
+exaone4:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 980 \\
+exaone4:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2320 \\
+exaone4:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 983 \\
+exaone4:zs\_prompt\_only & in & 3080 & 1554 & 0.5045 & 1578 & 1554 & 1218 \\
+exaone4:zs\_prompt\_only & oos & 987 & 970 & 0.9828 & 970 & 970 & 966 \\
+scout:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2400 \\
+scout:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 977 \\
+scout:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2380 \\
+scout:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 977 \\
+scout:zs\_prompt\_only & in & 3080 & 3040 & 0.9870 & 3080 & 3040 & 2378 \\
+scout:zs\_prompt\_only & oos & 987 & 987 & 1.0000 & 987 & 987 & 977 \\
+gptoss:zs\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2656 \\
+gptoss:zs\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 977 \\
+gptoss:five\_enforced & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2666 \\
+gptoss:five\_enforced & oos & 987 & 987 & 1.0000 & 987 & 987 & 967 \\
+gptoss:zs\_prompt\_only & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2670 \\
+gptoss:zs\_prompt\_only & oos & 987 & 987 & 1.0000 & 987 & 987 & 977 \\
+encoder\_13:encoder & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2788 \\
+encoder\_13:encoder & oos & 987 & 987 & 1.0000 & 987 & 987 & 895 \\
+encoder\_42:encoder & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2816 \\
+encoder\_42:encoder & oos & 987 & 987 & 1.0000 & 987 & 987 & 928 \\
+encoder\_2026:encoder & in & 3080 & 3080 & 1.0000 & 3080 & 3080 & 2814 \\
+encoder\_2026:encoder & oos & 987 & 987 & 1.0000 & 987 & 987 & 924 \\
+\bottomrule
+\end{tabular}

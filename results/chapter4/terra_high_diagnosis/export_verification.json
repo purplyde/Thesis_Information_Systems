@@ -1,0 +1,12 @@
+{
+  "high_attempts_verified": 12201,
+  "paired_cases_exported": 12201,
+  "classes_per_condition": 77,
+  "all_error_counts_reconcile": true,
+  "mcnemar_p_values_independently_reproduced": true,
+  "holm_family_size": 3,
+  "high_completion_inventory_files_unchanged": 65,
+  "protected_original_files_unchanged": 297,
+  "original_chapter4_output_checksums_unchanged": 94,
+  "inference_requests_sent": 0
+}

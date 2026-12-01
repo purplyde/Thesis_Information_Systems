@@ -1,0 +1,26 @@
+{
+  "complete_profiles": 33,
+  "recorded_predictions": 134211,
+  "primary_comparisons": 29,
+  "local_numeric_tables_reproduced": [
+    "4_1_in_scope_quality",
+    "4_1_per_class",
+    "4_1_encoder_seed_summary",
+    "4_2_validity",
+    "4_2_failure_categories",
+    "4_3_oos_rejection",
+    "4_4_latency",
+    "4_4_model_loading",
+    "4_4_training_resources",
+    "4_4_encoder_selection",
+    "4_4_documented_development_effort"
+  ],
+  "local_confusion_matrices_unchanged": 30,
+  "terra_profiles_match_full_audit": true,
+  "http_failures_retained": 4,
+  "qualitative_review_fields_preserved": true,
+  "api_cost_ledger_rows": 12321,
+  "retired_sol_pilot_separate": true,
+  "all_costs_complete": false,
+  "unknown_usage_attempts": 4
+}

@@ -1,0 +1,14 @@
+{
+  "tau": 0.7713407278060914,
+  "status": "selected",
+  "in_n": 2001,
+  "oos_n": 100,
+  "annotation_hash": "872d749e18f5bfe0b097196c85c52a5938e0640954f041699f9d5d14906f91ba",
+  "selection": {
+    "learning_rate": 2e-05,
+    "epochs": 4,
+    "revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "tie_rule": "earlier epoch then lower LR",
+    "selection_macro_f1": 0.9328019136637046
+  }
+}

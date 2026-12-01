@@ -1,0 +1,17 @@
+condition,scope,error_category,n,usage_known_n,zero_reported_reasoning_n,reasoning_tokens_median,reasoning_tokens_mean
+zs_enforced,in,correct,2515,2515,1510,0.0,24.29145129224652
+zs_enforced,in,false_rejection,251,251,1,115.0,145.21912350597609
+zs_enforced,in,wrong_supported_intent,314,314,41,59.0,93.51592356687898
+zs_enforced,oos,correct,985,985,897,0.0,1.915736040609137
+zs_enforced,oos,wrong_oos_assignment,2,2,1,30.5,30.5
+five_enforced,in,correct,2530,2530,2189,0.0,9.256521739130434
+five_enforced,in,false_rejection,246,246,12,73.0,97.78861788617886
+five_enforced,in,wrong_supported_intent,304,304,142,21.0,45.30263157894737
+five_enforced,oos,correct,985,985,444,9.0,7.343147208121827
+five_enforced,oos,wrong_oos_assignment,2,2,1,19.5,19.5
+zs_prompt_only,in,correct,2434,2434,1452,0.0,24.940427280197206
+zs_prompt_only,in,false_rejection,346,346,1,107.5,136.38439306358381
+zs_prompt_only,in,technical_failure,1,0,0,,
+zs_prompt_only,in,wrong_supported_intent,299,299,42,57.0,91.32441471571906
+zs_prompt_only,oos,correct,986,986,844,0.0,3.2484787018255576
+zs_prompt_only,oos,wrong_oos_assignment,1,1,1,0.0,0.0

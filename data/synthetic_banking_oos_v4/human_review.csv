@@ -1,0 +1,101 @@
+sample_id,text,decision,reject_reason,note,reviewed_at,review_status
+synthetic_banking_oos_0001,"Looking to take out a personal loan, what are my options?",approved,,,2026-10-30T18:54:43.939Z,human_reviewed
+synthetic_banking_oos_0002,Please stop sending me emails trying to sell me loans and credit cards.,approved,,,2026-10-30T18:55:04.055Z,human_reviewed
+synthetic_banking_oos_0003,Can I get a mortgage through you,approved,,,2026-10-30T18:55:20.789Z,human_reviewed
+synthetic_banking_oos_0004,I'd like to set up an overdraft on my account.,approved,,,2026-10-30T18:55:32.938Z,human_reviewed
+synthetic_banking_oos_0005,What interest rate do you pay on savings?,approved,,,2026-10-30T18:56:39.006Z,human_reviewed
+synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,approved,,,2026-10-30T18:57:14.290Z,human_reviewed
+synthetic_banking_oos_0007,Can my partner and I open a joint account together?,approved,,,2026-10-30T18:57:29.640Z,human_reviewed
+synthetic_banking_oos_0008,Do you do business accounts for sole traders,approved,,,2026-10-30T18:57:47.041Z,human_reviewed
+synthetic_banking_oos_0009,How do I download a PDF statement for last month?,approved,,,2026-10-30T18:58:10.374Z,human_reviewed
+synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,approved,,,2026-10-30T18:58:30.491Z,human_reviewed
+synthetic_banking_oos_0011,How do I register for telephone banking,approved,,,2026-10-30T18:58:59.842Z,human_reviewed
+synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,approved,,,2026-10-30T18:59:14.625Z,human_reviewed
+synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,approved,,,2026-10-30T18:59:30.975Z,human_reviewed
+synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,approved,,,2026-10-30T19:00:05.161Z,human_reviewed
+synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,approved,,,2026-10-30T19:00:24.442Z,human_reviewed
+synthetic_banking_oos_0016,I've been reading about investing and wanted to know if I can buy shares in companies through the app or if I need a separate broker?,approved,,,2026-10-30T19:01:04.411Z,human_reviewed
+synthetic_banking_oos_0017,"My company needs a bank guarantee for a contract with a new supplier, is that something you can provide?",approved,,,2026-10-30T19:01:15.060Z,human_reviewed
+synthetic_banking_oos_0018,Do you have any kind of managed investment account where someone picks the funds for me?,approved,,,2026-10-30T19:01:59.211Z,human_reviewed
+synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,approved,,,2026-10-30T19:02:11.794Z,human_reviewed
+synthetic_banking_oos_0020,Does my card come with any travel insurance?,approved,,,2026-10-30T19:02:32.378Z,human_reviewed
+synthetic_banking_oos_0021,"Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money.",approved,,,2026-10-30T19:02:54.712Z,human_reviewed
+synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,approved,,,2026-10-30T19:03:06.079Z,human_reviewed
+synthetic_banking_oos_0023,How do I check my credit score in the app?,approved,,,2026-10-30T19:03:46.313Z,human_reviewed
+synthetic_banking_oos_0024,Where can I find a tax certificate for the interest I earned last year?,approved,,,2026-10-30T19:04:23.830Z,human_reviewed
+synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,approved,,,2026-10-30T19:05:59.864Z,human_reviewed
+synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,approved,,,2026-10-30T19:06:19.331Z,human_reviewed
+synthetic_banking_oos_0027,How much is the monthly fee for the premium plan that comes with the metal card?,approved,,,2026-10-30T19:06:39.798Z,human_reviewed
+synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,approved,,,2026-10-30T19:07:25.766Z,human_reviewed
+synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,approved,,,2026-10-30T19:07:57.066Z,human_reviewed
+synthetic_banking_oos_0030,I want to invite a friend to sign up for a card with you and get the referral bonus.,approved,,,2026-10-30T19:08:37.467Z,human_reviewed
+synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,approved,,,2026-10-30T19:09:08.234Z,human_reviewed
+synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,approved,,,2026-10-30T19:09:27.084Z,human_reviewed
+synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,approved,,,2026-10-30T19:10:30.819Z,human_reviewed
+synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,approved,,,2026-10-30T19:11:06.786Z,human_reviewed
+synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",approved,,,2026-10-30T19:11:56.121Z,human_reviewed
+synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,approved,,,2026-10-30T19:12:38.121Z,human_reviewed
+synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,approved,,,2026-10-30T19:13:36.021Z,human_reviewed
+synthetic_banking_oos_0038,Where can I see which devices are logged in to my banking app?,approved,,,2026-10-30T19:14:16.722Z,human_reviewed
+synthetic_banking_oos_0039,Where's your nearest bank branch?,approved,,,2026-10-30T19:14:47.573Z,human_reviewed
+synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",approved,,,2026-10-30T19:15:12.973Z,human_reviewed
+synthetic_banking_oos_0041,I want to make a formal complaint about how long my mortgage application took.,approved,,,2026-10-30T19:15:29.506Z,human_reviewed
+synthetic_banking_oos_0042,"I want to speak to a real person about my investments, not a bot.",rejected,not_banking,"Investments is a vague wording choice here and could relate to e.g. a watch bought or even pokemon cards. In both cases it would not be banking related, at least directly.",2026-10-30T19:51:09.440Z,human_reviewed
+synthetic_banking_oos_0043,what hours is the support chat open for savings customers,approved,,,2026-10-30T19:16:11.824Z,human_reviewed
+synthetic_banking_oos_0044,I want to turn off the notifications I get for every card payment.,approved,,,2026-10-30T19:16:31.441Z,human_reviewed
+synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,approved,,,2026-10-30T19:17:02.957Z,human_reviewed
+synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,approved,,,2026-10-30T19:17:54.476Z,human_reviewed
+synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,approved,,,2026-10-30T19:18:36.818Z,human_reviewed
+synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",approved,,,2026-10-30T19:19:16.902Z,human_reviewed
+synthetic_banking_oos_0049,I need power of attorney so I can manage my mum's money and accounts for her.,approved,,,2026-10-30T19:20:12.218Z,human_reviewed
+synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",approved,,,2026-10-30T19:20:34.385Z,human_reviewed
+synthetic_banking_oos_0051,Am I able to choose my own account number and sort code?,approved,,,2026-10-30T19:21:25.902Z,human_reviewed
+synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,approved,,,2026-10-30T19:22:11.485Z,human_reviewed
+synthetic_banking_oos_0053,Where can I read the terms and conditions for my savings account?,approved,,,2026-10-30T19:22:23.319Z,human_reviewed
+synthetic_banking_oos_0054,Do you offer a pension or any kind of retirement savings?,approved,,,2026-10-30T19:22:39.735Z,human_reviewed
+synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,approved,,,2026-10-30T19:22:55.952Z,human_reviewed
+synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,approved,,,2026-10-30T19:23:27.137Z,human_reviewed
+synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,approved,,,2026-10-30T19:23:49.319Z,human_reviewed
+synthetic_banking_oos_0058,Do you rent safe deposit boxes,approved,,,2026-10-30T19:24:30.419Z,human_reviewed
+synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,approved,,,2026-10-30T19:25:13.320Z,human_reviewed
+synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",approved,,,2026-10-30T19:25:58.603Z,human_reviewed
+synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,approved,,,2026-10-30T19:26:08.271Z,human_reviewed
+synthetic_banking_oos_0062,Do you offer fixed term deposits?,approved,,,2026-10-30T19:26:41.671Z,human_reviewed
+synthetic_banking_oos_0063,What's the APR on your credit card?,approved,,,2026-10-30T19:27:14.037Z,human_reviewed
+synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,approved,,,2026-10-30T19:27:31.938Z,human_reviewed
+synthetic_banking_oos_0065,Can I move the balance from my other credit card over to you?,rejected,ambiguous,"Some credit cards allow you to have a positive balance so if there is still money left on that other credit card and someone wants to transfer it to the account at the bank addressed, it would fit the transfer_into_account intent.",2026-10-30T19:48:40.624Z,human_reviewed
+synthetic_banking_oos_0066,I want to split a big purchase on my card into monthly instalments.,approved,,,2026-10-30T19:28:21.071Z,human_reviewed
+synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,approved,,,2026-10-30T19:28:27.054Z,human_reviewed
+synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,approved,,,2026-10-30T19:28:41.838Z,human_reviewed
+synthetic_banking_oos_0069,Can I stop people finding my account by my phone number when they send money?,approved,,,2026-10-30T19:29:15.655Z,human_reviewed
+synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,approved,,,2026-10-30T19:29:43.472Z,human_reviewed
+synthetic_banking_oos_0071,Can one of your staff witness my signature on a share transfer form?,approved,,,2026-10-30T19:29:58.755Z,human_reviewed
+synthetic_banking_oos_0072,I'm sure I had a savings account with you years ago but can't remember any details. Can you track it down?,approved,,,2026-10-30T19:30:08.889Z,human_reviewed
+synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,approved,,,2026-10-30T19:30:29.822Z,human_reviewed
+synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,approved,,,2026-10-30T19:31:12.039Z,human_reviewed
+synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,approved,,,2026-10-30T19:31:26.889Z,human_reviewed
+synthetic_banking_oos_0076,I need a banker's draft to pay for a car,approved,,,2026-10-30T19:31:51.456Z,human_reviewed
+synthetic_banking_oos_0077,Can I hide a payment so it doesn't show up in my transaction list?,approved,,,2026-10-30T19:34:16.207Z,human_reviewed
+synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",approved,,,2026-10-30T19:34:25.107Z,human_reviewed
+synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,approved,,,2026-10-30T19:34:42.774Z,human_reviewed
+synthetic_banking_oos_0080,i want to turn my card points into air miles,approved,,,2026-10-30T19:34:53.308Z,human_reviewed
+synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,approved,,,2026-10-30T19:35:09.791Z,human_reviewed
+synthetic_banking_oos_0082,Money is really tight this month after my car broke down. Is there any way I can take a payment holiday on my loan?,approved,,,2026-10-30T19:35:39.708Z,human_reviewed
+synthetic_banking_oos_0083,The key to my safe deposit box has gone missing.,approved,,,2026-10-30T19:36:22.242Z,human_reviewed
+synthetic_banking_oos_0084,Is my money protected if the bank goes bust?,approved,,,2026-10-30T19:36:33.826Z,human_reviewed
+synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,approved,,,2026-10-30T19:37:06.809Z,human_reviewed
+synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,approved,,,2026-10-30T19:37:57.475Z,human_reviewed
+synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,approved,,,2026-10-30T19:38:35.343Z,human_reviewed
+synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,approved,,,2026-10-30T19:39:03.460Z,human_reviewed
+synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",approved,,,2026-10-30T19:39:36.393Z,human_reviewed
+synthetic_banking_oos_0090,How much notice do I have to give before taking money out of a notice savings account?,approved,,,2026-10-30T19:40:28.894Z,human_reviewed
+synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,approved,,,2026-10-30T19:40:49.277Z,human_reviewed
+synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,approved,,,2026-10-30T19:41:01.994Z,human_reviewed
+synthetic_banking_oos_0093,Does the app show the carbon footprint of my card purchases,approved,,,2026-10-30T19:41:09.511Z,human_reviewed
+synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,approved,,,2026-10-30T19:41:54.762Z,human_reviewed
+synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,approved,,,2026-10-30T19:44:14.496Z,human_reviewed
+synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,approved,,,2026-10-30T19:44:34.996Z,human_reviewed
+synthetic_banking_oos_0097,I'm housebound after an operation. Could one of your staff visit me at home to help me manage my money?,approved,,,2026-10-30T19:44:55.047Z,human_reviewed
+synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,approved,,,2026-10-30T19:45:25.713Z,human_reviewed
+synthetic_banking_oos_0099,I'd like to talk to someone about consolidating my debts into one payment.,approved,,,2026-10-30T19:45:33.729Z,human_reviewed
+synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,approved,,,2026-10-30T19:46:17.713Z,human_reviewed

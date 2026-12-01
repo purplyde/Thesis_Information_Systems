@@ -1,0 +1,9 @@
+at,device_energy_estimate_wh,device_memory_peak_mib,device_power_peak_w,duration_s,job,process_tree_rss_peak_bytes,sample_interval_s,scope
+2026-10-07T22:38:41.336020+00:00,141.19851498058378,56988.0,535.83,1221.140905704815,/home/RDC/akdaghav/CodeMA/runs/training/search_1e-05.json,3645145088,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T22:58:51.472643+00:00,139.10580626530776,56988.0,541.21,1210.130811598152,/home/RDC/akdaghav/CodeMA/runs/training/search_2e-05.json,3619921920,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:15:11.895480+00:00,110.56544020250635,57020.0,525.9,980.0247748659458,/home/RDC/akdaghav/CodeMA/runs/training/seed_13.json,3623198720,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:15:30.156894+00:00,1.667467385130829,50654.0,491.84,18.256668014917523,/home/RDC/akdaghav/CodeMA/runs/training/score_spec_13.json,2631495680,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:31:46.291126+00:00,113.60738711274932,56988.0,545.22,975.7761233430356,/home/RDC/akdaghav/CodeMA/runs/training/seed_42.json,3627188224,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:32:04.552627+00:00,1.795315558071934,50654.0,520.9300000000001,18.256891230819747,/home/RDC/akdaghav/CodeMA/runs/training/score_spec_42.json,2492071936,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:48:09.912458+00:00,111.93097023185221,57028.0,543.1700000000001,965.014802576974,/home/RDC/akdaghav/CodeMA/runs/training/seed_2026.json,3646275584,0.5,process tree RSS; device-wide NVIDIA telemetry
+2026-10-07T23:48:27.922519+00:00,1.8965505692378897,50654.0,509.12,18.005790923023596,/home/RDC/akdaghav/CodeMA/runs/training/score_spec_2026.json,2675535872,0.5,process tree RSS; device-wide NVIDIA telemetry

@@ -1,0 +1,763 @@
+{
+  "study_id": "banking77_main_v1",
+  "llama_server": "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp/build/bin/llama-server",
+  "definitions_reviewed": true,
+  "definition_review_note": "Thesis author approved retaining all 77 current definitions and the recorded Codex review against 385 remaining-training examples. Approval received in this session; no wording changes. Evidence: runs/server_setup/definition_review.md and definition_review.json. No validation/test inputs used in definition review.",
+  "hardware": {
+    "cpu_threads": 8,
+    "allocated_cpu_cores": null,
+    "allocated_ram_gb": null,
+    "gpu_type": "Quadro RTX 8000",
+    "gpu_count": 1,
+    "allocated_vram_gb": null,
+    "scheduler_job_id": "",
+    "contention_notes": "User authorizes both visible GPUs for this experiment. Current GPU0 has about 41 GiB free; GPU1 almost full. Occupying processes belong to other users and will not be stopped. Use GPU0 with 8 CPU threads; no scheduler grant or exclusive CPU/RAM/VRAM reservation inferred. Visible capacity and shared-use permission archived separately; allocation_verified remains false until resource scope is fully documented.",
+    "driver_version": "610.57.04",
+    "allocation_verified": false
+  },
+  "local_models": [
+    {
+      "id": "llama32",
+      "upstream": "meta-llama/Llama-3.2-3B-Instruct",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+        "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+        "files": [
+          "Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; existing file SHA256 matches pinned public repository LFS metadata. General source metadata and embedded tokenizer/chat template archived in runs/server_setup/gguf_metadata.json. Observed upstream revision does not independently prove converter lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "chat_template_revision": "embedded GGUF at 5ab33fa94d1d04e903623ae72c95d1696f09f9e8; backend 7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "Llama-3.2-3B-Instruct-Q4_K_M.gguf": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+      },
+      "artifact_local_paths": {
+        "Llama-3.2-3B-Instruct-Q4_K_M.gguf": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "ministral3",
+      "upstream": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+        "revision": "0102285ad796bd99af90f58de616092e5630e970",
+        "files": [
+          "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 0102285ad796bd99af90f58de616092e5630e970",
+      "chat_template_revision": "embedded GGUF at 0102285ad796bd99af90f58de616092e5630e970; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"
+      },
+      "artifact_local_paths": {
+        "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/ministral3/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "phi4",
+      "upstream": "microsoft/phi-4",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "bartowski/phi-4-GGUF",
+        "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+        "files": [
+          "phi-4-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+      "chat_template_revision": "embedded GGUF at 19cd65f97c2f1712a81c506611d3f9c94b16a1e1; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "phi-4-Q4_K_M.gguf": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+      },
+      "artifact_local_paths": {
+        "phi-4-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/phi4/phi-4-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "magistral",
+      "upstream": "mistralai/Magistral-Small-2506",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "ad2fce5b4113139e1877dcadfd826c9262ad8e8c",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+        "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+        "files": [
+          "mistralai_Magistral-Small-2506-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at dbf2f0bcf878662f61035a89542d10bc8fdca801",
+      "chat_template_revision": "embedded GGUF at dbf2f0bcf878662f61035a89542d10bc8fdca801; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "mistralai_Magistral-Small-2506-Q4_K_M.gguf": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+      },
+      "artifact_local_paths": {
+        "mistralai_Magistral-Small-2506-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/magistral/mistralai_Magistral-Small-2506-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "qwen38",
+      "upstream": "Qwen/Qwen3.8-27B",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "unsloth/Qwen3.8-27B-GGUF",
+        "revision": "4ca720788d1e01f1bff70c033e0d0028fd02e502",
+        "files": [
+          "Qwen3.8-27B-UD-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "UD-Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 4ca720788d1e01f1bff70c033e0d0028fd02e502",
+      "chat_template_revision": "embedded GGUF at 4ca720788d1e01f1bff70c033e0d0028fd02e502; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "response_format",
+      "artifact_expected_sha256": {
+        "Qwen3.8-27B-UD-Q4_K_M.gguf": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"
+      },
+      "artifact_local_paths": {
+        "Qwen3.8-27B-UD-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/qwen38/Qwen3.8-27B-UD-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "muse",
+      "upstream": "meta-models/Muse-Glimmer-30B",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "meta-models/Muse-Glimmer-30B-GGUF",
+        "revision": "70bf1b61ac09f91b24d39038091b41c582bc5d7a",
+        "files": [
+          "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 70bf1b61ac09f91b24d39038091b41c582bc5d7a",
+      "chat_template_revision": "embedded GGUF at 70bf1b61ac09f91b24d39038091b41c582bc5d7a; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "response_format",
+      "artifact_expected_sha256": {
+        "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"
+      },
+      "artifact_local_paths": {
+        "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/muse/Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf"
+      }
+    },
+    {
+      "id": "exaone4",
+      "upstream": "LGAI-EXAONE/EXAONE-4.0-32B",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "a1d54d1c148c30881ed27e035b650da489b51b92",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+        "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+        "files": [
+          "EXAONE-4.0-32B-Q4_K_M.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at b390c77d8be64849356ff7bc6213c8049b5a34b2",
+      "chat_template_revision": "Original artifact template with byte-equivalent continue-free control flow, SHA256 a6a5a0ca577d2351f974b76642b65cd5ae57b3ecce69839199c774fdf1bb7ec4",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Native EXAONE template default skip_think=true, empty thinking prefix; unchanged by template correction.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4",
+        "--chat-template-file",
+        "/home/RDC/akdaghav/CodeMA/config/chat_templates/exaone4-system-preserving.jinja"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "EXAONE-4.0-32B-Q4_K_M.gguf": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+      },
+      "artifact_local_paths": {
+        "EXAONE-4.0-32B-Q4_K_M.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/exaone4/EXAONE-4.0-32B-Q4_K_M.gguf"
+      },
+      "chat_template_artifact": "config/chat_templates/exaone4-system-preserving.jinja"
+    },
+    {
+      "id": "scout",
+      "upstream": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "92f3b1597a195b523d8d9e5700e57e4fbb8f20d3",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+      "artifact": {
+        "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+        "revision": "72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+        "files": [
+          "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+          "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf"
+        ]
+      },
+      "precision": "Q4_K_M",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+      "chat_template_revision": "embedded GGUF at 72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "grammar",
+      "artifact_expected_sha256": {
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9",
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"
+      },
+      "artifact_local_paths": {
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/scout/Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/scout/Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf"
+      }
+    },
+    {
+      "id": "gptoss",
+      "upstream": "openai/gpt-oss-120b",
+      "status": "executable",
+      "reason": "Pinned artifact and current runtime configuration verified by successful corrected formal validation pilot; all six technical checks passed. Original failures retained; protocol freeze not yet performed.",
+      "upstream_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "backend": "llama.cpp",
+      "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0 + parser patch SHA256 cc66412ed0e6db344ac02718e969d943cb6ed897ac6849d7cd08330096552c42",
+      "artifact": {
+        "repo": "ggml-org/gpt-oss-120b-GGUF",
+        "revision": "238abdd290bb874b90a5da1b4549881b7d05c091",
+        "files": [
+          "gpt-oss-120b-MXFP4.gguf"
+        ]
+      },
+      "precision": "MXFP4",
+      "conversion_notes": "Prebuilt GGUF; no local conversion. Immutable artifact and expected SHA256 recorded from development tests. Upstream revision is an observed repository revision, not independently established conversion lineage.",
+      "loaded_components": "GGUF text/language model and embedded tokenizer; no vision projector loaded.",
+      "tokenizer_revision": "embedded GGUF at 238abdd290bb874b90a5da1b4549881b7d05c091",
+      "chat_template_revision": "embedded GGUF at 238abdd290bb874b90a5da1b4549881b7d05c091; llama.cpp 7049ff0cbeb1f5ead231de4522af6b75d8d773c0 with --jinja",
+      "grammar_artifact": "data/manifests/output_contract.gbnf",
+      "gpu_layers": "auto",
+      "port": 18081,
+      "context_length": 8192,
+      "max_tokens": 4096,
+      "timeout_s": 120,
+      "load_timeout_s": 1800,
+      "reasoning_mode": "Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.",
+      "reasoning_format": "auto",
+      "chat_template_kwargs": {},
+      "cache_prompt": false,
+      "server_args": [
+        "--device",
+        "CUDA0",
+        "--fit",
+        "on",
+        "--fit-target",
+        "2048",
+        "--verbosity",
+        "4"
+      ],
+      "request_options": {},
+      "supports_enforced": true,
+      "supports_prompt_only": true,
+      "enforcement_field": "response_format",
+      "artifact_expected_sha256": {
+        "gpt-oss-120b-MXFP4.gguf": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"
+      },
+      "artifact_local_paths": {
+        "gpt-oss-120b-MXFP4.gguf": "/home/RDC/akdaghav/SCRATCH/codema-models/gptoss/gpt-oss-120b-MXFP4.gguf"
+      },
+      "llama_server": "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp-diagnostics/build/bin/llama-server",
+      "backend_patch_artifact": "config/backend_patches/gptoss-final-format-header.patch",
+      "backend_binary_sha256": "de29f8a32c62d8e5e6d5df41a6a4356e8e69385374cd7b872b780d80340b97cd"
+    }
+  ],
+  "api": {
+    "id": "api",
+    "model": "gpt-6.1-sol",
+    "status": "unresolved",
+    "reason": "Account access not verified; no commercial API request made. Execution switch remains disabled; verify account pricing before enabling.",
+    "base_url": "https://api.openai.com/v1",
+    "revision_note": "Unpinned alias; no dated snapshot established",
+    "reasoning_effort": "low",
+    "max_tokens": 4096,
+    "timeout_s": 120,
+    "prompt_cache_key": "ma-banking77-v1",
+    "service_tier": "default",
+    "supports_enforced": true,
+    "supports_prompt_only": true,
+    "context_length": 1050000,
+    "prompt_cache_options": {
+      "mode": "explicit",
+      "ttl": "30m"
+    }
+  },
+  "encoder": {
+    "id": "encoder",
+    "upstream": "microsoft/deberta-v3-large",
+    "revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "status": "executable",
+    "reason": "Prescribed search, all three seed fits and validation thresholds completed; seed-42 formal technical pilot passed. No final test evaluation.",
+    "seeds": [
+      13,
+      42,
+      2026
+    ],
+    "learning_rates": [
+      1e-05,
+      2e-05
+    ],
+    "search_epochs": 5,
+    "batch_size": 8,
+    "eval_batch_size": 16,
+    "gradient_accumulation_steps": 2,
+    "max_length": 256,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "precision": "fp32",
+    "gradient_checkpointing": true,
+    "allow_truncation": false,
+    "truncation_justification": "",
+    "timeout_s": 120,
+    "load_timeout_s": 600,
+    "inference_precision": "fp32"
+  },
+  "pilot_cycle": "initial",
+  "pilot_corrections": [
+    {
+      "model_id": "exaone4",
+      "observed_defect": "Saved rendered prompts omit all system task instructions and 77 definitions; installed template interpreter loses output from the continue branch. One timeout generated >2500 tokens at ~21.5 tokens/s; not an OOM.",
+      "remedy": "Byte-equivalent template control flow without continue; enforce exact message delivery in notebook.",
+      "changed_settings": {
+        "chat_template_artifact": "config/chat_templates/exaone4-system-preserving.jinja",
+        "sha256": "a6a5a0ca577d2351f974b76642b65cd5ae57b3ecce69839199c774fdf1bb7ec4"
+      },
+      "verification_outcome": "Corrected formal validation pilot completed: all three conditions, 20 requests each, all six technical checks passed. Enforced outputs 40/40 valid; original attempts retained. Full system delivery verified; original timeout query completed in 3.7 seconds; prompt-only formatting failures remain outcomes."
+    },
+    {
+      "model_id": "gptoss",
+      "observed_defect": "Four unconstrained native final headers include optional formatting metadata rejected by the original parser, producing HTTP 500 after generation.",
+      "remedy": "Isolated backend parser accepts existing optional final-format metadata; no generation grammar or semantic prompt change.",
+      "changed_settings": {
+        "llama_server": "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp-diagnostics/build/bin/llama-server",
+        "backend_revision": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0 + parser patch SHA256 cc66412ed0e6db344ac02718e969d943cb6ed897ac6849d7cd08330096552c42",
+        "patch_artifact": "config/backend_patches/gptoss-final-format-header.patch"
+      },
+      "verification_outcome": "Corrected formal validation pilot completed: all three conditions, 20 requests each, all six technical checks passed. Enforced outputs 40/40 valid; original attempts retained. Prompt-only 20/20 valid and zero native parser errors."
+    }
+  ],
+  "analysis": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 42,
+    "alpha": 0.05
+  },
+  "prices": {
+    "currency": "USD",
+    "price_date": "2026-10-05",
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "input_per_million": 2.0,
+    "cache_read_per_million": 0.1,
+    "output_per_million": 10.0,
+    "taxes": "Excluded; reconcile with invoice",
+    "billing_tier": "Standard/default",
+    "verified_for_account": false,
+    "invoice_total": null,
+    "invoice_scope": "",
+    "reconciliation_note": "",
+    "cache_write_per_million": 2.5
+  },
+  "scenarios": [
+    {
+      "name": "local_only_1s",
+      "external_processing_permitted": false,
+      "deadline_s": 1,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    },
+    {
+      "name": "local_only_2.5s",
+      "external_processing_permitted": false,
+      "deadline_s": 2.5,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    },
+    {
+      "name": "local_only_5s",
+      "external_processing_permitted": false,
+      "deadline_s": 5,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    },
+    {
+      "name": "external_permitted_1s",
+      "external_processing_permitted": true,
+      "deadline_s": 1,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    },
+    {
+      "name": "external_permitted_2.5s",
+      "external_processing_permitted": true,
+      "deadline_s": 2.5,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    },
+    {
+      "name": "external_permitted_5s",
+      "external_processing_permitted": true,
+      "deadline_s": 5,
+      "min_in_accuracy": 0.9,
+      "min_banking_oos_recall": 0.8,
+      "max_false_rejection": 0.05,
+      "max_technical_failure": 0.01,
+      "use_interval_bounds": true,
+      "minimum_banking_n": 50,
+      "monthly_queries": 100000,
+      "assumed_oos_mix": 0.1
+    }
+  ],
+  "institutional_unassessed": [
+    "Provider contract and data retention",
+    "Access control and actual data-flow eligibility",
+    "Continuity, recovery, failover and resilience tests",
+    "Exit strategy and provider concentration",
+    "Production workload, staffing and total cost"
+  ],
+  "paper_sha256": "e11b4dd99ff8257b63064037450e931c817c7978e5274b41f90d2ed1a3ff583e",
+  "corrected_study_ids": [],
+  "development_effort": {
+    "setup_hours": null,
+    "integration_hours": null,
+    "training_selection_notes": "Recorded training search/job durations; researcher manual effort not yet documented",
+    "annotator_review_hours": null,
+    "scope": "Researcher-recorded development effort; institutional staffing/cost unassessed"
+  },
+  "configuration_notes": {
+    "university_environment": "Existing ma_env inspected, not recreated. Python 3.11.7, torch 2.7.1+cu118, CUDA available, compute capability 7.5; Trainer imports and notebook prepare pass. 131 platform-applicable package versions/missing packages differ from requirements.txt; inherited Conda pip-check issues archived. This is not a verified full study dependency lock.",
+    "evidence": "Successful corrected formal pilot manifests and responses in runs/pilot; training summaries and thresholds in models/encoder; readiness audit evidence in runs/server_setup.",
+    "gpu_selection": "User permits either GPU. Physical GPU0 selected for encoder training; GPU1 is occupied by another user. No other-user processes modified.",
+    "storage": "Sequential bounded scratch acquisition integrated into the notebook; persistent artifact manifests freeze identity and hashes, while each cached weight is checksum-verified before load.",
+    "defaults": "Runtime settings match successful pilot. Scenario numerical targets reviewed as illustrative assumptions; no accuracy-based tuning.",
+    "remaining_verification": [
+      "Protocol freeze requires explicit authorization; no freeze or final test execution in this audit."
+    ],
+    "admin_rights": "Configuration edits and read-only checks only; no sudo, system package installation, driver changes or other-user process management.",
+    "annotation_status": "All 1100 human reviews accepted by prepare; retained OOS validation=100, test=987; retained banking test=24, sparse (<50). No consistency/adjudication prerequisite."
+  },
+  "artifact_cache": {
+    "root": "/home/RDC/akdaghav/SCRATCH/codema-models",
+    "file_sizes": {
+      "ministral3": {
+        "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf": 5198911904
+      },
+      "phi4": {
+        "phi-4-Q4_K_M.gguf": 9053114816
+      },
+      "magistral": {
+        "mistralai_Magistral-Small-2506-Q4_K_M.gguf": 14333910880
+      },
+      "exaone4": {
+        "EXAONE-4.0-32B-Q4_K_M.gguf": 19343826720
+      },
+      "qwen38": {
+        "Qwen3.8-27B-UD-Q4_K_M.gguf": 16464440224
+      },
+      "muse": {
+        "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf": 16756683904
+      },
+      "scout": {
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf": 49848379744,
+        "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf": 15511520608
+      },
+      "gptoss": {
+        "gpt-oss-120b-MXFP4.gguf": 63387346208
+      },
+      "llama32": {
+        "Llama-3.2-3B-Instruct-Q4_K_M.gguf": 2019377696
+      }
+    },
+    "free_margin_bytes": 1073741824,
+    "download_workers": 8,
+    "strategy": "One active model; evict only own pinned-model GGUF/partial files with matching ownership manifests. Resume contiguous download prefixes; exact ranges, sizes and SHA256 checked before loading. Keep persistent manifests and original inference records."
+  },
+  "shared_resource_scope": {
+    "mode": "shared_interactive",
+    "verified": true,
+    "gpu_authorized": true,
+    "cpu_threads": 8,
+    "evidence_artifact": "config/server_resource_scope.json",
+    "evidence_sha256": "f87f189940dfeec2b62490d456cb8c52da32b74259c1cdccff1b67c27cbb61de",
+    "note": "Verified shared access and tested execution, not an exclusive CPU/RAM/VRAM allocation. Legacy pilot hardware fields retained verbatim to preserve compatible fingerprints."
+  },
+  "dependency_inventory": {
+    "artifact": "config/requirements.server.txt",
+    "python": "3.11.7",
+    "tested": "Complete prescribed encoder training, all corrected local pilots and implementation tests passed in existing ma_env. No environment recreated.",
+    "limitations": "Inherited Conda pip check issues recorded; inventory differs from original requirements lock. No claim of clean dependency resolution."
+  },
+  "scenario_review": {
+    "reviewed": true,
+    "reviewer": "Codex under user-authorized readiness audit",
+    "numerical_values_changed": false,
+    "scope": "Illustrative study assumptions, not bank requirements or empirically tuned targets",
+    "notes": [
+      "Deadlines 1/2.5/5 seconds crossed with external processing permission; API remains disabled.",
+      "Accuracy>=0.90, banking OOS recall>=0.80, false rejection<=0.05, technical failure<=0.01 use interval bounds.",
+      "Monthly volume 100000 and OOS mix 0.10 are extrapolation assumptions, not measured production volume.",
+      "Minimum banking n=50 retained; actual retained banking OOS test n=24 leaves banking criterion unassessed.",
+      "No target was relaxed or selected using pilot correctness."
+    ]
+  }
+}

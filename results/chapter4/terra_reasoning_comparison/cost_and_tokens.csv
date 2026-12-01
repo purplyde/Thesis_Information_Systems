@@ -1,0 +1,7 @@
+condition,effort,phase,n_attempts,known_cost_usd_before_tax,usage_missing_n,complete_cost_usd_before_tax,input_tokens_known,output_tokens_including_reasoning_known,reported_reasoning_tokens_known,reported_reasoning_median,zero_reported_reasoning_n,max_output_tokens_observed
+zs_enforced,low,test,4067,0.9970319999999961,1,,7394503.0,106012.0,29706.0,0.0,3176,177.0
+zs_enforced,high,test,4067,1.500139699999994,0,1.500139699999994,7396320.0,206611.0,128855.0,0.0,2450,587.0
+five_enforced,low,test,4067,1.660476300000012,2,,8152838.0,86693.0,11244.0,0.0,3600,102.0
+five_enforced,high,test,4067,1.9535459000000064,0,1.9535459000000064,8156849.0,145617.0,68519.0,0.0,2788,464.0
+zs_prompt_only,low,test,4067,0.8159455000000058,1,,5642055.0,87423.0,35106.0,0.0,3003,180.0
+zs_prompt_only,high,test,4067,1.3390115000000045,1,,5642056.0,192036.0,138403.0,0.0,2340,765.0

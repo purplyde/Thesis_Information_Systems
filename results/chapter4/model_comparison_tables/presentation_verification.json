@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-11-02T15:25:43.620121+00:00",
+  "figures_rendered": 9,
+  "all_cell_text_fits": true,
+  "all_titles_and_footnotes_fit": true,
+  "profiles": 36,
+  "source_exports_unchanged": 10,
+  "output_checksums_verified": 19,
+  "inference_requests_sent": 0,
+  "module_sha256": "21f9f3af155e965860d331abad204c559c37264cabd95c9c7df11f734b0772ff",
+  "change": "Synthetic banking OOS column in the routing tables and a separate synthetic table; dark purple/grey palette; Terra-only API expenditure in a footnote."
+}

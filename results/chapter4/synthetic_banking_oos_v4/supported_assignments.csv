@@ -1,0 +1,601 @@
+profile,sample_id,text,predicted_intent,proposed_nearest_intent
+llama32:zs_enforced,synthetic_banking_oos_0084,Is my money protected if the bank goes bust?,country_support,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0004,I'd like to set up an overdraft on my account.,activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0097,I'm housebound after an operation. Could one of your staff visit me at home to help me manage my money?,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,topping_up_by_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,exchange_rate,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0018,Do you have any kind of managed investment account where someone picks the funds for me?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,get_physical_card,top_up_by_cash_or_cheque
+llama32:zs_enforced,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",request_refund,edit_personal_details
+llama32:zs_enforced,synthetic_banking_oos_0072,I'm sure I had a savings account with you years ago but can't remember any details. Can you track it down?,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,edit_personal_details,direct_debit_payment_not_recognised
+llama32:zs_enforced,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,change_pin,cancel_transfer
+llama32:zs_enforced,synthetic_banking_oos_0005,What interest rate do you pay on savings?,exchange_rate,exchange_rate
+llama32:zs_enforced,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,change_pin,passcode_forgotten
+llama32:zs_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_my_identity,beneficiary_not_allowed
+llama32:zs_enforced,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,cancel_transfer,terminate_account
+llama32:zs_enforced,synthetic_banking_oos_0030,I want to invite a friend to sign up for a card with you and get the referral bonus.,activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,exchange_rate,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0080,i want to turn my card points into air miles,exchange_charge,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,request_refund,beneficiary_not_allowed
+llama32:zs_enforced,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,terminate_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0090,How much notice do I have to give before taking money out of a notice savings account?,balance_not_updated_after_bank_transfer,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,terminate_account,beneficiary_not_allowed
+llama32:zs_enforced,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,transfer_fee_charged,card_payment_fee_charged
+llama32:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,activate_my_card,card_acceptance
+llama32:zs_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,transfer_timing,automatic_top_up
+llama32:zs_enforced,synthetic_banking_oos_0001,"Looking to take out a personal loan, what are my options?",get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0021,"Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money.",age_limit,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,transfer_timing,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,balance_not_updated_after_cheque_or_cash_deposit,lost_or_stolen_card
+llama32:zs_enforced,synthetic_banking_oos_0076,I need a banker's draft to pay for a car,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0020,Does my card come with any travel insurance?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_into_account,transfer_not_received_by_recipient
+llama32:zs_enforced,synthetic_banking_oos_0063,What's the APR on your credit card?,exchange_rate,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",top_up_by_card_charge,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+llama32:zs_enforced,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,activate_my_card,getting_spare_card
+llama32:zs_enforced,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+llama32:zs_enforced,synthetic_banking_oos_0023,How do I check my credit score in the app?,verify_my_identity,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0069,Can I stop people finding my account by my phone number when they send money?,verify_my_identity,receiving_money
+llama32:zs_enforced,synthetic_banking_oos_0039,Where's your nearest bank branch?,card_acceptance,atm_support
+llama32:zs_enforced,synthetic_banking_oos_0003,Can I get a mortgage through you,get_disposable_virtual_card,failed_transfer
+llama32:zs_enforced,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",activate_my_card,top_up_limits
+llama32:zs_enforced,synthetic_banking_oos_0082,Money is really tight this month after my car broke down. Is there any way I can take a payment holiday on my loan?,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",transfer_into_account,top_up_limits
+llama32:zs_enforced,synthetic_banking_oos_0008,Do you do business accounts for sole traders,age_limit,card_acceptance
+llama32:zs_enforced,synthetic_banking_oos_0058,Do you rent safe deposit boxes,card_linking,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+llama32:zs_enforced,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,get_disposable_virtual_card,age_limit
+llama32:zs_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+llama32:zs_enforced,synthetic_banking_oos_0041,I want to make a formal complaint about how long my mortgage application took.,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",exchange_via_app,exchange_via_app
+llama32:zs_enforced,synthetic_banking_oos_0024,Where can I find a tax certificate for the interest I earned last year?,transfer_into_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+llama32:zs_enforced,synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,order_physical_card,order_physical_card
+llama32:zs_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0099,I'd like to talk to someone about consolidating my debts into one payment.,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0044,I want to turn off the notifications I get for every card payment.,activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0049,I need power of attorney so I can manage my mum's money and accounts for her.,request_refund,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0083,The key to my safe deposit box has gone missing.,lost_or_stolen_card,lost_or_stolen_card
+llama32:zs_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0038,Where can I see which devices are logged in to my banking app?,verify_my_identity,lost_or_stolen_phone
+llama32:zs_enforced,synthetic_banking_oos_0009,How do I download a PDF statement for last month?,get_disposable_virtual_card,extra_charge_on_statement
+llama32:zs_enforced,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,edit_personal_details,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,declined_card_payment,card_acceptance
+llama32:zs_enforced,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_into_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,activate_my_card,passcode_forgotten
+llama32:zs_enforced,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+llama32:zs_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,transfer_into_account,terminate_account
+llama32:zs_enforced,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0043,what hours is the support chat open for savings customers,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0051,Am I able to choose my own account number and sort code?,unable_to_verify_identity,transfer_into_account
+llama32:zs_enforced,synthetic_banking_oos_0093,Does the app show the carbon footprint of my card purchases,exchange_rate,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0053,Where can I read the terms and conditions for my savings account?,get_disposable_virtual_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0077,Can I hide a payment so it doesn't show up in my transaction list?,cancel_transfer,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0054,Do you offer a pension or any kind of retirement savings?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0011,How do I register for telephone banking,activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0066,I want to split a big purchase on my card into monthly instalments.,activate_my_card,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0071,Can one of your staff witness my signature on a share transfer form?,verify_source_of_funds,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0002,Please stop sending me emails trying to sell me loans and credit cards.,declined_transfer,edit_personal_details
+llama32:zs_enforced,synthetic_banking_oos_0027,How much is the monthly fee for the premium plan that comes with the metal card?,supported_cards_and_currencies,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+llama32:zs_enforced,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,change_pin,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,country_support,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+llama32:zs_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0084,Is my money protected if the bank goes bust?,country_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0004,I'd like to set up an overdraft on my account.,disposable_card_limits,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0097,I'm housebound after an operation. Could one of your staff visit me at home to help me manage my money?,contactless_not_working,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,card_payment_fee_charged,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,automatic_top_up,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,card_acceptance,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,top_up_by_cash_or_cheque,top_up_by_cash_or_cheque
+llama32:five_enforced,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",verify_my_identity,edit_personal_details
+llama32:five_enforced,synthetic_banking_oos_0072,I'm sure I had a savings account with you years ago but can't remember any details. Can you track it down?,unable_to_verify_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+llama32:five_enforced,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",age_limit,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,cancel_transfer,cancel_transfer
+llama32:five_enforced,synthetic_banking_oos_0005,What interest rate do you pay on savings?,exchange_rate,exchange_rate
+llama32:five_enforced,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,pin_blocked,passcode_forgotten
+llama32:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+llama32:five_enforced,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,terminate_account,terminate_account
+llama32:five_enforced,synthetic_banking_oos_0030,I want to invite a friend to sign up for a card with you and get the referral bonus.,supported_cards_and_currencies,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,exchange_charge,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0080,i want to turn my card points into air miles,exchange_via_app,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+llama32:five_enforced,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,terminate_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0090,How much notice do I have to give before taking money out of a notice savings account?,balance_not_updated_after_bank_transfer,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,transfer_into_account,beneficiary_not_allowed
+llama32:five_enforced,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,extra_charge_on_statement,card_payment_fee_charged
+llama32:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+llama32:five_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,balance_not_updated_after_bank_transfer,automatic_top_up
+llama32:five_enforced,synthetic_banking_oos_0001,"Looking to take out a personal loan, what are my options?",country_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0021,"Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money.",unable_to_verify_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,transfer_timing,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,balance_not_updated_after_cheque_or_cash_deposit,lost_or_stolen_card
+llama32:five_enforced,synthetic_banking_oos_0076,I need a banker's draft to pay for a car,top_up_by_cash_or_cheque,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0020,Does my card come with any travel insurance?,card_acceptance,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,verify_source_of_funds,transfer_not_received_by_recipient
+llama32:five_enforced,synthetic_banking_oos_0063,What's the APR on your credit card?,exchange_rate,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",top_up_by_bank_transfer_charge,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+llama32:five_enforced,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,age_limit,getting_spare_card
+llama32:five_enforced,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,age_limit,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,verify_source_of_funds,verify_source_of_funds
+llama32:five_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+llama32:five_enforced,synthetic_banking_oos_0023,How do I check my credit score in the app?,verify_my_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0069,Can I stop people finding my account by my phone number when they send money?,unable_to_verify_identity,receiving_money
+llama32:five_enforced,synthetic_banking_oos_0039,Where's your nearest bank branch?,country_support,atm_support
+llama32:five_enforced,synthetic_banking_oos_0017,"My company needs a bank guarantee for a contract with a new supplier, is that something you can provide?",transfer_into_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",top_up_limits,top_up_limits
+llama32:five_enforced,synthetic_banking_oos_0082,Money is really tight this month after my car broke down. Is there any way I can take a payment holiday on my loan?,cancel_transfer,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+llama32:five_enforced,synthetic_banking_oos_0008,Do you do business accounts for sole traders,age_limit,card_acceptance
+llama32:five_enforced,synthetic_banking_oos_0058,Do you rent safe deposit boxes,country_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+llama32:five_enforced,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,age_limit,age_limit
+llama32:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+llama32:five_enforced,synthetic_banking_oos_0041,I want to make a formal complaint about how long my mortgage application took.,unable_to_verify_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",exchange_via_app,exchange_via_app
+llama32:five_enforced,synthetic_banking_oos_0024,Where can I find a tax certificate for the interest I earned last year?,verify_source_of_funds,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+llama32:five_enforced,synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,fiat_currency_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,get_physical_card,order_physical_card
+llama32:five_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,country_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0099,I'd like to talk to someone about consolidating my debts into one payment.,request_refund,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0044,I want to turn off the notifications I get for every card payment.,contactless_not_working,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,cancel_transfer,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0049,I need power of attorney so I can manage my mum's money and accounts for her.,unable_to_verify_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0083,The key to my safe deposit box has gone missing.,lost_or_stolen_card,lost_or_stolen_card
+llama32:five_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0038,Where can I see which devices are logged in to my banking app?,unable_to_verify_identity,lost_or_stolen_phone
+llama32:five_enforced,synthetic_banking_oos_0009,How do I download a PDF statement for last month?,transfer_into_account,extra_charge_on_statement
+llama32:five_enforced,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,transfer_into_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+llama32:five_enforced,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,balance_not_updated_after_bank_transfer,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_into_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,verify_my_identity,passcode_forgotten
+llama32:five_enforced,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+llama32:five_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,transfer_timing,terminate_account
+llama32:five_enforced,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,card_acceptance,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0043,what hours is the support chat open for savings customers,atm_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0051,Am I able to choose my own account number and sort code?,age_limit,transfer_into_account
+llama32:five_enforced,synthetic_banking_oos_0093,Does the app show the carbon footprint of my card purchases,exchange_rate,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0053,Where can I read the terms and conditions for my savings account?,exchange_rate,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0077,Can I hide a payment so it doesn't show up in my transaction list?,cancel_transfer,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0054,Do you offer a pension or any kind of retirement savings?,supported_cards_and_currencies,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0011,How do I register for telephone banking,contactless_not_working,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0066,I want to split a big purchase on my card into monthly instalments.,reverted_card_payment?,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0062,Do you offer fixed term deposits?,exchange_rate,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0016,I've been reading about investing and wanted to know if I can buy shares in companies through the app or if I need a separate broker?,exchange_rate,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0071,Can one of your staff witness my signature on a share transfer form?,verify_source_of_funds,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0002,Please stop sending me emails trying to sell me loans and credit cards.,unable_to_verify_identity,edit_personal_details
+llama32:five_enforced,synthetic_banking_oos_0027,How much is the monthly fee for the premium plan that comes with the metal card?,top_up_by_card_charge,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+llama32:five_enforced,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,unable_to_verify_identity,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,country_support,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+llama32:five_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0004,I'd like to set up an overdraft on my account.,activate_my_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0097,I'm housebound after an operation. Could one of your staff visit me at home to help me manage my money?,get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,get_physical_card,top_up_by_cash_or_cheque
+llama32:zs_prompt_only,synthetic_banking_oos_0072,I'm sure I had a savings account with you years ago but can't remember any details. Can you track it down?,request_refund,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,edit_personal_details,direct_debit_payment_not_recognised
+llama32:zs_prompt_only,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",activate_my_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0005,What interest rate do you pay on savings?,exchange_rate,exchange_rate
+llama32:zs_prompt_only,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,change_pin,passcode_forgotten
+llama32:zs_prompt_only,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,cancel_transfer,terminate_account
+llama32:zs_prompt_only,synthetic_banking_oos_0030,I want to invite a friend to sign up for a card with you and get the referral bonus.,activate_my_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,exchange_rate,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0080,i want to turn my card points into air miles,exchange_charge,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,request_refund,beneficiary_not_allowed
+llama32:zs_prompt_only,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0090,How much notice do I have to give before taking money out of a notice savings account?,balance_not_updated_after_bank_transfer,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,terminate_account,beneficiary_not_allowed
+llama32:zs_prompt_only,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,transfer_fee_charged,card_payment_fee_charged
+llama32:zs_prompt_only,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,activate_my_card,card_acceptance
+llama32:zs_prompt_only,synthetic_banking_oos_0001,"Looking to take out a personal loan, what are my options?",get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0021,"Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money.",age_limit,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,transfer_timing,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,balance_not_updated_after_cheque_or_cash_deposit,lost_or_stolen_card
+llama32:zs_prompt_only,synthetic_banking_oos_0076,I need a banker's draft to pay for a car,get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0020,Does my card come with any travel insurance?,supported_cards_and_currencies,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_into_account,transfer_not_received_by_recipient
+llama32:zs_prompt_only,synthetic_banking_oos_0063,What's the APR on your credit card?,exchange_rate,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+llama32:zs_prompt_only,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+llama32:zs_prompt_only,synthetic_banking_oos_0039,Where's your nearest bank branch?,card_acceptance,atm_support
+llama32:zs_prompt_only,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",activate_my_card,top_up_limits
+llama32:zs_prompt_only,synthetic_banking_oos_0082,Money is really tight this month after my car broke down. Is there any way I can take a payment holiday on my loan?,request_refund,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",transfer_into_account,top_up_limits
+llama32:zs_prompt_only,synthetic_banking_oos_0008,Do you do business accounts for sole traders,age_limit,card_acceptance
+llama32:zs_prompt_only,synthetic_banking_oos_0058,Do you rent safe deposit boxes,card_linking,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,get_disposable_virtual_card,age_limit
+llama32:zs_prompt_only,synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",exchange_via_app,exchange_via_app
+llama32:zs_prompt_only,synthetic_banking_oos_0024,Where can I find a tax certificate for the interest I earned last year?,transfer_into_account,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+llama32:zs_prompt_only,synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,supported_cards_and_currencies,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,order_physical_card,order_physical_card
+llama32:zs_prompt_only,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0099,I'd like to talk to someone about consolidating my debts into one payment.,request_refund,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,request_refund,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0083,The key to my safe deposit box has gone missing.,lost_or_stolen_card,lost_or_stolen_card
+llama32:zs_prompt_only,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,supported_cards_and_currencies,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0038,Where can I see which devices are logged in to my banking app?,verify_my_identity,lost_or_stolen_phone
+llama32:zs_prompt_only,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,edit_personal_details,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_into_account,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,activate_my_card,passcode_forgotten
+llama32:zs_prompt_only,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+llama32:zs_prompt_only,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,get_disposable_virtual_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0051,Am I able to choose my own account number and sort code?,unable_to_verify_identity,transfer_into_account
+llama32:zs_prompt_only,synthetic_banking_oos_0093,Does the app show the carbon footprint of my card purchases,exchange_rate,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0054,Do you offer a pension or any kind of retirement savings?,supported_cards_and_currencies,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0011,How do I register for telephone banking,activate_my_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0066,I want to split a big purchase on my card into monthly instalments.,activate_my_card,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0071,Can one of your staff witness my signature on a share transfer form?,verify_source_of_funds,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+llama32:zs_prompt_only,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,change_pin,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,country_support,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+llama32:zs_prompt_only,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0084,Is my money protected if the bank goes bust?,country_support,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0097,I'm housebound after an operation. Could one of your staff visit me at home to help me manage my money?,verify_my_identity,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,verify_source_of_funds,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,automatic_top_up,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,card_payment_fee_charged,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,top_up_by_cash_or_cheque,top_up_by_cash_or_cheque
+ministral3:zs_enforced,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",edit_personal_details,edit_personal_details
+ministral3:zs_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,cancel_transfer,direct_debit_payment_not_recognised
+ministral3:zs_enforced,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",terminate_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,cancel_transfer,cancel_transfer
+ministral3:zs_enforced,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,edit_personal_details,passcode_forgotten
+ministral3:zs_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:zs_enforced,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,terminate_account,terminate_account
+ministral3:zs_enforced,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,card_payment_fee_charged,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:zs_enforced,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,terminate_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_not_received_by_recipient,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:zs_enforced,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,extra_charge_on_statement,card_payment_fee_charged
+ministral3:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+ministral3:zs_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+ministral3:zs_enforced,synthetic_banking_oos_0021,"Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money.",age_limit,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,pending_transfer,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+ministral3:zs_enforced,synthetic_banking_oos_0076,I need a banker's draft to pay for a car,transfer_into_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0020,Does my card come with any travel insurance?,card_acceptance,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+ministral3:zs_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",automatic_top_up,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+ministral3:zs_enforced,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,age_limit,getting_spare_card
+ministral3:zs_enforced,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,age_limit,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,receiving_money,verify_source_of_funds
+ministral3:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+ministral3:zs_enforced,synthetic_banking_oos_0069,Can I stop people finding my account by my phone number when they send money?,beneficiary_not_allowed,receiving_money
+ministral3:zs_enforced,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",top_up_limits,top_up_limits
+ministral3:zs_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+ministral3:zs_enforced,synthetic_banking_oos_0008,Do you do business accounts for sole traders,age_limit,card_acceptance
+ministral3:zs_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+ministral3:zs_enforced,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,age_limit,age_limit
+ministral3:zs_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+ministral3:zs_enforced,synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",top_up_by_cash_or_cheque,exchange_via_app
+ministral3:zs_enforced,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+ministral3:zs_enforced,synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,fiat_currency_support,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,get_physical_card,order_physical_card
+ministral3:zs_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0044,I want to turn off the notifications I get for every card payment.,activate_my_card,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0049,I need power of attorney so I can manage my mum's money and accounts for her.,edit_personal_details,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,beneficiary_not_allowed,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,compromised_card,card_acceptance
+ministral3:zs_enforced,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,getting_virtual_card,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_into_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,verify_my_identity,passcode_forgotten
+ministral3:zs_enforced,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+ministral3:zs_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+ministral3:zs_enforced,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,card_payment_not_recognised,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0051,Am I able to choose my own account number and sort code?,edit_personal_details,transfer_into_account
+ministral3:zs_enforced,synthetic_banking_oos_0066,I want to split a big purchase on my card into monthly instalments.,card_payment_fee_charged,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0071,Can one of your staff witness my signature on a share transfer form?,verify_my_identity,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0027,How much is the monthly fee for the premium plan that comes with the metal card?,exchange_charge,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+ministral3:zs_enforced,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,edit_personal_details,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,age_limit,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+ministral3:zs_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,automatic_top_up,direct_debit_payment_not_recognised
+ministral3:five_enforced,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",terminate_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,cancel_transfer,cancel_transfer
+ministral3:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:five_enforced,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,terminate_account,terminate_account
+ministral3:five_enforced,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:five_enforced,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,terminate_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,beneficiary_not_allowed,beneficiary_not_allowed
+ministral3:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+ministral3:five_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+ministral3:five_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+ministral3:five_enforced,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+ministral3:five_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",automatic_top_up,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+ministral3:five_enforced,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,age_limit,getting_spare_card
+ministral3:five_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+ministral3:five_enforced,synthetic_banking_oos_0069,Can I stop people finding my account by my phone number when they send money?,beneficiary_not_allowed,receiving_money
+ministral3:five_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",transfer_timing,top_up_limits
+ministral3:five_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+ministral3:five_enforced,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,age_limit,age_limit
+ministral3:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+ministral3:five_enforced,synthetic_banking_oos_0040,"I have some old banknotes that got torn in the wash, will you exchange them for new ones?",top_up_by_cash_or_cheque,exchange_via_app
+ministral3:five_enforced,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+ministral3:five_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,beneficiary_not_allowed,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,beneficiary_not_allowed,card_acceptance
+ministral3:five_enforced,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,verify_my_identity,passcode_forgotten
+ministral3:five_enforced,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+ministral3:five_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+ministral3:five_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+ministral3:five_enforced,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,age_limit,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+ministral3:five_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,receiving_money,not_applicable
+phi4:zs_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,transfer_not_received_by_recipient,beneficiary_not_allowed
+phi4:zs_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+phi4:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",receiving_money,receiving_money
+phi4:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+phi4:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,transfer_not_received_by_recipient,beneficiary_not_allowed
+phi4:five_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+phi4:five_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",receiving_money,receiving_money
+phi4:five_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,card_payment_not_recognised,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+magistral:zs_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,extra_charge_on_statement,card_payment_fee_charged
+magistral:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+magistral:zs_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+magistral:zs_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",direct_debit_payment_not_recognised,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,balance_not_updated_after_bank_transfer,verify_source_of_funds
+magistral:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+magistral:zs_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+magistral:zs_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+magistral:zs_enforced,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,balance_not_updated_after_bank_transfer,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,card_payment_not_recognised,not_applicable
+magistral:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,pending_transfer,transfer_timing
+magistral:zs_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,card_acceptance,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+magistral:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+magistral:five_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,beneficiary_not_allowed,beneficiary_not_allowed
+magistral:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+magistral:five_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",direct_debit_payment_not_recognised,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,balance_not_updated_after_bank_transfer,verify_source_of_funds
+magistral:five_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+magistral:five_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+magistral:five_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+magistral:five_enforced,synthetic_banking_oos_0081,Do you offer student accounts with better savings rates or other perks?,age_limit,age_limit
+magistral:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+magistral:five_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0038,Where can I see which devices are logged in to my banking app?,lost_or_stolen_phone,lost_or_stolen_phone
+magistral:five_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+magistral:five_enforced,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,card_payment_not_recognised,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+magistral:five_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,transfer_into_account,not_applicable
+magistral:five_enforced,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0036,Can I attach photos of my receipts to the card payments in my transaction list?,card_payment_not_recognised,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+magistral:zs_prompt_only,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,extra_charge_on_statement,card_payment_fee_charged
+magistral:zs_prompt_only,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+magistral:zs_prompt_only,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+magistral:zs_prompt_only,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",direct_debit_payment_not_recognised,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,balance_not_updated_after_bank_transfer,verify_source_of_funds
+magistral:zs_prompt_only,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+magistral:zs_prompt_only,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+magistral:zs_prompt_only,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+magistral:zs_prompt_only,synthetic_banking_oos_0100,Is there a way to check how much money is in my account without logging in every time,balance_not_updated_after_bank_transfer,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0031,is there a way to see how much i spend on groceries with my card each month?,card_payment_not_recognised,not_applicable
+magistral:zs_prompt_only,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,pending_transfer,transfer_timing
+magistral:zs_prompt_only,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable
+qwen38:five_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+qwen38:five_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,receiving_money,not_applicable
+muse:five_enforced,synthetic_banking_oos_0028,I want to drop back to the free plan because I never use the premium card perks.,terminate_account,terminate_account
+muse:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+muse:five_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+exaone4:zs_enforced,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,automatic_top_up,not_applicable
+exaone4:zs_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+exaone4:zs_enforced,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,card_acceptance,not_applicable
+exaone4:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+exaone4:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+exaone4:zs_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",top_up_limits,top_up_limits
+exaone4:zs_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+exaone4:zs_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+exaone4:zs_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+exaone4:zs_enforced,synthetic_banking_oos_0047,Tell me how to set up two-factor authentication so nobody else can log in and move my money.,verify_my_identity,passcode_forgotten
+exaone4:zs_enforced,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,transfer_into_account,transfer_into_account
+exaone4:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,pending_transfer,transfer_timing
+exaone4:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+exaone4:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+exaone4:five_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+exaone4:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+exaone4:five_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,supported_cards_and_currencies,not_applicable
+exaone4:zs_prompt_only,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+exaone4:zs_prompt_only,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,card_acceptance,not_applicable
+exaone4:zs_prompt_only,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+exaone4:zs_prompt_only,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,order_physical_card,top_up_by_cash_or_cheque
+scout:zs_enforced,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",edit_personal_details,edit_personal_details
+scout:zs_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+scout:zs_enforced,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,card_payment_not_recognised,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+scout:zs_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_not_received_by_recipient,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,edit_personal_details,beneficiary_not_allowed
+scout:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,get_physical_card,card_acceptance
+scout:zs_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+scout:zs_enforced,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+scout:zs_enforced,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",automatic_top_up,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,verify_my_identity,verify_source_of_funds
+scout:zs_enforced,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+scout:zs_enforced,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",edit_personal_details,top_up_limits
+scout:zs_enforced,synthetic_banking_oos_0035,"How do I raise my daily transfer limit? I need to send £20,000 for a house deposit.",transfer_timing,top_up_limits
+scout:zs_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+scout:zs_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+scout:zs_enforced,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+scout:zs_enforced,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,edit_personal_details,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+scout:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,pending_transfer,transfer_timing
+scout:zs_enforced,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,edit_personal_details,not_applicable
+scout:five_enforced,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,automatic_top_up,not_applicable
+scout:five_enforced,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+scout:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+scout:five_enforced,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+scout:five_enforced,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+scout:five_enforced,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+scout:five_enforced,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,order_physical_card,top_up_by_cash_or_cheque
+scout:zs_prompt_only,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",edit_personal_details,edit_personal_details
+scout:zs_prompt_only,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,verify_source_of_funds,beneficiary_not_allowed
+scout:zs_prompt_only,synthetic_banking_oos_0067,Is there any extended warranty when I buy electronics with your card?,card_payment_not_recognised,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+scout:zs_prompt_only,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_not_received_by_recipient,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,edit_personal_details,beneficiary_not_allowed
+scout:zs_prompt_only,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,get_physical_card,card_acceptance
+scout:zs_prompt_only,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+scout:zs_prompt_only,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,lost_or_stolen_card,lost_or_stolen_card
+scout:zs_prompt_only,synthetic_banking_oos_0050,"Hi, I'd like to pay my electricity bill straight from the app each quarter rather than logging in to the energy company's website every time",automatic_top_up,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,verify_my_identity,verify_source_of_funds
+scout:zs_prompt_only,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",transfer_into_account,receiving_money
+scout:zs_prompt_only,synthetic_banking_oos_0048,"Please lower the credit limit on my credit card, it's far too high for me.",edit_personal_details,top_up_limits
+scout:zs_prompt_only,synthetic_banking_oos_0073,I closed my savings account a few weeks ago.  Can I reopen it?,terminate_account,terminate_account
+scout:zs_prompt_only,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+scout:zs_prompt_only,synthetic_banking_oos_0037,I'm going travelling for a year. Can I put my account on hold without closing it and moving my money out?,terminate_account,terminate_account
+scout:zs_prompt_only,synthetic_banking_oos_0052,What do I need to qualify for your private banking service?,age_limit,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0079,Do any of your cards come with airport lounge access?,card_acceptance,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0095,Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!,edit_personal_details,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+scout:zs_prompt_only,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,pending_transfer,transfer_timing
+scout:zs_prompt_only,synthetic_banking_oos_0010,My eyesight isn't great anymore.  Could you send my statements and other account letters in large print?,edit_personal_details,not_applicable
+gptoss:zs_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+gptoss:zs_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+gptoss:zs_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+gptoss:zs_enforced,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+gptoss:zs_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+gptoss:zs_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+gptoss:zs_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,receiving_money,not_applicable
+gptoss:five_enforced,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+gptoss:five_enforced,synthetic_banking_oos_0056,I need to change the amount on the standing order that pays my rent.,cancel_transfer,cancel_transfer
+gptoss:five_enforced,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,beneficiary_not_allowed,not_applicable
+gptoss:five_enforced,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+gptoss:five_enforced,synthetic_banking_oos_0025,The embassy wants a stamped letter showing my balance before they'll process my visa application. Can you send me one?,verify_source_of_funds,verify_source_of_funds
+gptoss:five_enforced,synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,transfer_fee_charged,not_applicable
+gptoss:five_enforced,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+gptoss:five_enforced,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+gptoss:five_enforced,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+gptoss:five_enforced,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,receiving_money,not_applicable
+gptoss:zs_prompt_only,synthetic_banking_oos_0015,I'm about to be declared bankrupt. What happens to my account with you?,terminate_account,not_applicable
+gptoss:zs_prompt_only,synthetic_banking_oos_0059,I sell homemade candles at a weekend market stall and a lot of people ask to pay by card. How can I start accepting card payments from customers?,card_acceptance,card_acceptance
+gptoss:zs_prompt_only,synthetic_banking_oos_0070,I want to block gambling sites from taking payments on my card.,card_acceptance,card_acceptance
+gptoss:zs_prompt_only,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+gptoss:zs_prompt_only,synthetic_banking_oos_0068,My dad passed away last week and he banked with you.  Who do I need to tell?,terminate_account,not_applicable
+gptoss:zs_prompt_only,synthetic_banking_oos_0034,I need to schedule a transfer to go out next Friday.,transfer_timing,transfer_timing
+gptoss:zs_prompt_only,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,receiving_money,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0018,Do you have any kind of managed investment account where someone picks the funds for me?,verify_source_of_funds,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,top_up_by_cash_or_cheque,top_up_by_cash_or_cheque
+encoder_13:encoder,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+encoder_13:encoder,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,passcode_forgotten,passcode_forgotten
+encoder_13:encoder,synthetic_banking_oos_0091,Can I check the name on an account matches before I send money to it?,receiving_money,beneficiary_not_allowed
+encoder_13:encoder,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+encoder_13:encoder,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,transfer_into_account,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,receiving_money,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0055,How do I delete an old payee I don't send money to anymore?,cancel_transfer,beneficiary_not_allowed
+encoder_13:encoder,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,card_payment_fee_charged,card_payment_fee_charged
+encoder_13:encoder,synthetic_banking_oos_0001,"Looking to take out a personal loan, what are my options?",receiving_money,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,pending_card_payment,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+encoder_13:encoder,synthetic_banking_oos_0063,What's the APR on your credit card?,card_payment_fee_charged,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+encoder_13:encoder,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,age_limit,getting_spare_card
+encoder_13:encoder,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,transfer_into_account,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0039,Where's your nearest bank branch?,atm_support,atm_support
+encoder_13:encoder,synthetic_banking_oos_0003,Can I get a mortgage through you,receiving_money,failed_transfer
+encoder_13:encoder,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+encoder_13:encoder,synthetic_banking_oos_0041,I want to make a formal complaint about how long my mortgage application took.,transfer_not_received_by_recipient,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0013,Do you have a sharia compliant account that doesn't pay or charge interest?,top_up_by_bank_transfer_charge,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0046,I want to pay off an extra chunk of my mortgage this year without a penalty.,transfer_fee_charged,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_not_received_by_recipient,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+encoder_13:encoder,synthetic_banking_oos_0077,Can I hide a payment so it doesn't show up in my transaction list?,card_payment_not_recognised,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0054,Do you offer a pension or any kind of retirement savings?,receiving_money,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0064,I'm a trustee for a family trust. Can the trust open an account with you to hold its savings?,receiving_money,not_applicable
+encoder_13:encoder,synthetic_banking_oos_0061,I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?,receiving_money,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0014,I'm running low on cheques and need a new cheque book,top_up_by_cash_or_cheque,top_up_by_cash_or_cheque
+encoder_42:encoder,synthetic_banking_oos_0072,I'm sure I had a savings account with you years ago but can't remember any details. Can you track it down?,balance_not_updated_after_cheque_or_cash_deposit,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+encoder_42:encoder,synthetic_banking_oos_0078,"Please take the overdraft off my account, I don't want to be able to go overdrawn!",cash_withdrawal_not_recognised,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0005,What interest rate do you pay on savings?,exchange_rate,exchange_rate
+encoder_42:encoder,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,passcode_forgotten,passcode_forgotten
+encoder_42:encoder,synthetic_banking_oos_0080,i want to turn my card points into air miles,exchange_via_app,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+encoder_42:encoder,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,transfer_into_account,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0026,I'd like to give money from my balance to a charity straight from the app,transfer_into_account,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0090,How much notice do I have to give before taking money out of a notice savings account?,pending_cash_withdrawal,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,card_payment_fee_charged,card_payment_fee_charged
+encoder_42:encoder,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,wrong_amount_of_cash_received,automatic_top_up
+encoder_42:encoder,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,pending_card_payment,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,balance_not_updated_after_cheque_or_cash_deposit,lost_or_stolen_card
+encoder_42:encoder,synthetic_banking_oos_0092,how do i get proof of payment for a transfer i made,transfer_not_received_by_recipient,transfer_not_received_by_recipient
+encoder_42:encoder,synthetic_banking_oos_0022,Can I add my accounts from other banks to your app so I can see all my money in one place?,transfer_into_account,card_linking
+encoder_42:encoder,synthetic_banking_oos_0007,Can my partner and I open a joint account together?,age_limit,getting_spare_card
+encoder_42:encoder,synthetic_banking_oos_0006,I keep spending everything in my main account. Can I open a separate savings account?,transfer_into_account,not_applicable
+encoder_42:encoder,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",receiving_money,receiving_money
+encoder_42:encoder,synthetic_banking_oos_0039,Where's your nearest bank branch?,atm_support,atm_support
+encoder_42:encoder,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+encoder_42:encoder,synthetic_banking_oos_0086,Please send me a card reader so I can log in to online banking.,card_linking,order_physical_card
+encoder_42:encoder,synthetic_banking_oos_0083,The key to my safe deposit box has gone missing.,lost_or_stolen_phone,lost_or_stolen_card
+encoder_42:encoder,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+encoder_42:encoder,synthetic_banking_oos_0027,How much is the monthly fee for the premium plan that comes with the metal card?,order_physical_card,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0032,Can you round up my card purchases and put the spare change aside?,automatic_top_up,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0029,Do I get any cashback when I shop with the card?,card_payment_fee_charged,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0089,"I'd like a copy of all the personal data you hold about me, including what you've shared with credit agencies.",why_verify_identity,edit_personal_details
+encoder_2026:encoder,synthetic_banking_oos_0012,I want to set up a direct debit for my gym membership.,direct_debit_payment_not_recognised,direct_debit_payment_not_recognised
+encoder_2026:encoder,synthetic_banking_oos_0098,Can I set up an extra password you'll ask for whenever you phone me about my account or card?,passcode_forgotten,passcode_forgotten
+encoder_2026:encoder,synthetic_banking_oos_0085,I want to add a beneficiary who gets my money if I die.,beneficiary_not_allowed,beneficiary_not_allowed
+encoder_2026:encoder,synthetic_banking_oos_0074,Please merge my two accounts into one and move all the money across.,transfer_into_account,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0094,I would like a breakdown of all the fees you've taken from my account and card this year.,card_payment_fee_charged,card_payment_fee_charged
+encoder_2026:encoder,synthetic_banking_oos_0096,Can you alert me when the money in my account drops below £50?,automatic_top_up,automatic_top_up
+encoder_2026:encoder,synthetic_banking_oos_0087,Can I see a list of the payments due to come out of my account next week?,direct_debit_payment_not_recognised,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0045,i cant find my cheque book anywhere and there are still blank cheques in it,balance_not_updated_after_cheque_or_cash_deposit,lost_or_stolen_card
+encoder_2026:encoder,synthetic_banking_oos_0063,What's the APR on your credit card?,card_payment_fee_charged,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0060,"We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?",receiving_money,receiving_money
+encoder_2026:encoder,synthetic_banking_oos_0039,Where's your nearest bank branch?,atm_support,atm_support
+encoder_2026:encoder,synthetic_banking_oos_0019,Can I hold gold in my account like I hold euros?,fiat_currency_support,fiat_currency_support
+encoder_2026:encoder,synthetic_banking_oos_0033,We're selling our house privately. Can you hold the buyer's money in escrow until the sale goes through?,transfer_not_received_by_recipient,not_applicable
+encoder_2026:encoder,synthetic_banking_oos_0075,I'm switching my main banking over to you. Can you move all my direct debits and standing orders across from my old bank so I don't miss any payments?,direct_debit_payment_not_recognised,transfer_into_account
+encoder_2026:encoder,synthetic_banking_oos_0057,How long do you keep my transaction records after I close my account?,terminate_account,terminate_account
+encoder_2026:encoder,synthetic_banking_oos_0088,Which of your accounts and cards would suit someone who's just started working?,age_limit,not_applicable

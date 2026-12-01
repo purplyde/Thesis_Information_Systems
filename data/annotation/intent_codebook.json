@@ -1,0 +1,1388 @@
+[
+  {
+    "intent": "Refund_not_showing_up",
+    "definition": "An already requested or issued merchant refund has not appeared in the account.",
+    "training_ids": [
+      "banking77_train_05674",
+      "banking77_train_05676",
+      "banking77_train_05677",
+      "banking77_train_05678",
+      "banking77_train_05679"
+    ],
+    "training_examples": [
+      "I don't see my refund money yet in my account. I asked the merchant a while ago for a refund, so I don't know what's taking so long.  Can you look into it and see if the money is there, just not in my account yet?",
+      "Please help me.  I am still waiting on a refund.",
+      "I requested a refund but am unable to see it in my account. Why is that?",
+      "When will my refund come through",
+      "Why is my refund not showing up on the statement?"
+    ]
+  },
+  {
+    "intent": "activate_my_card",
+    "definition": "Activating a card or troubleshooting activation.",
+    "training_ids": [
+      "banking77_train_09179",
+      "banking77_train_09180",
+      "banking77_train_09182",
+      "banking77_train_09183",
+      "banking77_train_09184"
+    ],
+    "training_examples": [
+      "Please help me with my card.  It won't activate.",
+      "I tired but an unable to activate my card.",
+      "How do I verify my new card?",
+      "I tried activating my plug-in and it didn't piece of work",
+      "How do i activate my card"
+    ]
+  },
+  {
+    "intent": "age_limit",
+    "definition": "Minimum age or eligibility for children to open or use the account.",
+    "training_ids": [
+      "banking77_train_01557",
+      "banking77_train_01558",
+      "banking77_train_01559",
+      "banking77_train_01561",
+      "banking77_train_01563"
+    ],
+    "training_examples": [
+      "I want to open an account for my children",
+      "How old do you need to be to use the banks services?",
+      "Whats the minimum age to have an account",
+      "How old do I need to be?",
+      "Is there any age limit?"
+    ]
+  },
+  {
+    "intent": "apple_pay_or_google_pay",
+    "definition": "Using Apple Pay or Google Pay with the account/card, including topping up.",
+    "training_ids": [
+      "banking77_train_09645",
+      "banking77_train_09646",
+      "banking77_train_09647",
+      "banking77_train_09648",
+      "banking77_train_09649"
+    ],
+    "training_examples": [
+      "Can I use google pay to top up?",
+      "why top up is not working even if I got my American Express in Apple Bay?",
+      "Can I deposit money using Apple Pay?",
+      "Can I use google pay for topping -up",
+      "I do I top up from my Apple Watch?"
+    ]
+  },
+  {
+    "intent": "atm_support",
+    "definition": "Which ATMs support cash withdrawals with the card.",
+    "training_ids": [
+      "banking77_train_04545",
+      "banking77_train_04546",
+      "banking77_train_04547",
+      "banking77_train_04548",
+      "banking77_train_04549"
+    ],
+    "training_examples": [
+      "I can use this card at which ATMs?",
+      "Can I use the card at any cash machine?",
+      "What locations can I get money from?",
+      "What ATMs take this card?",
+      "Which ATM's can I use to make a withdrawal?"
+    ]
+  },
+  {
+    "intent": "automatic_top_up",
+    "definition": "Setting up, changing or troubleshooting automatic balance top-ups.",
+    "training_ids": [
+      "banking77_train_01118",
+      "banking77_train_01119",
+      "banking77_train_01120",
+      "banking77_train_01121",
+      "banking77_train_01122"
+    ],
+    "training_examples": [
+      "Can I add money automatically to my account while traveling?",
+      "i need help finding the auto top up option.",
+      "What are the maximum amount you can do for auto top-up?",
+      "I can't find the auto-top up option.",
+      "Does the auto top-up have any limits?"
+    ]
+  },
+  {
+    "intent": "balance_not_updated_after_bank_transfer",
+    "definition": "An incoming bank transfer has not updated the account balance.",
+    "training_ids": [
+      "banking77_train_08613",
+      "banking77_train_08614",
+      "banking77_train_08616",
+      "banking77_train_08617",
+      "banking77_train_08618"
+    ],
+    "training_examples": [
+      "help my money isnt showing up",
+      "how do i see what i transferred",
+      "I've made a transfer from France two days ago but I was wondering if international transfers take longer to arrive because it hasn't made it yet.",
+      "After I transferred money the balance remained the same.",
+      "Where is the money that I transferred."
+    ]
+  },
+  {
+    "intent": "balance_not_updated_after_cheque_or_cash_deposit",
+    "definition": "A cheque or cash deposit has not been reflected in the balance.",
+    "training_ids": [
+      "banking77_train_03301",
+      "banking77_train_03302",
+      "banking77_train_03303",
+      "banking77_train_03305",
+      "banking77_train_03307"
+    ],
+    "training_examples": [
+      "Why is my last cheque deposit taking so long?",
+      "I am still waiting for a the cash I deposited this morning",
+      "I tried using a check to update my balance, but it isn't work? Is something wrong?",
+      "I put some cash into my account but it's not displaying that on my balance.",
+      "Hi, I want to inquire about my balance. Some cash was deposited and it hasn't updated yet."
+    ]
+  },
+  {
+    "intent": "beneficiary_not_allowed",
+    "definition": "A transfer cannot be sent because its beneficiary is not allowed.",
+    "training_ids": [
+      "banking77_train_07006",
+      "banking77_train_07007",
+      "banking77_train_07008",
+      "banking77_train_07009",
+      "banking77_train_07010"
+    ],
+    "training_examples": [
+      "What are the reasons for my beneficiary not being allowed?",
+      "Is there something wrong with the transferring functions? I keep trying to transfer funds and only get an error message.",
+      "What are the reasons a beneficiary would be denied?",
+      "A transfer to my account was denied.",
+      "Why was I not allowed to do a transfer to a beneficiary?"
+    ]
+  },
+  {
+    "intent": "cancel_transfer",
+    "definition": "Cancelling or stopping a money transfer.",
+    "training_ids": [
+      "banking77_train_02077",
+      "banking77_train_02079",
+      "banking77_train_02080",
+      "banking77_train_02082",
+      "banking77_train_02083"
+    ],
+    "training_examples": [
+      "Cancel a transaction",
+      "I needed to make a payment on my account, but I typed in the incorrect number.  The app won't allow me to cancel this transaction.  I need it cancelled ASAP!!",
+      "I made a mistake this morning when I did a transfer. How do I reverse it?",
+      "Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?",
+      "How do I revert a transaction?"
+    ]
+  },
+  {
+    "intent": "card_about_to_expire",
+    "definition": "Renewal or replacement of a card that is expiring or expired.",
+    "training_ids": [
+      "banking77_train_09515",
+      "banking77_train_09516",
+      "banking77_train_09517",
+      "banking77_train_09518",
+      "banking77_train_09519"
+    ],
+    "training_examples": [
+      "Are there any express fees if i want my new card faster?",
+      "Do I need to do something to get a new card once it expires?",
+      "I am overseas in China, can I get a replacement card?",
+      "Can I get a new card with new expiration date in China?",
+      "Are there restrictions on new cards in China?"
+    ]
+  },
+  {
+    "intent": "card_acceptance",
+    "definition": "Where, or at which merchants, a card can be used.",
+    "training_ids": [
+      "banking77_train_03096",
+      "banking77_train_03097",
+      "banking77_train_03098",
+      "banking77_train_03099",
+      "banking77_train_03101"
+    ],
+    "training_examples": [
+      "Is there anywhere I can't use my card?",
+      "In which stores can I shop with this card?",
+      "How do I know where I can use my card?",
+      "Can I tell what business will take this card?",
+      "Is the card welcomed by everybody?"
+    ]
+  },
+  {
+    "intent": "card_arrival",
+    "definition": "An ordered card has not arrived or is late; checking its delivery status.",
+    "training_ids": [
+      "banking77_train_00000",
+      "banking77_train_00001",
+      "banking77_train_00002",
+      "banking77_train_00003",
+      "banking77_train_00004"
+    ],
+    "training_examples": [
+      "I am still waiting on my card?",
+      "What can I do if my card still hasn't arrived after 2 weeks?",
+      "I have been waiting over a week. Is the card still coming?",
+      "Can I track my card while it is in the process of delivery?",
+      "How do I know if I will get my card, or if it is lost?"
+    ]
+  },
+  {
+    "intent": "card_delivery_estimate",
+    "definition": "Expected delivery duration, expedited shipping or delivery scheduling for a card.",
+    "training_ids": [
+      "banking77_train_01006",
+      "banking77_train_01009",
+      "banking77_train_01010",
+      "banking77_train_01011",
+      "banking77_train_01012"
+    ],
+    "training_examples": [
+      "Can it specifically be delivered on a certain date?",
+      "Help! When will the card arrive at my home?",
+      "Can I get my card fast tracked?",
+      "How long is the wait for my card?",
+      "i need to expedite my card"
+    ]
+  },
+  {
+    "intent": "card_linking",
+    "definition": "Linking or relinking a card to the app/account, including a recovered card.",
+    "training_ids": [
+      "banking77_train_00153",
+      "banking77_train_00154",
+      "banking77_train_00155",
+      "banking77_train_00156",
+      "banking77_train_00157"
+    ],
+    "training_examples": [
+      "My card has been found. Is there any way for me to put it back into the app?",
+      "I was able to find my card. How to I go about putting it into my app?",
+      "how do I get my card to show in the app?",
+      "I just got my card.  It's not linked yet--how do I do that?",
+      "lost card found, want to put it back in app"
+    ]
+  },
+  {
+    "intent": "card_not_working",
+    "definition": "A physical card generally fails to work, without a more specific failure identified.",
+    "training_ids": [
+      "banking77_train_01246",
+      "banking77_train_01247",
+      "banking77_train_01248",
+      "banking77_train_01250",
+      "banking77_train_01251"
+    ],
+    "training_examples": [
+      "I can't seem to be able to use my card",
+      "My card isn't working at all, I need assistance. It's really frustrating.",
+      "Can you tell me what the problem with my card is? It was declined at a restaurant today.",
+      "My card was working but now it doesn't.",
+      "I cannot seem to use my card."
+    ]
+  },
+  {
+    "intent": "card_payment_fee_charged",
+    "definition": "A fee was charged for a card payment, rather than an exchange-rate discrepancy.",
+    "training_ids": [
+      "banking77_train_02511",
+      "banking77_train_02512",
+      "banking77_train_02513",
+      "banking77_train_02514",
+      "banking77_train_02515"
+    ],
+    "training_examples": [
+      "There was a fee charged when I paid with my card.",
+      "I received a fee I should not have.",
+      "Why am I being a charged for using my card?",
+      "Tell me why there is a fee for a card payment.",
+      "I don't understand why I'm being charged for using my card."
+    ]
+  },
+  {
+    "intent": "card_payment_not_recognised",
+    "definition": "A specific card purchase or merchant charge is unrecognized.",
+    "training_ids": [
+      "banking77_train_03482",
+      "banking77_train_03485",
+      "banking77_train_03487",
+      "banking77_train_03488",
+      "banking77_train_03489"
+    ],
+    "training_examples": [
+      "There's a payment with my card that I didn't perform. I don't know that name shown.",
+      "Help! In the app there is a payment that I don't remember.",
+      "there is a charge i dont recognize",
+      "I need to figure out what these charges are on my account. They've been coming out for a couple of days. Can i get all of this money back? Also, I need to freeze my card.",
+      "Someone might have access to my card!  There are some strange payments showing up on my account.  What do I do?"
+    ]
+  },
+  {
+    "intent": "card_payment_wrong_exchange_rate",
+    "definition": "An unexpectedly poor or incorrect exchange rate on a card purchase.",
+    "training_ids": [
+      "banking77_train_00404",
+      "banking77_train_00405",
+      "banking77_train_00406",
+      "banking77_train_00407",
+      "banking77_train_00408"
+    ],
+    "training_examples": [
+      "Last Saturday, I was charged extra for the exchange rate on my payment. Is something wrong?",
+      "Hi, I am disappointed to see such a bad exchange rate and hope you can assist me. Would you be able to confirm the official interbank exchange rate for me?",
+      "I think the currency exchange that's been applied is wrong.",
+      "The exchange rate I was charged for a purchase was not right.",
+      "Can you please explain why the exchange rate for the item I bought is wrong?"
+    ]
+  },
+  {
+    "intent": "card_swallowed",
+    "definition": "An ATM retained or swallowed the card.",
+    "training_ids": [
+      "banking77_train_06246",
+      "banking77_train_06247",
+      "banking77_train_06248",
+      "banking77_train_06249",
+      "banking77_train_06250"
+    ],
+    "training_examples": [
+      "What do I do now my credit card has been swallowed by the ATM?",
+      "An ATM machine didn't give me back my card.",
+      "My card got trapped inside an ATM, what should I do?",
+      "What do I do if I can't get my card out of the ATM?",
+      "My card got stuck in an ATM."
+    ]
+  },
+  {
+    "intent": "cash_withdrawal_charge",
+    "definition": "Fees charged for withdrawing cash from an ATM.",
+    "training_ids": [
+      "banking77_train_09338",
+      "banking77_train_09339",
+      "banking77_train_09342",
+      "banking77_train_09343",
+      "banking77_train_09344"
+    ],
+    "training_examples": [
+      "Why is there a charge when I took out money?",
+      "Why have I been charged a fee for cash withdrawal?",
+      "Why am I being charged extra when I withdrew money?",
+      "Why am I charged to get money from the ATM?",
+      "I saw I was charged extra for money I withdrew?"
+    ]
+  },
+  {
+    "intent": "cash_withdrawal_not_recognised",
+    "definition": "A recorded ATM cash withdrawal is unrecognized or unauthorized.",
+    "training_ids": [
+      "banking77_train_08784",
+      "banking77_train_08786",
+      "banking77_train_08787",
+      "banking77_train_08789",
+      "banking77_train_08790"
+    ],
+    "training_examples": [
+      "I looked on the app and it says I withdrew cash.  I didn't!",
+      "I saw on the app that a cash withdrawal was completed on my account; however, I did not complete it.",
+      "I got a notice from my app that I withdrew cash but I don't remember doing so. How do I fix this?",
+      "Why do I see a random withdrawal in my app?",
+      "Hello, Please look into this matter urgently. As i have lost my wallet and i can see one withdrawal, now i do not want to loose more money."
+    ]
+  },
+  {
+    "intent": "change_pin",
+    "definition": "Changing the card PIN.",
+    "training_ids": [
+      "banking77_train_06883",
+      "banking77_train_06884",
+      "banking77_train_06885",
+      "banking77_train_06886",
+      "banking77_train_06887"
+    ],
+    "training_examples": [
+      "Is it possible for me to change my PIN number?",
+      "What are the steps to change my PIN to something else?",
+      "In what way can I change my PIN and where do I need to be?",
+      "Can I change my PIN at any cash machines?",
+      "I need to make my card PIN a different number"
+    ]
+  },
+  {
+    "intent": "compromised_card",
+    "definition": "A card or its credentials may be compromised or fraudulently used; security action.",
+    "training_ids": [
+      "banking77_train_04459",
+      "banking77_train_04460",
+      "banking77_train_04461",
+      "banking77_train_04462",
+      "banking77_train_04463"
+    ],
+    "training_examples": [
+      "I think someone is using my card without my permission!",
+      "What do I do if I detect fraudulent use on my car?",
+      "I think my account has been hacked there are charges on there I don't recognize.",
+      "I don't recognize some transactions.  Is someone else using it?",
+      "I just got an email in confirming my purchase with my card. I login to the mobile app on the card and found out there are several purchase were made without me aware of it. Evidently someone had stole my card information and made these fraudulent purchase. I need the transaction to be reverse and have my card suspended."
+    ]
+  },
+  {
+    "intent": "contactless_not_working",
+    "definition": "Contactless card payments do not work.",
+    "training_ids": [
+      "banking77_train_01782",
+      "banking77_train_01783",
+      "banking77_train_01784",
+      "banking77_train_01785",
+      "banking77_train_01787"
+    ],
+    "training_examples": [
+      "Should i uninstall the app before i try it again?",
+      "How come when I tried to pay contactless at the bus it didnt work?",
+      "Why is my contactless not working?",
+      "My contactless payments don't work.",
+      "I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?"
+    ]
+  },
+  {
+    "intent": "country_support",
+    "definition": "Countries in which residency/account registration or the service is supported.",
+    "training_ids": [
+      "banking77_train_09874",
+      "banking77_train_09875",
+      "banking77_train_09876",
+      "banking77_train_09877",
+      "banking77_train_09878"
+    ],
+    "training_examples": [
+      "Which countries are you available in?",
+      "Where are you cards supported?",
+      "How do I get a card if I live in the US?",
+      "Please list the countries you support.",
+      "Are these cards available in europe?"
+    ]
+  },
+  {
+    "intent": "declined_card_payment",
+    "definition": "A particular card purchase/payment was declined.",
+    "training_ids": [
+      "banking77_train_05836",
+      "banking77_train_05837",
+      "banking77_train_05838",
+      "banking77_train_05840",
+      "banking77_train_05842"
+    ],
+    "training_examples": [
+      "I'm not sure why my card didn't work",
+      "My card is not working at stores.",
+      "Do you know why my card payment has been declined?",
+      "I could not use my card in a store.",
+      "I'm not sure why the card payment didn't work."
+    ]
+  },
+  {
+    "intent": "declined_cash_withdrawal",
+    "definition": "A requested ATM cash withdrawal was declined.",
+    "training_ids": [
+      "banking77_train_04920",
+      "banking77_train_04921",
+      "banking77_train_04923",
+      "banking77_train_04924",
+      "banking77_train_04925"
+    ],
+    "training_examples": [
+      "Why was I declined when I tried to get my money?",
+      "I could not access my money at the ATM",
+      "Why was I blocked from withdrawing from the ATM?",
+      "I tried to get funds in hard cash but it was rejected!",
+      "Why won't cash come out of the ATM?"
+    ]
+  },
+  {
+    "intent": "declined_transfer",
+    "definition": "A transfer was explicitly declined or rejected.",
+    "training_ids": [
+      "banking77_train_05541",
+      "banking77_train_05542",
+      "banking77_train_05543",
+      "banking77_train_05544",
+      "banking77_train_05545"
+    ],
+    "training_examples": [
+      "Transfer unable to be completed, states 'declined'",
+      "Why was my transfer request decline?",
+      "My transfer was rejected",
+      "I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?",
+      "I am having trouble doing a transfer. A \"Decline \" message appears after making the transfer."
+    ]
+  },
+  {
+    "intent": "direct_debit_payment_not_recognised",
+    "definition": "A specific direct debit is unknown or unauthorized.",
+    "training_ids": [
+      "banking77_train_04632",
+      "banking77_train_04633",
+      "banking77_train_04634",
+      "banking77_train_04636",
+      "banking77_train_04637"
+    ],
+    "training_examples": [
+      "Hi, i found a large amount payment in my old statements which i am sure was not made by me. I am aware that the time has passed but is there a way to raise a dispute for this payment now?",
+      "what is the word?",
+      "Please help my find out why there is an odd direct debit in my records.",
+      "There is a direct debit payment that I did not make.",
+      "There is a strange charge on my debit statement"
+    ]
+  },
+  {
+    "intent": "disposable_card_limits",
+    "definition": "Usage restrictions, limits or number of disposable virtual cards.",
+    "training_ids": [
+      "banking77_train_04338",
+      "banking77_train_04339",
+      "banking77_train_04340",
+      "banking77_train_04343",
+      "banking77_train_04344"
+    ],
+    "training_examples": [
+      "Do the disposable cards have any restrictions on them?",
+      "How many times can I use a virtual card?",
+      "A friend was telling me about her disposable cards. What would I have to do to be able to get that feature?",
+      "What are the guidelines for the disposable cards?",
+      "Do the disposable cards have a transaction limit?"
+    ]
+  },
+  {
+    "intent": "edit_personal_details",
+    "definition": "Changing account personal information such as address, name or contact details.",
+    "training_ids": [
+      "banking77_train_03651",
+      "banking77_train_03653",
+      "banking77_train_03654",
+      "banking77_train_03656",
+      "banking77_train_03657"
+    ],
+    "training_examples": [
+      "I am here to change my adress.",
+      "I would like to change my name after marriage.",
+      "I would like to change my adress",
+      "My address details have changed and I want to update them",
+      "Where do I go to edit my personal details on my account?"
+    ]
+  },
+  {
+    "intent": "exchange_charge",
+    "definition": "Fees or charges for exchanging currencies.",
+    "training_ids": [
+      "banking77_train_08944",
+      "banking77_train_08945",
+      "banking77_train_08946",
+      "banking77_train_08947",
+      "banking77_train_08948"
+    ],
+    "training_examples": [
+      "How much is the exchange fee?",
+      "Are there any hidden extra fees for currency exchanges?",
+      "If I exchange currencies on a frequent basis can I receive a discount?",
+      "Is there any cost to change foreign money to local?",
+      "What are the currency exchange fees?"
+    ]
+  },
+  {
+    "intent": "exchange_rate",
+    "definition": "General questions about the exchange rate offered or used for currency conversion.",
+    "training_ids": [
+      "banking77_train_00292",
+      "banking77_train_00293",
+      "banking77_train_00294",
+      "banking77_train_00295",
+      "banking77_train_00296"
+    ],
+    "training_examples": [
+      "What is my money worth in other countries?",
+      "Will my money be of equal value when I travel abroad?",
+      "Do you know the rate of exchange?",
+      "What foreign exchange rate will I get on weekdays and on the weekends?",
+      "What is the exchange looking like?"
+    ]
+  },
+  {
+    "intent": "exchange_via_app",
+    "definition": "How to exchange currencies using the app.",
+    "training_ids": [
+      "banking77_train_01357",
+      "banking77_train_01358",
+      "banking77_train_01359",
+      "banking77_train_01360",
+      "banking77_train_01363"
+    ],
+    "training_examples": [
+      "Can I change from AUD to GBP?",
+      "I need to exchange between different currencies, like GBP and USD. Can I do that with your app?",
+      "How can I change to another currency?",
+      "Does the app allowing exchanges between USD and GBP",
+      "Is it possible to change from AUD to GBP?"
+    ]
+  },
+  {
+    "intent": "extra_charge_on_statement",
+    "definition": "An unexplained extra small charge or verification charge on a statement.",
+    "training_ids": [
+      "banking77_train_00571",
+      "banking77_train_00572",
+      "banking77_train_00574",
+      "banking77_train_00575",
+      "banking77_train_00577"
+    ],
+    "training_examples": [
+      "Why is there an extra fee on my statement?",
+      "Why did they charge me an extra $1?",
+      "Why do I see an extra £1 charge on my statement?",
+      "I am inquiring about a $1 charge on my statement.",
+      "What is this extra pound charge for?"
+    ]
+  },
+  {
+    "intent": "failed_transfer",
+    "definition": "A transfer failed technically or did not complete, without an explicit decline.",
+    "training_ids": [
+      "banking77_train_07428",
+      "banking77_train_07429",
+      "banking77_train_07430",
+      "banking77_train_07431",
+      "banking77_train_07432"
+    ],
+    "training_examples": [
+      "What is happening?  I have tried to transfer money 5x already.  Is the system down?  This shouldnt be happening as this is a basic transfer.",
+      "Is there a reason that my transfer failed?",
+      "Why didn't my transfer complete?",
+      "Why was I unable to finish this transfer?",
+      "I have made 5 attempts to make a very standard survey, yet I can't get it to work. What is the problem? Is there an issue related to your system?"
+    ]
+  },
+  {
+    "intent": "fiat_currency_support",
+    "definition": "Which fiat currencies can be held or supported in the account.",
+    "training_ids": [
+      "banking77_train_00880",
+      "banking77_train_00881",
+      "banking77_train_00882",
+      "banking77_train_00883",
+      "banking77_train_00884"
+    ],
+    "training_examples": [
+      "How many different currencies can I hold money in?",
+      "Do you allow currency exchanges?",
+      "How many currencies can I have money in in my account?",
+      "Is the EUR accepted for exchanges?",
+      "Is it okay to hold money in multiple currencies?"
+    ]
+  },
+  {
+    "intent": "get_disposable_virtual_card",
+    "definition": "Obtaining or learning how to use a disposable virtual card.",
+    "training_ids": [
+      "banking77_train_08371",
+      "banking77_train_08372",
+      "banking77_train_08373",
+      "banking77_train_08374",
+      "banking77_train_08375"
+    ],
+    "training_examples": [
+      "What do you use disposable cards on?",
+      "How do I get a disposable virtual card as well?",
+      "I want a disposable virtual card, how do I do that?",
+      "What are the disposable cards for?",
+      "I need a disposable virtual card. Please tell me how to order one."
+    ]
+  },
+  {
+    "intent": "get_physical_card",
+    "definition": "Whether a physical card is needed/available and how physical-card/PIN access works.",
+    "training_ids": [
+      "banking77_train_03994",
+      "banking77_train_03995",
+      "banking77_train_03996",
+      "banking77_train_03997",
+      "banking77_train_03998"
+    ],
+    "training_examples": [
+      "I'm not sure what to do about the PIN, because I don't have one yet.",
+      "Is my PIN sent separably?",
+      "Where can I get my card PIN?",
+      "my pin hasn't arrived in the post! How do I cancel it or get a new one?",
+      "Where is the card PIN located?"
+    ]
+  },
+  {
+    "intent": "getting_spare_card",
+    "definition": "Obtaining an extra/spare card in addition to an existing card.",
+    "training_ids": [
+      "banking77_train_07804",
+      "banking77_train_07805",
+      "banking77_train_07806",
+      "banking77_train_07807",
+      "banking77_train_07809"
+    ],
+    "training_examples": [
+      "Are extra charges added for sending out additional cards?",
+      "I'd like to order an additional card",
+      "I want some extra physical cards.",
+      "I would like open a second card for my daughter, how can you assist me?",
+      "Would I have to pay anything if I need an additional card?"
+    ]
+  },
+  {
+    "intent": "getting_virtual_card",
+    "definition": "Obtaining or locating a reusable virtual card.",
+    "training_ids": [
+      "banking77_train_02998",
+      "banking77_train_02999",
+      "banking77_train_03000",
+      "banking77_train_03001",
+      "banking77_train_03002"
+    ],
+    "training_examples": [
+      "I would like to order a virtual card, where can I get one?",
+      "I need to order a new virtual card, how do I do that?",
+      "How can I sign up for a virtual card?",
+      "I haven't received my virtual card yet!!",
+      "Can you give me a virtual card?"
+    ]
+  },
+  {
+    "intent": "lost_or_stolen_card",
+    "definition": "A card is lost or stolen; reporting or blocking it.",
+    "training_ids": [
+      "banking77_train_01475",
+      "banking77_train_01476",
+      "banking77_train_01477",
+      "banking77_train_01479",
+      "banking77_train_01481"
+    ],
+    "training_examples": [
+      "Has there been any activity on my card today?",
+      "I lost my wallet and all my cards were in it.",
+      "I'm panicking!  I lost my card!  Help!",
+      "How do I replace a stolen card?",
+      "What's the phone number to freeze a card?"
+    ]
+  },
+  {
+    "intent": "lost_or_stolen_phone",
+    "definition": "A phone used for banking has been lost or stolen.",
+    "training_ids": [
+      "banking77_train_05251",
+      "banking77_train_05253",
+      "banking77_train_05254",
+      "banking77_train_05255",
+      "banking77_train_05258"
+    ],
+    "training_examples": [
+      "My phone was stolen, what should I do first?",
+      "I lost my phone, what should I do?",
+      "Someone has stolen my phone, what should I do?",
+      "I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?",
+      "My bag was stolen from me yesterday, so I can't use any apps or anything. I need some help."
+    ]
+  },
+  {
+    "intent": "order_physical_card",
+    "definition": "Ordering a physical card, including order cost or delivery arrangements.",
+    "training_ids": [
+      "banking77_train_08047",
+      "banking77_train_08048",
+      "banking77_train_08049",
+      "banking77_train_08050",
+      "banking77_train_08051"
+    ],
+    "training_examples": [
+      "How much does it cost for a physical card?",
+      "Where can the cards be delivered?",
+      "What do i do to get a physical card?",
+      "Can I request a card?",
+      "Do I have to pay for a physical card?"
+    ]
+  },
+  {
+    "intent": "passcode_forgotten",
+    "definition": "The app/account login passcode or password has been forgotten.",
+    "training_ids": [
+      "banking77_train_04814",
+      "banking77_train_04815",
+      "banking77_train_04816",
+      "banking77_train_04817",
+      "banking77_train_04818"
+    ],
+    "training_examples": [
+      "Help me!  I don't know what my password is.",
+      "I thought I knew my password but I guess I was wrong, what can I do now?",
+      "I am unable to access my app due to forgetting my passcode.",
+      "I can't recall my password.",
+      "What should I do if I don't know my password?"
+    ]
+  },
+  {
+    "intent": "pending_card_payment",
+    "definition": "A card payment remains pending.",
+    "training_ids": [
+      "banking77_train_05092",
+      "banking77_train_05093",
+      "banking77_train_05094",
+      "banking77_train_05096",
+      "banking77_train_05097"
+    ],
+    "training_examples": [
+      "What does it mean when a payment is pending?",
+      "Could you please tell me why my purchases from this morning say payment is pending?",
+      "The purchase I made is still pending.",
+      "There is a payment that I made that hasn't gone through yet.",
+      "How long does it actually take for a card payment to go through? There's one stuck since a couple days already that doesn't seem to move"
+    ]
+  },
+  {
+    "intent": "pending_cash_withdrawal",
+    "definition": "An ATM cash withdrawal remains pending.",
+    "training_ids": [
+      "banking77_train_00738",
+      "banking77_train_00739",
+      "banking77_train_00740",
+      "banking77_train_00741",
+      "banking77_train_00742"
+    ],
+    "training_examples": [
+      "Why is my cash withdrawal still showing as pending?",
+      "I have the cash already, my account still shows up as pending.  How can my account be still pending?",
+      "I tried to get cash out of the ATM but it is taking too long",
+      "Why is the cash withdrawal under pending?",
+      "What does it mean if my cash withdrawal does not show up properly?"
+    ]
+  },
+  {
+    "intent": "pending_top_up",
+    "definition": "A top-up remains pending rather than completed.",
+    "training_ids": [
+      "banking77_train_01928",
+      "banking77_train_01929",
+      "banking77_train_01930",
+      "banking77_train_01931",
+      "banking77_train_01932"
+    ],
+    "training_examples": [
+      "How long does a top-up take to go through?",
+      "I am under the impression that my top up is still pending",
+      "How long will it take for my money to be deposited?",
+      "i put money on my card and i dont see it on the balance",
+      "I have a top-up that's still pending and wanted to know about it."
+    ]
+  },
+  {
+    "intent": "pending_transfer",
+    "definition": "A money transfer remains pending.",
+    "training_ids": [
+      "banking77_train_05990",
+      "banking77_train_05991",
+      "banking77_train_05992",
+      "banking77_train_05993",
+      "banking77_train_05994"
+    ],
+    "training_examples": [
+      "I can't figure out why a transfer is still pending?",
+      "Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",
+      "When will my transfer finish pending?",
+      "How long do transfers take, mine just says pending?",
+      "How long does it take for a transfer to finish pending?"
+    ]
+  },
+  {
+    "intent": "pin_blocked",
+    "definition": "A card PIN is blocked after incorrect attempts; unblocking it.",
+    "training_ids": [
+      "banking77_train_01667",
+      "banking77_train_01668",
+      "banking77_train_01670",
+      "banking77_train_01671",
+      "banking77_train_01673"
+    ],
+    "training_examples": [
+      "I have exceeded the number of PIN attempts",
+      "I mistook my pin and now I am locked.  Can you unlock me?",
+      "Help me unblock my account.  I entered the PIN wrong too many times.",
+      "I locked myself out of my account, how do I unblock my PIN?",
+      "Can I reset my PIN if it is blocked?"
+    ]
+  },
+  {
+    "intent": "receiving_money",
+    "definition": "Receiving salary or other incoming payments into the account.",
+    "training_ids": [
+      "banking77_train_07333",
+      "banking77_train_07335",
+      "banking77_train_07337",
+      "banking77_train_07339",
+      "banking77_train_07340"
+    ],
+    "training_examples": [
+      "Can my salary be received here?",
+      "Salary in GBP has been received. Does it need to be configured into another place?",
+      "How can my friend give me money?",
+      "How can I receive money?",
+      "I received a transfer in GBP how do I change it to a different currency?"
+    ]
+  },
+  {
+    "intent": "request_refund",
+    "definition": "Requesting a refund, refund procedure or eligibility for a purchase.",
+    "training_ids": [
+      "banking77_train_05372",
+      "banking77_train_05373",
+      "banking77_train_05374",
+      "banking77_train_05375",
+      "banking77_train_05376"
+    ],
+    "training_examples": [
+      "How long does it take to get a refund on something I bought?",
+      "Please tell me how to get a refund for something I bought.",
+      "Can i cancel this purchase?",
+      "I want to return an item for a refund can I do that?",
+      "Can I request a refund"
+    ]
+  },
+  {
+    "intent": "reverted_card_payment?",
+    "definition": "A card payment was reversed and money returned or the purchase not completed.",
+    "training_ids": [
+      "banking77_train_06722",
+      "banking77_train_06723",
+      "banking77_train_06724",
+      "banking77_train_06725",
+      "banking77_train_06726"
+    ],
+    "training_examples": [
+      "I wanted to purchase something online but the payment was returned back to me. This has been going on for a couple of weeks. Please tell me what is going on here?",
+      "I tried to use my debit card, but the payment did not work.",
+      "Hi, I had an issue with my card payment and It shows on my account that my payment went through. Then I got contacted from the seller saying \"they did not receive my payment\" then the payment was returned to my account. so I would like to see why it did that please.",
+      "I think my card payment has been reverted",
+      "Tell me why my card payment would be reverted."
+    ]
+  },
+  {
+    "intent": "supported_cards_and_currencies",
+    "definition": "Cards or currencies accepted for topping up by card.",
+    "training_ids": [
+      "banking77_train_02869",
+      "banking77_train_02870",
+      "banking77_train_02872",
+      "banking77_train_02873",
+      "banking77_train_02876"
+    ],
+    "training_examples": [
+      "How do I use American express to top up my account?",
+      "Which currencies do you accept for adding money?",
+      "Am I able to add money into my account using my American Express?",
+      "Can I use my American Express card to add money into my account?",
+      "With what currencies can I add money?"
+    ]
+  },
+  {
+    "intent": "terminate_account",
+    "definition": "Closing or deleting the banking account.",
+    "training_ids": [
+      "banking77_train_06137",
+      "banking77_train_06139",
+      "banking77_train_06140",
+      "banking77_train_06141",
+      "banking77_train_06142"
+    ],
+    "training_examples": [
+      "How do I deactivate my account?",
+      "Are you able to delete my account?",
+      "How do I discontinue my account?",
+      "please delete account",
+      "I need you to delete my account now."
+    ]
+  },
+  {
+    "intent": "top_up_by_bank_transfer_charge",
+    "definition": "Charges for topping up the account through a bank transfer.",
+    "training_ids": [
+      "banking77_train_01817",
+      "banking77_train_01818",
+      "banking77_train_01819",
+      "banking77_train_01820",
+      "banking77_train_01821"
+    ],
+    "training_examples": [
+      "Is there a top up fee for transfer?",
+      "Will there be a charge for topping up by account with a SEPA transfer?",
+      "What are the charges for receiving a SEPA transfer?",
+      "Is there a charge for SEPA transfers?",
+      "Will I be charged a fee for a SEPA transfer?"
+    ]
+  },
+  {
+    "intent": "top_up_by_card_charge",
+    "definition": "Fees or charges for topping up by card.",
+    "training_ids": [
+      "banking77_train_09065",
+      "banking77_train_09066",
+      "banking77_train_09067",
+      "banking77_train_09068",
+      "banking77_train_09069"
+    ],
+    "training_examples": [
+      "What is the charge for using a Top up card in the US?",
+      "What is the fee for topping up a US card?",
+      "What fees are charged when I top up",
+      "Is there a charge for topping up by card?",
+      "Which US cards have top up charges?"
+    ]
+  },
+  {
+    "intent": "top_up_by_cash_or_cheque",
+    "definition": "Whether and how to add money using cash or a cheque.",
+    "training_ids": [
+      "banking77_train_07933",
+      "banking77_train_07934",
+      "banking77_train_07935",
+      "banking77_train_07936",
+      "banking77_train_07937"
+    ],
+    "training_examples": [
+      "Help me please, I need to top up cash.",
+      "Do you have any options to top up with a cheque on my account?",
+      "Is there somewhere I can send a check to add to my account?",
+      "Will a cheque suffice?",
+      "I can't find any option to top up with a cheque?"
+    ]
+  },
+  {
+    "intent": "top_up_failed",
+    "definition": "A top-up failed rather than remaining pending or being reversed.",
+    "training_ids": [
+      "banking77_train_08469",
+      "banking77_train_08470",
+      "banking77_train_08472",
+      "banking77_train_08473",
+      "banking77_train_08474"
+    ],
+    "training_examples": [
+      "Top-up is not working",
+      "My top up is not working",
+      "My top-up was rejected by an app.",
+      "For what reason did my top-up fail?",
+      "I can't add any more money."
+    ]
+  },
+  {
+    "intent": "top_up_limits",
+    "definition": "Limits on the amount or frequency of account top-ups.",
+    "training_ids": [
+      "banking77_train_02234",
+      "banking77_train_02236",
+      "banking77_train_02237",
+      "banking77_train_02238",
+      "banking77_train_02239"
+    ],
+    "training_examples": [
+      "What is the max amount of top-ups?",
+      "Can I increase my top-up maximum?",
+      "Can I top-up any amount?",
+      "What's the limit to how much I can top up?",
+      "Would I be able to top up as much as I can?"
+    ]
+  },
+  {
+    "intent": "top_up_reverted",
+    "definition": "A previously made top-up was reversed or returned.",
+    "training_ids": [
+      "banking77_train_03158",
+      "banking77_train_03160",
+      "banking77_train_03161",
+      "banking77_train_03162",
+      "banking77_train_03165"
+    ],
+    "training_examples": [
+      "For what reason did my top-up get cancelled?",
+      "Has my top-up gone through?",
+      "I went to top up my card and it was cancelled.",
+      "I didn't cancel my top-up.",
+      "My money is gone. I had topped up recently and saw it was there and went through, but now it's disappeared, what's going on?"
+    ]
+  },
+  {
+    "intent": "topping_up_by_card",
+    "definition": "How to add money by card, or basic questions about card top-ups.",
+    "training_ids": [
+      "banking77_train_04235",
+      "banking77_train_04236",
+      "banking77_train_04238",
+      "banking77_train_04239",
+      "banking77_train_04240"
+    ],
+    "training_examples": [
+      "My money I had was gone and I could not get gas!",
+      "i can not see my top up",
+      "I want to transfer money using my credit card.",
+      "I tried topping up using my card, but the money is gone?",
+      "How can my friends top up my account?"
+    ]
+  },
+  {
+    "intent": "transaction_charged_twice",
+    "definition": "The same transaction was charged or recorded twice.",
+    "training_ids": [
+      "banking77_train_06306",
+      "banking77_train_06307",
+      "banking77_train_06308",
+      "banking77_train_06310",
+      "banking77_train_06311"
+    ],
+    "training_examples": [
+      "A transaction shows duplicate times.",
+      "There is a repeat charge for the same item",
+      "How can I fix this?  There is a double charge on my account.",
+      "My husband and I went out for our weekly \"dinner and a movie,\" and it was my turn to pick up the check. Now I see that my card was charged twice. Who should I contact about negating the second charge and getting my card credited?",
+      "How do I query a payment on my card? It looks like I have paid for the same thing twice."
+    ]
+  },
+  {
+    "intent": "transfer_fee_charged",
+    "definition": "A fee was charged for a money transfer.",
+    "training_ids": [
+      "banking77_train_07161",
+      "banking77_train_07162",
+      "banking77_train_07163",
+      "banking77_train_07164",
+      "banking77_train_07165"
+    ],
+    "training_examples": [
+      "I was transferring some money to a friend, which I thought would be free, but I see there is a charge.  What's up with that?",
+      "There is a fee for a transfer, please explain that to me.",
+      "I didn't know there was a charge for tranferring. What is the charge?",
+      "I transferred money, why was charged for an extra fee?",
+      "When I made a transfer I was charged extra."
+    ]
+  },
+  {
+    "intent": "transfer_into_account",
+    "definition": "How to transfer money from a bank into this account, including account details.",
+    "training_ids": [
+      "banking77_train_07565",
+      "banking77_train_07566",
+      "banking77_train_07568",
+      "banking77_train_07570",
+      "banking77_train_07571"
+    ],
+    "training_examples": [
+      "I want to transfer money. How do I do that for my account?",
+      "How do I transfer money into my account?",
+      "I have an account that is empty of funds. Can I transfer some from another bank?",
+      "Whats the transfer process",
+      "How can you assist me on topping up on bank transfers to my account?"
+    ]
+  },
+  {
+    "intent": "transfer_not_received_by_recipient",
+    "definition": "A recipient has not received a sent transfer.",
+    "training_ids": [
+      "banking77_train_02699",
+      "banking77_train_02701",
+      "banking77_train_02702",
+      "banking77_train_02703",
+      "banking77_train_02704"
+    ],
+    "training_examples": [
+      "What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.",
+      "How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.",
+      "I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number definitely is the right one, I've checked that already.",
+      "I have done a transfer within the country the day before yesterday, but it's still not there yet. Can you please check what's going on with that, the account number is the right one, I've checked that several times already.",
+      "My money transaction hasn't arrived."
+    ]
+  },
+  {
+    "intent": "transfer_timing",
+    "definition": "General expected processing time for a money transfer.",
+    "training_ids": [
+      "banking77_train_06594",
+      "banking77_train_06595",
+      "banking77_train_06596",
+      "banking77_train_06599",
+      "banking77_train_06600"
+    ],
+    "training_examples": [
+      "How long am I to wait before the transfer gets to my account?",
+      "Will the transfer show up in my account soon?",
+      "What time will a transfer from the US take?",
+      "When does my transfer from the US arrive in my account?",
+      "I desperately need to transfer something from China, Please give me the wait time."
+    ]
+  },
+  {
+    "intent": "unable_to_verify_identity",
+    "definition": "Identity verification is failing or cannot be completed.",
+    "training_ids": [
+      "banking77_train_03892",
+      "banking77_train_03893",
+      "banking77_train_03894",
+      "banking77_train_03895",
+      "banking77_train_03896"
+    ],
+    "training_examples": [
+      "Can you help me with proving my identity?",
+      "What proof do you need for my identification?",
+      "Are there any reasons that my identity wouldn't be accepted even though everything I've provided is factual?",
+      "I am having some difficulty verifying my id.",
+      "I am not able to verify my id. Why?"
+    ]
+  },
+  {
+    "intent": "verify_my_identity",
+    "definition": "How to verify identity and which identity documents/procedures are required.",
+    "training_ids": [
+      "banking77_train_09770",
+      "banking77_train_09771",
+      "banking77_train_09772",
+      "banking77_train_09773",
+      "banking77_train_09775"
+    ],
+    "training_examples": [
+      "What do you require for identity verification?",
+      "How can I prove I am me?",
+      "I need to verify my identity. How do I do that?",
+      "How do I verify my identity?",
+      "I'm not sure how to complete the identity checks process."
+    ]
+  },
+  {
+    "intent": "verify_source_of_funds",
+    "definition": "Providing evidence or verification of where money/funds originated.",
+    "training_ids": [
+      "banking77_train_06481",
+      "banking77_train_06482",
+      "banking77_train_06484",
+      "banking77_train_06485",
+      "banking77_train_06486"
+    ],
+    "training_examples": [
+      "where exactly does money come from",
+      "Where did my money come from?",
+      "What are the sources for the funds in my account?",
+      "need to know where money comes from",
+      "Show me how to look at the source of my current funds?"
+    ]
+  },
+  {
+    "intent": "verify_top_up",
+    "definition": "Verifying a card used to top up or locating its verification code.",
+    "training_ids": [
+      "banking77_train_07678",
+      "banking77_train_07679",
+      "banking77_train_07680",
+      "banking77_train_07681",
+      "banking77_train_07682"
+    ],
+    "training_examples": [
+      "Do you know how I can verify that I did a top-up to my card?",
+      "where is the code for verifying the top up card?",
+      "The top-up card is verified how?",
+      "Tell me about verifying top-up",
+      "What is the verification code for my top up card?"
+    ]
+  },
+  {
+    "intent": "virtual_card_not_working",
+    "definition": "A virtual/disposable card fails to work.",
+    "training_ids": [
+      "banking77_train_08168",
+      "banking77_train_08169",
+      "banking77_train_08170",
+      "banking77_train_08171",
+      "banking77_train_08173"
+    ],
+    "training_examples": [
+      "Can I use my virtual card to complete transactions for memberships?",
+      "Why won't my virtual card work?",
+      "My virtual card is just not going through.",
+      "My virtual card isn't working.",
+      "My disposable virtual card got rejected"
+    ]
+  },
+  {
+    "intent": "visa_or_mastercard",
+    "definition": "Choosing or identifying the card network: Visa versus Mastercard.",
+    "training_ids": [
+      "banking77_train_04100",
+      "banking77_train_04101",
+      "banking77_train_04103",
+      "banking77_train_04104",
+      "banking77_train_04105"
+    ],
+    "training_examples": [
+      "Is there a way I can have a mastercard?",
+      "is it just visa or can i also use mastercard?",
+      "I prefer using Mastercard, can I substitute?",
+      "I prefer Mastecard.",
+      "may I have a Visa and a Mastercard from you."
+    ]
+  },
+  {
+    "intent": "why_verify_identity",
+    "definition": "Why identity verification is required or concerns about that requirement.",
+    "training_ids": [
+      "banking77_train_03771",
+      "banking77_train_03772",
+      "banking77_train_03773",
+      "banking77_train_03775",
+      "banking77_train_03776"
+    ],
+    "training_examples": [
+      "Why do you have an identity check?",
+      "I do not feel comfortable verifying my identity.",
+      "Why on earth do you need so much personal id info from me?",
+      "I answered so many questions about my identity. Why do you need this info?",
+      "Why do you have the identity check"
+    ]
+  },
+  {
+    "intent": "wrong_amount_of_cash_received",
+    "definition": "An ATM dispensed a different amount of cash than requested.",
+    "training_ids": [
+      "banking77_train_02332",
+      "banking77_train_02333",
+      "banking77_train_02334",
+      "banking77_train_02335",
+      "banking77_train_02336"
+    ],
+    "training_examples": [
+      "my atm transaction was wrong",
+      "why did i only get 20.00",
+      "Why is my cash request and the amount I received different?",
+      "I tried to withdraw $100, all it gave me was $20.",
+      "The ATM didn't give me enough money."
+    ]
+  },
+  {
+    "intent": "wrong_exchange_rate_for_cash_withdrawal",
+    "definition": "An incorrect or unexpectedly poor exchange rate on an ATM withdrawal.",
+    "training_ids": [
+      "banking77_train_08208",
+      "banking77_train_08209",
+      "banking77_train_08210",
+      "banking77_train_08212",
+      "banking77_train_08213"
+    ],
+    "training_examples": [
+      "The wrong exchange rate was applied to me while pulling out cash.",
+      "I got less cash because of the exchange rate.",
+      "Why is the fee for taking money out so high?  I feel I was overcharged and I would have never used this ATM if I would have known ahead of time.",
+      "When I got my cash, the amount was not what it should have been, based on the exchange rate.",
+      "I tried using a foreign currency at an ATM, but the ATM provided me an incorrect rate. Why is that?"
+    ]
+  }
+]

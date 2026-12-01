@@ -1,0 +1,501 @@
+profile,sample_id,text,reference,parsed_intent,raw,outcome,tags,review_rationale,reviewed_by
+llama32:zs_enforced,banking77_test_02828,"I need to use a European card for a top up, what will the charge be?",top_up_by_card_charge,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00618,What are the fees for top-ups?,top_up_by_bank_transfer_charge,top_up_by_card_charge,"{
+  ""intent"": ""top_up_by_card_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00149,I wasn't applied the correct exchange rate for an item I bought,card_payment_wrong_exchange_rate,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01240,What do I do with my card PIN?,get_physical_card,change_pin,"{
+  ""intent"": ""change_pin""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01164,Can I make transfers before identity verification?,why_verify_identity,unable_to_verify_identity,"{
+  ""intent"": ""unable_to_verify_identity""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01076,I deposited cash this morning and I am still waiting,balance_not_updated_after_cheque_or_cash_deposit,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00678,"The top-up has a definite problem! I regularly use your service and haven't had a problem before, but now the top-up just shows pending. Please tell my why it continues to show pending.",pending_top_up,top_up_limits,"{
+  ""intent"": ""top_up_limits""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00596,How do I enable contactless pay?,contactless_not_working,activate_my_card,"{
+  ""intent"": ""activate_my_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02453,What type of deposits do you accept into my account?,top_up_by_cash_or_cheque,transfer_into_account,"{
+  ""intent"": ""transfer_into_account""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00435,"I think I want AUD and not GBP, can you help?",exchange_via_app,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02595,I used an ATM in a foreign currency but the rate applied is wrong!,wrong_exchange_rate_for_cash_withdrawal,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01862,When will my transfer go through?,pending_transfer,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00191,There is a transaction for $1 and I don't know why it was charged.,extra_charge_on_statement,declined_card_payment,"{
+  ""intent"": ""declined_card_payment""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00159,I go the wrong exchange rate applied to my purchase in a foreign country.,card_payment_wrong_exchange_rate,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00522,Will you reinstate my PIN?,pin_blocked,change_pin,"{
+  ""intent"": ""change_pin""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01038,On my last transaction it seem that my top-up was not successful.,top_up_reverted,top_up_failed,"{
+  ""intent"": ""top_up_failed""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01099,Payment i did not do,card_payment_not_recognised,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02282,My transfer didn't work,failed_transfer,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02680,I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00152,I paid for something in foreign currency but noticed the exchange rate is incorrect.,card_payment_wrong_exchange_rate,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02513,Where will I find my card?,order_physical_card,get_physical_card,"{
+  ""intent"": ""get_physical_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00949,"I thought I was going to get a virtual card but I haven't received it yet, how can we resolve this?",getting_virtual_card,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02900,Why was my account charged for using an ATM?,cash_withdrawal_charge,transfer_fee_charged,"{
+  ""intent"": ""transfer_fee_charged""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01857,How long do transfer pend for?,pending_transfer,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01047,When will I see the cash I deposited this morning as available?,balance_not_updated_after_cheque_or_cash_deposit,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01973,It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?,transaction_charged_twice,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02591,I expected a higher exchange rate when I withdrew money. Can you tell me current exchange rates?,wrong_exchange_rate_for_cash_withdrawal,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01247,is my card PIN saved in the app,get_physical_card,change_pin,"{
+  ""intent"": ""change_pin""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00055,"Hello, I found the card I misplaced and I need to reactive it, how do I do that?",card_linking,activate_my_card,"{
+  ""intent"": ""activate_my_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00815,Why did I have to pay more when I do it with my card?,card_payment_fee_charged,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01863,What is the cause that the transfer shows as pending?,pending_transfer,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01483,I don't understand where this debit came from and want it removed.,direct_debit_payment_not_recognised,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00806,Why was I charged for card payment?,card_payment_fee_charged,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01027,The app reverted my action when I topped up.,top_up_reverted,top_up_failed,"{
+  ""intent"": ""top_up_failed""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01472,What ATMs will accept this type of card?,atm_support,card_acceptance,"{
+  ""intent"": ""card_acceptance""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00520,How do I get my PIN unlocked?,pin_blocked,change_pin,"{
+  ""intent"": ""change_pin""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01679,"My things were stolen yesterday and I can't use any apps or anything, so I am going to need some help.",lost_or_stolen_phone,lost_or_stolen_card,"{
+  ""intent"": ""lost_or_stolen_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00541,Help! I forgot my PIN and have been locked out of using my card.,pin_blocked,change_pin,"{
+  ""intent"": ""change_pin""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01571,"Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.",declined_cash_withdrawal,activate_my_card,"{
+  ""intent"": ""activate_my_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01492,"Even though it's late, I wanted to see about disputing a charge. I was just looking through my transactions over the past couple of months and noticed a pretty large amount that was not completed by me. Is this possibly something I can still do.",direct_debit_payment_not_recognised,disposable_card_limits,"{
+  ""intent"": ""disposable_card_limits""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02687,When will my transfer be available in my account.,balance_not_updated_after_bank_transfer,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01208,app does not recognize me,unable_to_verify_identity,passcode_forgotten,"{
+  ""intent"": ""passcode_forgotten""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00224,I'm not quite understanding why my cash withdrawal is showing as pending.,pending_cash_withdrawal,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02091,I'm not sure why my account has been refunded a payment for an item I've already received about 2 weeks ago. Can you please tell me what is going on?,reverted_card_payment?,Refund_not_showing_up,"{
+  ""intent"": ""Refund_not_showing_up""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02419,May I have another card?,getting_spare_card,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00648,What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending.,pending_top_up,top_up_limits,"{
+  ""intent"": ""top_up_limits""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01672,Someone stole my cards!,lost_or_stolen_phone,lost_or_stolen_card,"{
+  ""intent"": ""lost_or_stolen_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00412,If I wanted to make a change from GBP to AUD what is the process?,exchange_via_app,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02492,"For physical cards, do you charge?",order_physical_card,card_payment_fee_charged,"{
+  ""intent"": ""card_payment_fee_charged""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01290,What steps must I follow to get a Visa credit card?,visa_or_mastercard,activate_my_card,"{
+  ""intent"": ""activate_my_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02749,What do I do if I notice a strange withdrawl in my statement?,cash_withdrawal_not_recognised,extra_charge_on_statement,"{
+  ""intent"": ""extra_charge_on_statement""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02728,The app said I withdrew cash at an ATM and I didn't,cash_withdrawal_not_recognised,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01579,Why did the ATM machine fail to give me a cash withdrawal?,declined_cash_withdrawal,unable_to_verify_identity,"{
+  ""intent"": ""unable_to_verify_identity""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02565,Hello. I'm on holiday and didn't bring any cash with me. I need to withdrawal my home currency from one of your machines. Do you have any that will do this and is there a charge?,wrong_exchange_rate_for_cash_withdrawal,country_support,"{
+  ""intent"": ""country_support""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00935,Is this where I order a virtual card?,getting_virtual_card,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00316,When will my card arrive?,card_delivery_estimate,card_arrival,"{
+  ""intent"": ""card_arrival""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00229,I have a pending transaction in my app. How is it still pending if I pulled the cash out from the ATM earlier?,pending_cash_withdrawal,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02955,What would the price be for an expired card replacement and how long will it take me to get it?,card_about_to_expire,card_delivery_estimate,"{
+  ""intent"": ""card_delivery_estimate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01087,I found an unauthorized card payment,card_payment_not_recognised,declined_card_payment,"{
+  ""intent"": ""declined_card_payment""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01271,When do I receive my PIN,get_physical_card,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00414,Is it possible to change to another currency?,exchange_via_app,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00562,what is required documents for new card process ?,contactless_not_working,verify_my_identity,"{
+  ""intent"": ""verify_my_identity""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01995,I recently got charged twice from a restaurant that I was at this week and I would like for one of those payments to be removed from my account.,transaction_charged_twice,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02800,Is there a fee for using a European bank card to top up?,top_up_by_card_charge,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01589,Why didn't the ATM give me my money?,declined_cash_withdrawal,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00824,So what items  actually come  with  extra  fees,card_payment_fee_charged,extra_charge_on_statement,"{
+  ""intent"": ""extra_charge_on_statement""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01623,what does pending mean?,pending_card_payment,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01560,Can you tell me why you won't let me get my own money out of the money machine? I know I used the right PIN.,declined_cash_withdrawal,card_not_working,"{
+  ""intent"": ""card_not_working""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01011,Can you tell me if my top-up has been cancelled?,top_up_reverted,top_up_failed,"{
+  ""intent"": ""top_up_failed""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01215,The app will not let me into my account.,unable_to_verify_identity,activate_my_card,"{
+  ""intent"": ""activate_my_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02894,A fee was charged for my recent withdrawal.,cash_withdrawal_charge,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00345,Can I space out how often money is transferred along my travels?,automatic_top_up,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02703,Why don't I have my transfer?,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,"{
+  ""intent"": ""transfer_not_received_by_recipient""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02798,Can I exchange money from abroad without additional costs?,exchange_charge,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00849,how long do money transfers take?,transfer_not_received_by_recipient,transfer_timing,"{
+  ""intent"": ""transfer_timing""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02414,"Would I be able to get another card for my account, so I could give one to my daughter?",getting_spare_card,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00825,How do I avoid getting charged a fee on my card?,card_payment_fee_charged,top_up_by_card_charge,"{
+  ""intent"": ""top_up_by_card_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02101,what happens to the funds if a merchant refuses the payment,reverted_card_payment?,transfer_fee_charged,"{
+  ""intent"": ""transfer_fee_charged""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01678,I got mugged yesterday and can't use the app.,lost_or_stolen_phone,lost_or_stolen_card,"{
+  ""intent"": ""lost_or_stolen_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01222,I am having difficulties to verify my identity.,unable_to_verify_identity,verify_my_identity,"{
+  ""intent"": ""verify_my_identity""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02832,What are the fees of using an international card to add money?,top_up_by_card_charge,exchange_charge,"{
+  ""intent"": ""exchange_charge""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02502,Can I get a physical card through this app?,order_physical_card,get_physical_card,"{
+  ""intent"": ""get_physical_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01041,How come I don't see my deposit in my account yet?,balance_not_updated_after_cheque_or_cash_deposit,balance_not_updated_after_bank_transfer,"{
+  ""intent"": ""balance_not_updated_after_bank_transfer""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01424,"The transactions showing up are strange, I think my card was used without me knowing.",compromised_card,declined_card_payment,"{
+  ""intent"": ""declined_card_payment""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00264,Am I able to exchange currencies?,fiat_currency_support,exchange_rate,"{
+  ""intent"": ""exchange_rate""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01090,There are some payments with my card that I don't know where they are coming from. Just checked today and it's been since a couple days as well! What to I do? Can I revert this retrospectively? My card needs to be frozen immediately as well!,card_payment_not_recognised,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01375,What is the maximum number of transactions I can make with one card?,disposable_card_limits,supported_cards_and_currencies,"{
+  ""intent"": ""supported_cards_and_currencies""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01771,Why is my refund missing from my  statement?,Refund_not_showing_up,request_refund,"{
+  ""intent"": ""request_refund""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01217,I cannot prove my own identity.,unable_to_verify_identity,verify_my_identity,"{
+  ""intent"": ""verify_my_identity""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00304,When will the card arrive?,card_delivery_estimate,card_arrival,"{
+  ""intent"": ""card_arrival""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01016,I think my top-up was cancelled.,top_up_reverted,top_up_failed,"{
+  ""intent"": ""top_up_failed""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02528,I was at the store earlier and my virtual card didn't work. What's the solution for this problem?,virtual_card_not_working,get_disposable_virtual_card,"{
+  ""intent"": ""get_disposable_virtual_card""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01367,Do these virtual cards have any caps on using them?,disposable_card_limits,supported_cards_and_currencies,"{
+  ""intent"": ""supported_cards_and_currencies""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01019,I went to top up and it is no longer there.  Was it sent back?,top_up_reverted,top_up_failed,"{
+  ""intent"": ""top_up_failed""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02917,"When I got cash, I'm pretty sure there was a glitch that overcharged me.",cash_withdrawal_charge,wrong_amount_of_cash_received,"{
+  ""intent"": ""wrong_amount_of_cash_received""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02266,How do I deposit my paycheck to this account?,receiving_money,transfer_into_account,"{
+  ""intent"": ""transfer_into_account""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_01752,I can't transfer money from my account.,declined_transfer,transfer_into_account,"{
+  ""intent"": ""transfer_into_account""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02881,How come I was charged extra when I withdrew cash?,cash_withdrawal_charge,extra_charge_on_statement,"{
+  ""intent"": ""extra_charge_on_statement""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_02089,Why has my card payment been cancelled?,reverted_card_payment?,cancel_transfer,"{
+  ""intent"": ""cancel_transfer""
+}",valid_incorrect,,,
+llama32:zs_enforced,banking77_test_00697,Is there a way to revert my transaction from this morning?,cancel_transfer,reverted_card_payment?,"{
+  ""intent"": ""reverted_card_payment?"" 
+}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00638,Can you tell me the total cost of a transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,"{""intent"":""transfer_fee_charged""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00236,My account was charged for a withdraw I tried to make that was decline.,pending_cash_withdrawal,declined_cash_withdrawal,"{""intent"":""declined_cash_withdrawal""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01485,"im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please.",direct_debit_payment_not_recognised,compromised_card,"{""intent"":""compromised_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01338,"i know i entered the right info, but my top up isn't in my balance",topping_up_by_card,pending_top_up,"{""intent"":""pending_top_up""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01255,And what about the Card's PIN?,get_physical_card,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00717,I don't want the transaction to go through now,cancel_transfer,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00622,How much am I charged for a SEPA transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,"{""intent"":""transfer_fee_charged""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02939,"I will need to get a new card soon, how do I order?",card_about_to_expire,order_physical_card,"{""intent"":""order_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00603,If I make a top-up are there charges applied?,top_up_by_bank_transfer_charge,top_up_by_card_charge,"{""intent"":""top_up_by_card_charge""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02187,I couldn't make a transfer to a beneficiary!,beneficiary_not_allowed,failed_transfer,"{""intent"":""failed_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00271,Can I exchange currencies?,fiat_currency_support,exchange_via_app,"{""intent"":""exchange_via_app""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00264,Am I able to exchange currencies?,fiat_currency_support,exchange_via_app,"{""intent"":""exchange_via_app""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00611,How much am I charged to receive money?,top_up_by_bank_transfer_charge,transfer_fee_charged,"{""intent"":""transfer_fee_charged""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01227,How do I show this stupid system that this is really my identity?,unable_to_verify_identity,verify_my_identity,"{""intent"":""verify_my_identity""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01296,Am I allowed to use any card to make a payment?,visa_or_mastercard,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02675,"I really need money from my card today, but my card is getting declined. Please help!!",top_up_failed,card_not_working,"{""intent"":""card_not_working""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00250,Where can I exchange my money for EUR?,fiat_currency_support,exchange_via_app,"{""intent"":""exchange_via_app""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01107,I have an unauthorized transaction on my statement,card_payment_not_recognised,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02183,Why did I receive an error message saying that my transfer was not possible?,beneficiary_not_allowed,failed_transfer,"{""intent"":""failed_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01236,The app won't let me log in as myself.,unable_to_verify_identity,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02338,How do I top up my card?,transfer_into_account,topping_up_by_card,"{""intent"":""topping_up_by_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01489,I may have a fraud charge on my debit statement.,direct_debit_payment_not_recognised,card_payment_not_recognised,"{""intent"":""card_payment_not_recognised""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00041,I would like to reactivate my card.,card_linking,activate_my_card,"{""intent"":""activate_my_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00852,transaction failed?,transfer_not_received_by_recipient,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02987,"I got my American Express in Apple Pay, why is top up not working?",apple_pay_or_google_pay,top_up_failed,"{""intent"":""top_up_failed""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01755,I tried to buy something online yesterday but it wouldn't stop saying declined. Tried again today but same thing happened. What's Broken?,declined_transfer,declined_card_payment,"{""intent"":""declined_card_payment""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02852,WHAT CAN I DO AFTER THE CARD MISSING,activate_my_card,lost_or_stolen_card,"{""intent"":""lost_or_stolen_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00845,How long does it take for a transfer to get to a recipient?,transfer_not_received_by_recipient,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01215,The app will not let me into my account.,unable_to_verify_identity,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01739,When I try and to buy something using my card it keeps getting declined.,declined_transfer,declined_card_payment,"{""intent"":""declined_card_payment""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_03053,how do i get a card if i am in the usa,country_support,order_physical_card,"{""intent"":""order_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00610,Do I have to pay any fees in order to receive money?,top_up_by_bank_transfer_charge,receiving_money,"{""intent"":""receiving_money""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02027,Where are my funds coming from? I need to know.,verify_source_of_funds,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00615,Are there charges for receiving a SEPA transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,"{""intent"":""transfer_fee_charged""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01864,When will the transfer be completed?,pending_transfer,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01792,It's been a week and I have done everything that I was asked to do and still nothing. I have contacted the seller and have not gotten a response. Please understand my frustration and put the money back in my account.,Refund_not_showing_up,request_refund,"{""intent"":""request_refund""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01412,How can I stop fraud on my account right now?,compromised_card,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00305,Send my card as soon as you are able to.,card_delivery_estimate,order_physical_card,"{""intent"":""order_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02437,My daughter needs a card. Can I give her one of mine that's linked to my account?,getting_spare_card,age_limit,"{""intent"":""age_limit""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00687,I would like to revert a transaction I did this morning,cancel_transfer,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02024,How can I view the source of my available funds?,verify_source_of_funds,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00592,How do I use contactless payments?,contactless_not_working,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01523,My passcode doesn't seem to be working,passcode_forgotten,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01868,How long does a transfer take to be confirmed?,pending_transfer,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01074,How long does it take to process cheque deposits?,balance_not_updated_after_cheque_or_cash_deposit,top_up_by_cash_or_cheque,"{""intent"":""top_up_by_cash_or_cheque""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00537,"I attempted to use my card while I was intoxicated, and I failed to input my PIN, and the machine kept my card. How soon can I have it back?",pin_blocked,card_swallowed,"{""intent"":""card_swallowed""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00314,I need it delivered by Saturday.,card_delivery_estimate,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01283,Do you guys accept Visa or Mastercard?,visa_or_mastercard,supported_cards_and_currencies,"{""intent"":""supported_cards_and_currencies""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01516,Someone has taken my money and I don't know who,direct_debit_payment_not_recognised,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00595,How do I use contactless pay?,contactless_not_working,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02940,going to need a new card what are the fees and time it takes,card_about_to_expire,order_physical_card,"{""intent"":""order_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00621,What is the fee to receive money?,top_up_by_bank_transfer_charge,receiving_money,"{""intent"":""receiving_money""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02756,There is a problem with my card. Somebody has removed money from my account in a town I haven't been to. Can you please freeze my account immediately?,cash_withdrawal_not_recognised,compromised_card,"{""intent"":""compromised_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02813,What are the top-up fees?,top_up_by_card_charge,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02351,How does a transfer work?,transfer_into_account,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01876,I am still waiting for a money transfer to show,pending_transfer,balance_not_updated_after_bank_transfer,"{""intent"":""balance_not_updated_after_bank_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00868,Is there a reason why my transaction is taking so long?,transfer_not_received_by_recipient,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02010,How can I tell where my funds came from?,verify_source_of_funds,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01851,How long can an EU transfer take?,pending_transfer,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01193,Do I need to verify my identity?,why_verify_identity,verify_my_identity,"{""intent"":""verify_my_identity""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01419,"I see random purchases to my account, was it hacked?",compromised_card,card_payment_not_recognised,"{""intent"":""card_payment_not_recognised""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00542,"My account is blocked, how do I log in now",pin_blocked,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00899,How can I use American Express to add money to my account?,supported_cards_and_currencies,topping_up_by_card,"{""intent"":""topping_up_by_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02637,how many transactions can i make with a disposable card,get_disposable_virtual_card,disposable_card_limits,"{""intent"":""disposable_card_limits""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02682,How long will it take for my transferred money to show up?,balance_not_updated_after_bank_transfer,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00682,Can I cancel my transaction?,cancel_transfer,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00597,Do I need to make a regular payment before a contactless one?,contactless_not_working,activate_my_card,"{""intent"":""activate_my_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01290,What steps must I follow to get a Visa credit card?,visa_or_mastercard,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01060,Where is my deposit?,balance_not_updated_after_cheque_or_cash_deposit,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00710,My transaction needs to be canceled.,cancel_transfer,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02451,How do I pay by check?,top_up_by_cash_or_cheque,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01678,I got mugged yesterday and can't use the app.,lost_or_stolen_phone,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02748,"Can anyone help me, I lost my wallet and they've started withdrawing from my account.",cash_withdrawal_not_recognised,compromised_card,"{""intent"":""compromised_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01491,Weird charges are appearing in my debit account.,direct_debit_payment_not_recognised,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00633,Is a SWIFT transfer okay?,top_up_by_bank_transfer_charge,receiving_money,"{""intent"":""receiving_money""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01758,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,declined_card_payment,"{""intent"":""declined_card_payment""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_03048,Now that I live in the US how can I get a card?,country_support,order_physical_card,"{""intent"":""order_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02186,Why isn't my transfer going through? I get a message saying it's not possible. I've had no issues in the past.,beneficiary_not_allowed,failed_transfer,"{""intent"":""failed_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02034,Where do my funds come from?,verify_source_of_funds,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02079,When will money be available in my account?,transfer_timing,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00255,How do I change currencies to euros?,fiat_currency_support,exchange_via_app,"{""intent"":""exchange_via_app""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00641,My card was topped this morning but I can't see the funds. Why didn't it complete?,pending_top_up,top_up_failed,"{""intent"":""top_up_failed""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02173,Why isn't my transfer not going through? I keep getting an error message.,beneficiary_not_allowed,failed_transfer,"{""intent"":""failed_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00148,I'm pretty sure something went wrong with my exchange. I changed Russian Ruble to UK pounds and was charged way too much!,card_payment_wrong_exchange_rate,exchange_charge,"{""intent"":""exchange_charge""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02164,I had a transfer blocked,beneficiary_not_allowed,declined_transfer,"{""intent"":""declined_transfer""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00849,how long do money transfers take?,transfer_not_received_by_recipient,transfer_timing,"{""intent"":""transfer_timing""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01118,What is the payment in my account that I did not do?,card_payment_not_recognised,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00709,How do i cancel my transaction?,cancel_transfer,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00276,How do I accept exchanges to EU?,fiat_currency_support,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_00628,Will I be charged for a SEPA transfer?,top_up_by_bank_transfer_charge,transfer_fee_charged,"{""intent"":""transfer_fee_charged""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02417,"My daughter would like a card as well, how can we make this happen?",getting_spare_card,age_limit,"{""intent"":""age_limit""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02500,How much does it cost in fees to use your card?,order_physical_card,None_of_the_above,"{""intent"":""None_of_the_above""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01499,"A couple weeks ago some money was deducted from my account by some seller that I don't remember. I'm pretty sure I didn't do that, but is it possible to trace back who that is just to make sure?",direct_debit_payment_not_recognised,card_payment_not_recognised,"{""intent"":""card_payment_not_recognised""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02253,Do I need to establish I am paid in GBP before a transfer?,receiving_money,verify_source_of_funds,"{""intent"":""verify_source_of_funds""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02751,Help!  My wallet was stolen and someone is taking money out.  I need this money!  What can I do?,cash_withdrawal_not_recognised,compromised_card,"{""intent"":""compromised_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02519,Can I get a real card?,order_physical_card,get_physical_card,"{""intent"":""get_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_02502,Can I get a physical card through this app?,order_physical_card,get_physical_card,"{""intent"":""get_physical_card""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01721,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,declined_transfer,declined_card_payment,"{""intent"":""declined_card_payment""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01344,I tried to use my card to top up but all of the money has disappeared.,topping_up_by_card,pending_top_up,"{""intent"":""pending_top_up""}",valid_incorrect,,,
+api:zs_enforced,banking77_test_01105,What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.,card_payment_not_recognised,compromised_card,"{""intent"":""compromised_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00597,Do I need to make a regular payment before a contactless one?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00173,Where did this fee come from?,extra_charge_on_statement,card_payment_fee_charged,"{""intent"": ""card_payment_fee_charged""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01485,"im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please.",direct_debit_payment_not_recognised,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01333,"I am missing some funds from my account - I tried to transfer them using my credit card number, and it disappeared.",topping_up_by_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01236,The app won't let me log in as myself.,unable_to_verify_identity,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00763,Why did I not get my cash back after I withdrew?,wrong_amount_of_cash_received,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00583,The NFC payment wouldn't work on the bus today. Help?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00551,Can I reactivate my PIN?,pin_blocked,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02503,can I have a non virtual card?,order_physical_card,getting_virtual_card,"{""intent"": ""getting_virtual_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00136,The exchange rate for my transaction last Saturday seems to have been wrong I got charged extra.  Please fix.,card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,"{""intent"": ""wrong_exchange_rate_for_cash_withdrawal""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00093,Is it a good time to exchange?,exchange_rate,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00311,When can I expect to receive my new card?,card_delivery_estimate,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00595,How do I use contactless pay?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00603,If I make a top-up are there charges applied?,top_up_by_bank_transfer_charge,top_up_by_card_charge,"{""intent"": ""top_up_by_card_charge""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01347,Cannot access my top up.,topping_up_by_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01721,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,declined_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00079,Can I link another card to my account?,card_linking,getting_spare_card,"{""intent"": ""getting_spare_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01498,There is a transaction from my account that I don't recognize can you trace back the information so I can make sure it's something I did or not?,direct_debit_payment_not_recognised,card_payment_not_recognised,"{""intent"": ""card_payment_not_recognised""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00572,Contactless isn't working for me,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02092,My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is?,reverted_card_payment?,declined_card_payment,"{""intent"": ""declined_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01834,My card payment did not complete.,declined_card_payment,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01958,WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back?,card_swallowed,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01484,what is this charge on my account,direct_debit_payment_not_recognised,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01166,Do I have to do the identity check?,why_verify_identity,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00596,How do I enable contactless pay?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02917,"When I got cash, I'm pretty sure there was a glitch that overcharged me.",cash_withdrawal_charge,wrong_exchange_rate_for_cash_withdrawal,"{""intent"": ""wrong_exchange_rate_for_cash_withdrawal""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01631,"My card is still pending, I've been waiting a while.",pending_card_payment,card_arrival,"{""intent"": ""card_arrival""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02916,I had a wrong fee charged at this ATM.,cash_withdrawal_charge,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02338,How do I top up my card?,transfer_into_account,topping_up_by_card,"{""intent"": ""topping_up_by_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02550,How do I get my disposable virtual card to work?,virtual_card_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00003,Is there a way to know when my card will arrive?,card_arrival,card_delivery_estimate,"{""intent"": ""card_delivery_estimate""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02212,Do charge fees for transfers?,transfer_fee_charged,top_up_by_bank_transfer_charge,"{""intent"": ""top_up_by_bank_transfer_charge""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02324,I don't understand the money transfer process.,transfer_into_account,beneficiary_not_allowed,"{""intent"": ""beneficiary_not_allowed""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00521,Where can I view my PIN?,pin_blocked,get_physical_card,"{""intent"": ""get_physical_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01931,How can I get my card back out?,card_swallowed,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01169,Do I have to do an identity check?,why_verify_identity,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00945,Can I get a copy of the card by email?,getting_virtual_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02675,"I really need money from my card today, but my card is getting declined. Please help!!",top_up_failed,declined_card_payment,"{""intent"": ""declined_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00462,I think I lost my card . I dont know how long it has been missing. Can you see if maybe someone else has been using it?,lost_or_stolen_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02761,whats your exchange rate,exchange_charge,exchange_rate,"{""intent"": ""exchange_rate""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02233,What extra charges are there?,transfer_fee_charged,card_payment_fee_charged,"{""intent"": ""card_payment_fee_charged""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00912,Do you accept other currencies besides US Dollars?,supported_cards_and_currencies,fiat_currency_support,"{""intent"": ""fiat_currency_support""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00339,How do I make sure I don't run out of money on my card while traveling?,automatic_top_up,card_about_to_expire,"{""intent"": ""card_about_to_expire""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02763,Where do I find the exchange rate?,exchange_charge,exchange_rate,"{""intent"": ""exchange_rate""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01054,I have paid money into my account but it doesn't show.,balance_not_updated_after_cheque_or_cash_deposit,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00312,I am waiting for my card to arrive.,card_delivery_estimate,card_arrival,"{""intent"": ""card_arrival""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01004,"Hi, i don't know what's going on i've just paid for my top up twice by accident can you help me get a refund please.",top_up_reverted,transaction_charged_twice,"{""intent"": ""transaction_charged_twice""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02835,Can I top up using an international card,top_up_by_card_charge,supported_cards_and_currencies,"{""intent"": ""supported_cards_and_currencies""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00979,"I am traveling to Germany, Will I be able to use my card there?",card_acceptance,country_support,"{""intent"": ""country_support""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02711,My transfer is pending.,balance_not_updated_after_bank_transfer,pending_transfer,"{""intent"": ""pending_transfer""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00681,Can i cancel a charge?,cancel_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02649,Why didn`t my topup go through?,top_up_failed,pending_top_up,"{""intent"": ""pending_top_up""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00156,How can I check the exchange rate applied to my transaction?,card_payment_wrong_exchange_rate,wrong_exchange_rate_for_cash_withdrawal,"{""intent"": ""wrong_exchange_rate_for_cash_withdrawal""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02105,"There must be an issue, why has my card been cancelled?",reverted_card_payment?,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01297,What are the available cards?,visa_or_mastercard,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01421,How do I freeze my card using the app?,compromised_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00368,How do I unblock my card using the app?,card_not_working,pin_blocked,"{""intent"": ""pin_blocked""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01025,I tryed to make a top-up with cryptocurrency but the payment was referted.,top_up_reverted,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00279,What countries can I travel to and have access to their currencies?,fiat_currency_support,country_support,"{""intent"": ""country_support""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01486,someone stole my money,direct_debit_payment_not_recognised,cash_withdrawal_not_recognised,"{""intent"": ""cash_withdrawal_not_recognised""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00803,"I show another charge on my card from when I used it, why?",card_payment_fee_charged,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01751,Double check your funds may be declined,declined_transfer,declined_card_payment,"{""intent"": ""declined_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01737,Trouble transferring transaction contact for help,declined_transfer,failed_transfer,"{""intent"": ""failed_transfer""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01006,The app wouldn't accept my top up.,top_up_reverted,top_up_failed,"{""intent"": ""top_up_failed""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01519,Why was my account deducted from a seller when I didn't approve of it?,direct_debit_payment_not_recognised,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00562,what is required documents for new card process ?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02045,How long until my transfer goes through?,transfer_timing,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00255,How do I change currencies to euros?,fiat_currency_support,exchange_via_app,"{""intent"": ""exchange_via_app""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02426,Can I purchase extra non-virtual cards?,getting_spare_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01851,How long can an EU transfer take?,pending_transfer,transfer_timing,"{""intent"": ""transfer_timing""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00599,Should i reinstall the payment app?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00799,Will declined funds I tried to withdraw be returned to me?,wrong_amount_of_cash_received,declined_cash_withdrawal,"{""intent"": ""declined_cash_withdrawal""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02323,"I don't understand how to top up my account, can you please explain the process?",transfer_into_account,topping_up_by_card,"{""intent"": ""topping_up_by_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02746,How do I cancel my card? There are charges on my account that I didn't make.,cash_withdrawal_not_recognised,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00333,where is theft-top option?,automatic_top_up,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02531,Can I make multiple online transactions with my virtual card?,virtual_card_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02581,I feel like too much money was taken during my currency exchange.,wrong_exchange_rate_for_cash_withdrawal,card_payment_wrong_exchange_rate,"{""intent"": ""card_payment_wrong_exchange_rate""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01296,Am I allowed to use any card to make a payment?,visa_or_mastercard,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01756,My card is being declined online. Could you tell me what might be broken or wrong with the account?,declined_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01008,"I believe my money did not go through with my top up, was there a problem on your end?",top_up_reverted,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00522,Will you reinstate my PIN?,pin_blocked,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01010,I put money into my account for the minimum balance but the application didn't accept.,top_up_reverted,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01003,"My top-up showed as complete, but it's no longer there! What's going on here?",top_up_reverted,pending_top_up,"{""intent"": ""pending_top_up""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00586,what is the charges for new card?,contactless_not_working,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01858,Why hasn't my transfer gone through yet?,pending_transfer,transfer_not_received_by_recipient,"{""intent"": ""transfer_not_received_by_recipient""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00707,I want to go back on what I did this morning,cancel_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01867,Someone transferred money to me and it doesn't show,pending_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01815,I'm really stuck. I don't know why but my card payment has not gone through.,declined_card_payment,pending_card_payment,"{""intent"": ""pending_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00264,Am I able to exchange currencies?,fiat_currency_support,exchange_via_app,"{""intent"": ""exchange_via_app""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01726,"How can I fix my card, it got declined twice.",declined_transfer,declined_card_payment,"{""intent"": ""declined_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02102,"I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",reverted_card_payment?,declined_card_payment,"{""intent"": ""declined_card_payment""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00543,Why did I get blocked?,pin_blocked,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01405,Freeze my account it's been hacked.,compromised_card,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00632,Can you tell me what the transfer policy is?,top_up_by_bank_transfer_charge,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02694,I made an out of country transfer and it hasn't went through yet.,balance_not_updated_after_bank_transfer,transfer_not_received_by_recipient,"{""intent"": ""transfer_not_received_by_recipient""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01315,What major card payments are accepted?,visa_or_mastercard,supported_cards_and_currencies,"{""intent"": ""supported_cards_and_currencies""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_02146,May I receive a different card pin,change_pin,get_physical_card,"{""intent"": ""get_physical_card""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_00718,Can I change the amount I made on a payment that I made to the payment is correct.,cancel_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01758,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,
+encoder_42:encoder,banking77_test_01496,Unknown direct deposit,direct_debit_payment_not_recognised,None_of_the_above,"{""intent"": ""None_of_the_above""}",valid_incorrect,,,

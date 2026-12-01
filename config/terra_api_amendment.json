@@ -1,0 +1,19 @@
+{
+  "amendment_date": "2026-10-27",
+  "parent_study_id": "banking77_main_v1",
+  "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "replaces_planned_model": "gpt-6.1-sol",
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "low",
+  "extension_id": "banking77_main_v1_terra_low_v1",
+  "authorized_change": "User requested GPT-6.1 Terra with low reasoning instead of GPT-6.1 Sol.",
+  "selection_rationale": "Terra was released on 2026-10-26 and has lower published token prices, making it relevant to the study of cost-sensitive intent routing. Selection does not claim measured adoption or superior accuracy.",
+  "selection_sources": [
+    "https://developers.openai.com/api/docs/changelog",
+    "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+  ],
+  "timing": "Decision recorded after completed local evaluation and the Sol technical pilot, before any final commercial API test predictions. Local test results were already known.",
+  "preserved": "Original notebook, parent protocol, local-model settings, completed predictions, Chapter 4 exports and Sol pilot remain unchanged. Prompt text, demonstrations, validation/test IDs, test order, schema, token budget, deadline, caching, scoring and first-attempt rules are reused.",
+  "pilot_policy": "Run a separate 20-case validation pilot under all three Terra conditions and review technical evidence. Sol pilot results cannot certify Terra compatibility. Incorrect predictions remain outcomes and do not justify tuning.",
+  "execution_policy": "Project setup only is authorized in this change. Neither Terra pilot nor evaluation is launched. Final evaluation remains on hold until a direct user order."
+}

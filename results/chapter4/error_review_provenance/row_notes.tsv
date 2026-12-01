@@ -1,0 +1,361 @@
+sheet	row	tag_codes	rationale
+error	0	T	The fee concerns topping up by a European card; the prediction substitutes a currency-exchange charge without an exchange being requested.
+error	1	U	The query asks about top-up fees but never states bank transfer or card; the reference and prediction require different unstated funding methods.
+error	2	G	An incorrect rate on an item already purchased is more specific than a general exchange-rate enquiry; the purchase context is lost.
+error	3	U,O	The user asks generally what to do with a PIN, not to change it; the reference groups PIN access with physical-card use.
+error	4	U,R	The question concerns permission to transfer before verification, not a failed verification attempt; eligibility and verification-purpose interpretations overlap.
+error	5	T	Cash was deposited and is still unavailable; a sent transfer not received by its recipient is a different transaction direction and mechanism.
+error	6	S	The top-up explicitly remains pending; no amount or frequency limit is mentioned.
+error	7	O,R	Enabling contactless payments is not necessarily initial physical-card activation; the reference failure definition is broader in the dataset than this how-to wording.
+error	8	U,I	The question asks which deposit types are accepted; no bank-transfer mechanism is specified, so the prediction adds one.
+error	9	O	The user wants to convert GBP into AUD; the requested operation is currency exchange rather than information about its rate.
+error	10	G,T	The ATM withdrawal and wrong rate are explicit; the generic rate label discards the withdrawal-specific complaint.
+error	11	U,S	A transfer completion-time question can describe a pending transfer or general timing; an explicit pending status is not supplied.
+error	12	S,T	An unexplained one-dollar charge is present; the query does not report a payment decline.
+error	13	G	The rate complaint concerns a completed foreign purchase; the prediction loses that card-purchase-specific context.
+error	14	O	Reinstating a PIN asks for restoration or unblocking rather than choosing a new PIN value.
+error	15	U,S	An unsuccessful top-up is stated, but a reversal or return of funds is not; the failed-versus-reverted reference boundary is unclear from the wording.
+error	16	O	The core complaint is an unauthorized payment; a refund procedure is not explicitly requested.
+error	17	S	The transfer itself did not work; the prediction assumes a completed outgoing transfer awaiting receipt.
+error	18	T	Money was transferred into the user's account and is not visible; non-receipt by an external recipient changes the direction of the complaint.
+error	19	G	The incorrect rate was applied to a purchase in foreign currency; a general rate enquiry omits the payment complaint.
+error	20	U,R	The location question does not state an ordering request; neither ordering nor the general physical-card access definition is unambiguous.
+error	21	T	A virtual card is requested without saying it must be disposable; the prediction adds a single-use card subtype.
+error	22	T	The charged fee is explicitly for ATM use, not a money transfer.
+error	23	S	The transfer is explicitly pending; the prediction treats its duration as a generic transfer-timing enquiry.
+error	24	T	The missing balance follows a cash deposit, whereas the prediction concerns bank-transfer processing time.
+error	25	M,O	A duplicate charge and a request to return the extra payment both appear; the prediction captures the remedy but loses the duplicate-charge problem.
+error	26	M,G	The user reports a poor rate on a withdrawal and also asks current rates; the prediction follows the general-rate subquestion.
+error	27	O	The question asks where an existing PIN is stored, not how to change it.
+error	28	O	A misplaced card has been recovered; reactivation overlaps linking, but the prediction misses the recovered-card context encoded by the reference.
+error	29	U,I	The extra charge is associated with card use; no currency exchange is mentioned to support the predicted exchange-charge mechanism.
+error	30	S	The transfer explicitly shows pending; the reference is a current transaction state, not only a general processing-time question.
+error	31	M,O,U	The user disputes an unknown debit and wants removal; the prediction emphasizes a refund remedy, while the text does not establish a direct-debit mechanism.
+error	32	T,I	A fee on a card payment is explicit; currency conversion is not mentioned.
+error	33	S	The app explicitly reverted the top-up action; a generic failed top-up loses the reversal state.
+error	34	T	The query concerns supported ATMs, not merchants or general places accepting card payments.
+error	35	O	Unlocking a blocked PIN is different from changing its value.
+error	36	U,I	Stolen belongings and loss of app access suggest the phone-related reference, but the stolen object is not identified; the prediction assumes a card.
+error	37	M,O	A forgotten PIN and lockout are both stated; changing a PIN does not capture the explicit blocked-access state.
+error	38	T,I	Multiple ATMs decline cash access; the prediction assumes activation is needed without evidence.
+error	39	U,I	The user disputes unauthorized historical charges; nothing describes disposable-card limits, and the direct-debit subtype is not explicit either.
+error	40	U,S	The transfer is expected in the user's account, but the query could be general incoming timing or an already late balance update.
+error	41	U,I	App recognition failure does not establish that a passcode was forgotten; login and identity-verification interpretations remain possible.
+error	42	T,S	A cash withdrawal explicitly remains pending; general transfer timing changes the transaction type.
+error	43	S	Money has already been returned for a received purchase; this is not a requested refund that has failed to appear.
+error	44	U,I	The user asks for another card without a virtual or disposable qualifier; the prediction adds an unsupported card subtype.
+error	45	S	The top-up explicitly shows pending; no top-up limit is described.
+error	46	R	The wording explicitly says cards were stolen, whereas the reference is about a phone; the model's card interpretation is textually plausible despite the benchmark mismatch.
+error	47	O	The user asks for the process of converting GBP to AUD, not the rate offered.
+error	48	T	The fee concerns obtaining a physical card, not a fee charged on a card purchase.
+error	49	U,R,I	The user asks how to get a Visa credit card; no activation problem is stated, and choosing the network versus ordering a card is ambiguous.
+error	50	T	A suspicious withdrawal is the reported transaction; the prediction replaces it with an unexplained extra statement charge.
+error	51	T	An ATM withdrawal is denied by the user as unauthorized; recipient non-receipt does not address the complaint.
+error	52	T,I	The ATM failed to dispense cash; no identity-verification process is mentioned.
+error	53	R,M	The query asks about foreign-currency cash availability and charges, not an applied wrong exchange rate; the reference definition is not clearly supported.
+error	54	T	The requested virtual card is not described as disposable; the prediction assumes that subtype.
+error	55	U	A card-arrival question can mean delivery duration or the status of an existing order; the wording does not resolve that boundary.
+error	56	T,S	The withdrawal is already shown as pending despite cash being dispensed; the prediction instead assumes transfer-recipient non-receipt.
+error	57	M,G	The question is about replacing an expired card, including price and timing; the prediction follows only the delivery-duration part.
+error	58	S	The card payment is unauthorized, not declined; recognition and authorization are distinct issues here.
+error	59	O,T	The request concerns receipt of a PIN; no disposable virtual card is mentioned.
+error	60	O	Changing to another currency asks about conversion capability or procedure rather than its price or rate.
+error	61	R,I	The wording asks about documents for a new card, not a contactless failure; identity verification is also inferred rather than stated.
+error	62	M,O	The reported issue is being charged twice; the prediction focuses on the requested refund rather than the duplicate-charge cause.
+error	63	T,I	The fee is for a card-funded top-up; European origin alone does not establish a currency-exchange charge.
+error	64	T	An ATM failed to provide cash; an outgoing transfer awaiting its recipient is a different transaction.
+error	65	U,R	The question asks generally which items have extra fees; neither a card-payment fee nor a small statement charge is explicit.
+error	66	U,I	Only the word pending is supplied, with no transaction type; a disposable-card interpretation has no textual support.
+error	67	G,T	An ATM refuses a withdrawal despite the stated correct PIN; a general card malfunction is less specific than the withdrawal problem.
+error	68	S	The user asks whether a top-up was cancelled; the prediction collapses cancellation or reversal into generic failure.
+error	69	U,I	Failure to enter an account does not establish that card activation is needed; the identity-verification reference is also not explicit.
+error	70	T,I	A fee on a withdrawal is explicit; currency exchange is not stated.
+error	71	U,R	Spacing recurring money movements suggests automation, but the wording does not clearly identify a top-up or a general transfer-duration question.
+error	72	U,T	An expected transfer is missing, but whose receipt is missing is not stated; incoming balance and external-recipient interpretations overlap.
+error	73	O	The user asks whether additional exchange costs apply; the prediction answers the rate rather than fees.
+error	74	R	The wording is a generic transfer-duration question and does not state a missing recipient payment; the predicted timing intent is textually plausible.
+error	75	T	An additional card for the account and daughter is requested; a disposable virtual subtype is not stated.
+error	76	U,T	The fee is associated with a card, but the prediction assumes a top-up context absent from the query.
+error	77	S,I	The user asks what happens to funds after merchant refusal; no money-transfer fee is mentioned.
+error	78	U,I	Mugging and inability to use the app suggest lost phone access, but the stolen object is not explicit; the prediction assumes a card.
+error	79	O	The user explicitly cannot complete identity verification; a general how-to verification label misses the failure state.
+error	80	T,I	The charge concerns adding money using an international card; no standalone currency exchange is requested.
+error	81	U,O	Obtaining a physical card overlaps availability and ordering; the broad question does not clearly distinguish those adjacent definitions.
+error	82	U,T	A deposit is missing from the balance, but cash, cheque and bank transfer are not distinguished in the wording.
+error	83	S	Strange transactions and suspected unauthorized use concern compromise, not payment rejection.
+error	84	R,O	The wording asks whether currency conversion is possible, not which fiat currencies can be held; the generic-rate prediction also does not address that operation.
+error	85	M,O	Unknown card payments, reversal and immediate freezing are all requested; the refund prediction captures only one remedy.
+error	86	U,T	The question is about a transaction-count limit, but disposability is not explicit; supported top-up cards or currencies do not answer the limit question.
+error	87	S	A previously expected refund is missing; requesting a refund is a different stage.
+error	88	O	The user cannot prove identity; generic verification instructions omit the reported difficulty.
+error	89	U	Expected arrival can mean delivery estimate or status of an ordered card; the short question does not disambiguate them.
+error	90	S	The top-up is described as cancelled; the generic failure prediction loses the reversal or cancellation state.
+error	91	O	The existing virtual card failed at a store; obtaining a disposable card does not address its malfunction.
+error	92	O,T	The user asks about caps on virtual-card use; supported funding cards and currencies are a different service question.
+error	93	S	The top-up disappeared and may have been sent back; those cues indicate reversal rather than a generic unsuccessful top-up.
+error	94	U,T	The withdrawal was overcharged, but a fee versus exchange-rate issue is unclear; receiving the wrong amount of cash is not explicitly stated.
+error	95	T	A paycheck is an incoming salary payment; generic bank-transfer instructions omit that specific receiving-money context.
+error	96	O	The user cannot transfer money out; instructions for transferring money into the account reverse the requested operation.
+error	97	T	The extra charge is explicitly tied to a cash withdrawal; the generic statement-charge prediction loses that link.
+error	98	S,O	The card payment has already been cancelled; a request to cancel a money transfer changes both state and transaction type.
+error	99	S,O,U	The user wants to undo an earlier transaction; the prediction describes an already reverted card payment and assumes a card subtype.
+error	100	R	A generic transfer-cost question does not say it is a bank-transfer top-up; the model's transfer-fee interpretation fits the literal wording.
+error	101	M,S	The withdrawal was declined but the account was charged; declined and pending-withdrawal interpretations overlap, and the charged-without-cash state remains unresolved.
+error	102	M,R	Unauthorized card charges and an unsuccessful merchant refund are explicit; compromise is plausible, whereas a direct-debit subtype is not stated.
+error	103	U,S	A top-up has not reached the balance; the text does not distinguish a basic funding issue from an explicitly pending top-up.
+error	104	U	A fragment about a card's PIN omits the requested action; the reference groups PIN access with physical-card use, but fallback does not preserve that benchmark route.
+error	105	U	The user wants a transaction stopped, but its type is unspecified; the transfer-specific definition is narrower than the wording.
+error	106	R,T	A SEPA transfer charge is explicit, but a top-up purpose is not; the generic transfer-fee prediction is plausible under the written definitions.
+error	107	U,R	Ordering a new card is explicit, while expiry or renewal is not; the predicted order intent follows the literal request.
+error	108	U,T	Top-up charges are requested without specifying bank transfer versus card; both labels require additional funding-method information.
+error	109	U	A transfer to a beneficiary failed, but no disallowed-recipient message is given; generic failure remains plausible under the written definitions.
+error	110	R,O	The user asks whether they can exchange currencies, not which currencies can be held; the conversion-service prediction is plausible.
+error	111	R,O	The literal question concerns currency conversion capability; the currency-holdings reference is not explicit in the wording.
+error	112	U,R	A fee for receiving money is requested, but the funding route is unspecified; a bank-transfer top-up is not established.
+error	113	U,O	Frustration with proving identity suggests verification difficulty, but the text can also be read as asking how to verify.
+error	114	U,R	The wording asks about payment-card acceptance rather than specifically Visa versus Mastercard; the reference network distinction is not explicit.
+error	115	R,G	A card is being declined, but a top-up is not mentioned; the broad malfunction prediction misses the decline cue and the reference adds a funding context.
+error	116	R,O	The user asks where to convert money to EUR; the written definition about supported holdings does not directly express that operation.
+error	117	U	An unauthorized statement transaction is reported, but its payment mechanism is not specified; the reference uses a broader card-payment grouping than the literal wording.
+error	118	U	A transfer-not-possible error is given without a beneficiary restriction; failure is plausible and the reference requires unstated specificity.
+error	119	U,R	The app blocks login, but no identity check is explicitly mentioned; fallback loses the dataset route while the reference interpretation remains uncertain.
+error	120	U,R	The wording explicitly asks how to top up a card without specifying a bank transfer; a card top-up interpretation is plausible.
+error	121	U,T	An unknown charge on a debit statement does not establish direct debit versus card payment; the transaction subtype is ambiguous.
+error	122	U,O	Reactivating a card can mean linking a recovered card or activation; the recovered-card cue used by the reference is absent.
+error	123	U,R	The fragment states transaction failure without recipient context; the reference adds non-receipt, and fallback discards the possible supported transfer-failure interpretation.
+error	124	M,G	The top-up failure occurs inside Apple Pay with a named card; the generic failure prediction omits the wallet-specific support context.
+error	125	R,T	An online purchase repeatedly declines; no transfer is described, making the predicted card-payment decline plausible under the written definitions.
+error	126	R	The wording describes a missing card, not activation; the predicted lost-card intent is textually plausible despite the benchmark disagreement.
+error	127	U,S	A recipient-arrival time question overlaps general transfer timing and transfer non-receipt; no overdue transaction is explicitly identified.
+error	128	U,R	Account access is blocked without an explicit identity-verification step; the reference linkage is uncertain, although fallback remains a benchmark error.
+error	129	R,T	The query explicitly describes buying with a card and being declined, rather than a money transfer; the prediction fits that literal transaction type.
+error	130	M,G	US location and obtaining a card both appear; the model follows ordering while the reference emphasizes geographic service eligibility.
+error	131	M,O	The main question is whether incoming money incurs fees; the prediction retains receiving money but loses the fee enquiry.
+error	132	R	The user asks where money originates, not how to provide verification evidence; the written source-of-funds definition is narrower than the dataset example.
+error	133	R,T	Charges for an incoming SEPA transfer are explicit, but funding the account as a top-up is not; transfer fees are a plausible literal interpretation.
+error	134	U,S	Completion timing is requested without an explicit pending status; the reference and general timing intent overlap.
+error	135	U,S	A week-long wait after contacting a seller suggests an existing refund problem, but the request to return money also supports a refund-procedure reading.
+error	136	C	Stopping active account fraud fits the supported compromised-card security-action definition; fallback rejects that available route.
+error	137	M,O	The user requests fast dispatch, linking delivery scheduling and ordering; the model follows the order action rather than the delivery constraint.
+error	138	M,O	The request is for an additional account-linked card for a daughter; the prediction focuses on child eligibility rather than the spare-card operation.
+error	139	U	Undoing a morning transaction suggests cancellation, but the text does not specify a money transfer; the narrow reference definition leaves a subtype gap.
+error	140	R	Viewing the origin of available funds is not explicitly providing source-verification evidence; fallback reflects a possible definition boundary rather than a confirmed label error.
+error	141	R,O	The query asks how to use contactless payments rather than reporting a failure; the dataset class is broader than the written malfunction definition.
+error	142	U,S	A nonworking passcode need not have been forgotten; the reference and an unspecified access problem are not fully resolved by the wording.
+error	143	U,S	A transfer-confirmation duration question can be general timing or a pending transfer; pending status is not explicit.
+error	144	M,S	The user asks about cheque-deposit processing duration; the reference concerns an unreflected balance, while the prediction concerns deposit availability or procedure.
+error	145	M,R	Incorrect PIN attempts and an ATM retaining the card are both explicit; card-swallowed directly captures the final problem even though the reference is PIN blocking.
+error	146	U	The delivery deadline is given without identifying the item; a card-delivery interpretation requires the reference context.
+error	147	U,O	Visa/Mastercard acceptance can concern supported funding cards or identifying the issued card network; the text does not state which.
+error	148	U	Unknown loss of money is stated without direct-debit or other transaction details; the reference requires more specificity than the query provides.
+error	149	R,O	This is a contactless-use how-to question, not an explicit failure; the reference category extends beyond its narrow written definition.
+error	150	U,R	Fees and timing for a new card are requested without mentioning expiry; the order prediction matches the literal wording.
+error	151	M,O	The question specifically asks the fee for receiving money; the prediction captures the incoming-payment topic but drops the charge question.
+error	152	M,U	Unrecognized removal of money and immediate freezing are both raised; compromise is plausible, while ATM withdrawal is not explicitly stated.
+error	153	U	Top-up fees are explicit, but the funding method is not; fallback fails to choose a supported fee route under this ambiguity.
+error	154	U	The transfer's direction and mechanism are unstated; the reference assumes an incoming bank transfer while the query asks only the process.
+error	155	U,S	A transfer has not appeared, but its direction and status are unspecified; pending versus incoming balance-delay interpretations overlap.
+error	156	U,S	A delayed transaction is reported without identifying it as a transfer to a recipient; the reference supplies unstated context.
+error	157	R	Finding where funds came from is not explicitly the compliance-evidence procedure described by the reference definition.
+error	158	R,S	The wording asks general EU transfer duration, with no explicit pending transaction; the prediction is plausible under the written timing definition.
+error	159	O	Whether verification is required is an eligibility or purpose question; the prediction shifts to the procedure for completing it.
+error	160	M	Unrecognized purchases and a suspicion of hacking coexist; the prediction focuses on transaction recognition while the reference emphasizes compromised credentials.
+error	161	U,R	An account is blocked and login fails, but a card PIN or incorrect PIN attempts are not mentioned; the reference adds a specific cause.
+error	162	O,T	The question names American Express as the funding card; the prediction gives a generic card top-up route and misses the compatibility issue.
+error	163	R,O	The query explicitly asks the permitted number of disposable-card transactions, not how to obtain a disposable card; the prediction matches the limit wording.
+error	164	M,S	Transferred money is missing from the balance; the prediction captures the timing subquestion while the reference emphasizes the unreflected incoming balance.
+error	165	U	Cancellation is requested without specifying a transfer versus card payment; fallback loses the dataset cancellation route under that ambiguity.
+error	166	O,R	The user asks about a prerequisite for contactless use; activation is related but not necessarily the requested operation, and no actual contactless failure is stated.
+error	167	U,R	Obtaining a Visa credit card overlaps ordering and network availability; fallback misses the reference network route, whose choice distinction is not explicit.
+error	168	U	A missing deposit is clear, but cash, cheque and bank transfer are unspecified; the reference assigns a deposit subtype absent from the query.
+error	169	U	A transaction must be cancelled, but its type is not stated; the reference's transfer-specific scope is narrower than the query.
+error	170	R,O	Paying by cheque is not the same as adding money to an account by cheque; the reference definition does not clearly match the requested operation.
+error	171	U	Mugging and lost app access suggest phone loss, but the stolen object is unstated; fallback remains incorrect under the fixed reference.
+error	172	M	Unauthorized withdrawals after wallet theft and a compromised card are related; the model prioritizes the security context over the transaction-specific complaint.
+error	173	U	Strange debit-account charges are explicit, but direct debit versus card purchase is not established; fallback declines a supported benchmark assignment.
+error	174	R,O	SWIFT-transfer acceptability is requested, not a fee; the reference is fee-specific and the predicted receiving-money direction is also unstated.
+error	175	R,T	The text explicitly describes a declined credit-card purchase, not a transfer; the prediction is plausible despite the fixed reference mismatch.
+error	176	M,G	The US residence condition is material to country support, while the prediction follows only the card-order action.
+error	177	U	The transfer fails with a not-possible message, but no disallowed beneficiary is mentioned; generic failure is a plausible literal reading.
+error	178	R	The user asks about money's origin rather than providing verification evidence; this is a possible written-definition boundary.
+error	179	U	The availability question omits a transaction type, so assigning it to transfer timing requires context not present in the query.
+error	180	R,O	The user asks how to convert to euros, not which currencies may be held; the predicted conversion operation fits the literal wording.
+error	181	U,S	The balance is missing after a top-up and completion is questioned; neither a saved pending state nor a definite failed state is explicit.
+error	182	U	A generic transfer error is stated without beneficiary restrictions; the reference assumes specificity not supplied by the wording.
+error	183	U,R	A RUB-to-GBP exchange was expensive, but a card purchase is not stated; charges and rate discrepancies also overlap in this query.
+error	184	U	A transfer was blocked, but a beneficiary-specific restriction is not given; the predicted decline is a plausible reading of the stated rejection.
+error	185	R	The query is general transfer timing and does not state a recipient's missing transaction; the prediction is textually plausible.
+error	186	U	An unauthorized account payment is reported without identifying the payment mechanism; fallback misses the benchmark route, but the card-specific reference needs additional context.
+error	187	U	The user wants to cancel a transaction but does not specify its type; the transfer-specific definition leaves ambiguity.
+error	188	U,P	The awkward exchange-to-EU wording does not clearly identify supported holdings, conversion procedure or geographic access; clarification would be needed in deployment.
+error	189	R,T	SEPA transfer charges are explicit, but a top-up purpose is absent; the generic transfer-fee prediction is plausible.
+error	190	M,O	The question asks how to obtain a card for a daughter; the model prioritizes age eligibility over the spare-card operation.
+error	191	R,U	The user asks fees for using a card rather than ordering it; the reference's order-cost definition does not directly match.
+error	192	U,T	An unrecognized seller deduction is explicit, but direct debit versus card purchase is not specified; either subtype requires additional context.
+error	193	M	Income currency, evidence and transfer receipt all appear; the prediction follows the proof-of-income aspect rather than the incoming-payment topic.
+error	194	M,U	Wallet theft, removal of money and urgent assistance support a compromise interpretation; an ATM withdrawal is not explicitly identified.
+error	195	U,O	Physical-card availability and ordering overlap in this short request; neither adjacent definition is uniquely selected by the wording.
+error	196	U,O	Obtaining a physical card through the app overlaps ordering and availability; the generic physical-card route is textually plausible.
+error	197	R,T	The query explicitly concerns repeated credit-card purchase declines, not a transfer; the predicted card-payment intent fits the wording.
+error	198	U,S	A card-funded top-up resulted in missing money, but a pending status is not stated; the prediction assumes a transaction state.
+error	199	M	Unrecognized card payments and a request to freeze the card are both explicit; the prediction prioritizes compromise/security action over the transaction complaint.
+error	200	R,O	A prerequisite for contactless use is requested rather than an explicit failure; the reference category is broader than its written malfunction definition.
+error	201	U	An unexplained fee is reported without identifying its cause or amount; a card-payment fee is an unsupported subtype assumption.
+error	202	R,M	Unauthorized card charges and failed merchant reimbursement are explicit, but a direct-debit mechanism is not; fallback misses the broad supported fraud complaint.
+error	203	U,S	The user attempted a card-number-funded transfer and funds disappeared; a top-up context is plausible but the exact transaction state is unclear.
+error	204	U,R	The app blocks login without an explicit verification step; the reference assumes an identity-verification connection.
+error	205	U,R	Not getting cash back after a withdrawal can mean no cash, a refund or an amount discrepancy; the reference is more specific than the text.
+error	206	C,P	An NFC payment failure is a contactless-payment failure; fallback misses a clear supported paraphrase.
+error	207	C,O	Reactivating a PIN asks to restore its usability, fitting unblocking more closely than an unsupported-topic fallback.
+error	208	N,T	The phrase non virtual explicitly requests a physical card; the prediction selects the negated card type.
+error	209	U,T	A wrong rate on a transaction is reported without ATM context; the prediction assumes cash withdrawal, while the card subtype in the reference is also unstated.
+error	210	U	The question concerns exchange timing or rate suitability, but does not explicitly ask a quoted rate; the reference groups this under general exchange-rate enquiries.
+error	211	C	Expected receipt of a new card is directly covered by delivery estimation; fallback rejects a clear supported request.
+error	212	R,O	This asks how to use contactless pay rather than describing malfunction; the reference definition is narrower than the dataset grouping.
+error	213	U,T	Top-up fees are requested without specifying the funding method; card and bank-transfer fee routes require different unstated details.
+error	214	U	The fragment says a top-up cannot be accessed, without a funding method or failure state; the precise reference route is not established.
+error	215	R,T	A declined credit-card purchase is explicit and a transfer is not; fallback is still a benchmark error, but the reference definition is in tension with the wording.
+error	216	O	Linking an existing additional card differs from obtaining a spare card; the model follows the word another rather than the requested linking operation.
+error	217	U,T	An unknown account transaction is reported without identifying direct debit or card payment; the payment mechanism is underspecified.
+error	218	C	The query explicitly states contactless is not working; fallback rejects a direct match to a supported definition.
+error	219	R,S	The text explicitly describes a declined purchase rather than a reversed payment; the prediction is textually plausible despite the fixed reference.
+error	220	U,S	A card payment did not complete, but no explicit decline, pending status or reversal is given; fallback loses the dataset decline route.
+error	221	U	An item disappeared into the ATM during withdrawal and retrieval is requested, suggesting card retention; the pronoun does not identify the object unambiguously.
+error	222	U	An unexplained account charge is stated without a direct-debit mechanism; the reference is more specific than the text.
+error	223	C,O	Whether an identity check is required fits verification necessity, not an unsupported-topic fallback.
+error	224	R,O	Enabling contactless payments is a supported banking how-to, but the reference's literal failure definition is not fully expressed.
+error	225	U,T	A withdrawal was overcharged; an exchange-rate cause is possible but not stated, whereas the reference treats it as a fee.
+error	226	U,T	A card being pending could refer to payment status or card fulfilment; the prediction assumes delivery without an order being specified.
+error	227	C	The wrong fee was charged at an ATM; the supported cash-withdrawal fee route is explicit.
+error	228	U,R	The query asks how to top up a card without naming a bank transfer; the prediction follows that literal card top-up operation.
+error	229	C	The user asks to make an existing disposable virtual card work; a supported virtual-card malfunction route is available.
+error	230	U	A request to know card arrival can concern order tracking or a general estimate; the wording leaves that adjacent-label boundary open.
+error	231	U,T	Transfer fees are explicit, while topping up the account by bank transfer is not; the prediction adds a funding purpose.
+error	232	U,I	The user asks to understand the transfer process; no beneficiary restriction is stated to support the prediction.
+error	233	R,O	Viewing a PIN is not unblocking a PIN; the predicted general PIN-access category is plausible under the written definitions.
+error	234	U	Getting a card back out suggests retention, but the retaining object is unstated; fallback misses the likely supported ATM-retention context.
+error	235	C,O	The question concerns the requirement to undergo identity verification; fallback rejects an available verification-necessity route.
+error	236	U,R	An emailed card copy may mean virtual-card provision but does not clearly identify a reusable virtual card; the reference requires interpretation.
+error	237	R,T	The text names a declined card rather than a top-up; the prediction matches the literal decline complaint despite the reference mismatch.
+error	238	C,M	The card is explicitly lost, with a secondary concern about possible misuse; fallback misses the direct lost-card request.
+error	239	R	The query literally asks the exchange rate, not fees; the prediction matches the written rate definition while the reference is charge-specific.
+error	240	U,T	Extra charges are requested without a transaction type; both transfer and card-payment fee categories add unstated context.
+error	241	U,T	Currency acceptance is asked without identifying account holdings or card-funded top-ups; the reference and prediction assume different service contexts.
+error	242	U,I	Avoiding a depleted balance while travelling suggests automated funding, not card expiry; the prediction introduces an unsupported expiry issue.
+error	243	R	The user asks where to find an exchange rate, not an exchange fee; the prediction is textually plausible under the written definitions.
+error	244	U	An incoming deposit has not appeared, but cash, cheque and bank-transfer mechanisms are not specified; the reference assigns a subtype.
+error	245	U,S	Waiting for a card can indicate delayed-order status or delivery duration; the reference estimate-versus-arrival boundary is not explicit.
+error	246	R,M	A top-up was paid twice and a refund is requested; duplicate-charge recognition follows the wording, whereas a reverted top-up is not stated.
+error	247	R,O	The user asks whether an international card can fund a top-up, not its fee; the predicted accepted-card route fits the literal question.
+error	248	U,T	Card use while travelling in Germany overlaps merchant acceptance and geographic service support; the user does not ask about residency registration.
+error	249	R,S	A transfer is explicitly pending; the reference assumes a missing incoming balance not stated by this short query.
+error	250	U,T	Cancelling a charge suggests a card-payment or refund action, while the reference is transfer-specific; fallback leaves that ambiguity unresolved.
+error	251	U,S	A top-up not going through could be failed or still processing; a pending state is assumed rather than explicitly reported.
+error	252	U,T	An applied transaction rate is questioned without ATM context; the prediction assumes withdrawal while the reference assumes card payment.
+error	253	U,R	The card itself is said to be cancelled, not a payment reversed; the reference introduces a different object and event.
+error	254	U	Available cards could mean networks, physical versus virtual cards or accepted cards; the reference network choice is not uniquely established.
+error	255	C	Freezing a card is explicitly a supported security action under the compromised-card definition; fallback rejects that route.
+error	256	U,I	A blocked card need not be a blocked PIN; the prediction adds a specific cause absent from the request.
+error	257	P,C	The cryptocurrency top-up is described as referted, plausibly a typo for reverted; the reference reflects that return/reversal reading.
+error	258	U,T	Travel locations and currency access both appear; account currency holdings and geographic account eligibility are not clearly distinguished.
+error	259	U,T	Money theft is stated without a cash-withdrawal or direct-debit mechanism; either transaction-specific label requires additional evidence.
+error	260	C	An additional charge is tied to using the card, fitting the supported card-payment fee complaint more closely than fallback.
+error	261	U,R	The fragment about funds being declined does not identify a transfer or card payment; both labels require missing transaction context.
+error	262	U,S	Transfer trouble is stated without an explicit rejection message; generic failure is plausible and the reference adds a decline-specific state.
+error	263	U,S	The app did not accept the top-up; an already completed top-up being reversed is not stated, making generic failure plausible.
+error	264	U	An unauthorized seller deduction is explicit, but the payment mechanism is not; fallback misses the supported dispute topic while the direct-debit subtype remains uncertain.
+error	265	R	Documents for a new card are requested, not a contactless malfunction; the reference definition does not match the literal question clearly.
+error	266	C	The user directly asks how long a transfer takes; fallback rejects a clear supported timing request.
+error	267	R,O	How to convert money to euros fits exchange procedure rather than which fiat currencies can be held.
+error	268	C	Extra non-virtual cards are explicitly spare physical cards; fallback misses the supported request.
+error	269	R,S	General EU transfer duration is asked without stating a pending transaction; the predicted timing route is textually plausible.
+error	270	U,R	Reinstalling a payment app does not identify a contactless-card failure; the reference supplies a problem absent from the wording.
+error	271	R,M	The user explicitly describes a declined withdrawal and asks about returning funds; a wrong cash amount is not stated.
+error	272	U,T	A generic account top-up question does not identify card funding or bank transfer; the two routes require unstated mechanisms.
+error	273	M,U	Unauthorized account charges and cancelling a card are both mentioned; the text does not establish ATM withdrawals, but several supported security/dispute routes exist.
+error	274	P,U	The phrase theft-top is unclear and may be a corrupted auto-top-up expression; the reference depends on that uncertain reading.
+error	275	R,O	The question concerns permission for multiple virtual-card transactions, not an actual malfunction; the reference definition is narrower than the dataset grouping.
+error	276	U,T	An excessive debit during currency exchange is reported without an ATM or card-purchase context; both transaction-specific rate labels require more detail.
+error	277	U,R	The user asks whether any card may be used to pay, not specifically which issued network is provided; the reference's Visa/Mastercard distinction is unstated.
+error	278	R,T	An online card payment is explicitly declined, not a transfer; fallback remains a benchmark error but the reference definition does not fit the literal transaction.
+error	279	U,S	The top-up did not go through, but no reversal or prior completion is specified; failure and reversal remain distinct unresolved states.
+error	280	C,O	Reinstating a PIN indicates restoring usability, consistent with unblocking rather than an unsupported-topic fallback.
+error	281	U,S	The app did not accept funding for a minimum balance; a returned or reversed top-up is not explicitly described.
+error	282	S	A previously complete top-up is no longer present; the prediction of a merely pending top-up loses the completed-then-reversed sequence.
+error	283	R	A new-card price is requested rather than a contactless failure; the reference definition is not supported by the literal wording.
+error	284	U,S	An incomplete transfer may be pending or missing for a recipient; the query does not identify direction or an explicit saved status.
+error	285	U	Undoing an unspecified morning action could mean cancellation, but the transfer reference depends on context absent from the query.
+error	286	R,T	The user describes an incoming transfer missing from the balance, not explicitly a pending outgoing transfer; fallback rejects a plausible supported balance-delay complaint.
+error	287	U,S	The payment has not gone through, but pending versus explicitly declined is not established; the prediction assumes a state.
+error	288	R,O	The question concerns ability to exchange currencies rather than supported account holdings; the predicted conversion route follows the literal operation.
+error	289	R,T	A card was declined twice; the query does not describe a transfer, so the prediction is plausible under the written card-payment definition.
+error	290	R,S	An online purchase fails despite available funds; an explicit reversal and return of money are absent, making the reference reversal state uncertain.
+error	291	U	Being blocked is reported without identifying an account, card or PIN; the reference supplies an unstated blocked object.
+error	292	C	The account is explicitly hacked and a freeze is requested; this matches the supported security-action definition rather than fallback.
+error	293	R,U	A generic transfer-policy question does not specify fees or account top-ups; the reference is more specific than the query.
+error	294	U,T	A transfer has not gone through, but incoming-balance delay versus an external recipient's non-receipt is unspecified.
+error	295	U,O	Accepted payment networks overlap card acceptance and supported funding-card enquiries; the issued Visa/Mastercard choice is not explicit.
+error	296	O	The user requests a different PIN, not access to an existing PIN or a physical card; the change operation is lost.
+error	297	U,O	The user asks to correct a payment amount rather than explicitly cancel a transfer; the reference cancellation route requires interpretation.
+error	298	R,T	A declined credit-card purchase is explicit and a transfer is not; fallback misses a supported decline topic but the benchmark subtype is in tension with the wording.
+error	299	R,U	An unknown direct deposit is not the same mechanism as an unrecognized direct debit; the reference wording and transaction direction are uncertain.
+discordant	0	T	ATM retention is explicit. The comparator matches card_swallowed; the local model treats the retained card as lost or stolen and misses the ATM-specific event.
+discordant	1	M	The query combines an auto-top-up feature with a limit question. The local model matches the automatic-top-up reference; the comparator focuses on the amount/frequency-limit aspect.
+discordant	2	G	An incorrect rate on a card payment is explicit. The comparator preserves that payment-specific complaint; the local model returns the broader general-rate category.
+discordant	3	S	The transfer explicitly failed. The comparator matches failure; the local model assumes the issue is recipient non-receipt after sending.
+discordant	4	O,S	A requested virtual card is not showing up. The comparator matches obtaining/locating it; the local model assumes an existing card malfunctions.
+discordant	5	T,I	The question concerns a fee for paying by card. The comparator matches that reference; the local model introduces currency exchange without a stated exchange.
+discordant	6	T	The ATM dispensed less than the full withdrawal. The comparator matches the cash-amount discrepancy; the local model switches to a missing bank-transfer balance.
+discordant	7	O	Changing currency is a conversion operation. The comparator matches exchange_via_app; the local model substitutes a question about the exchange rate.
+discordant	8	T	Receiving a paycheck is explicit. The comparator captures incoming salary; the local model selects generic bank-transfer instructions instead.
+discordant	9	U	Expected card receipt can describe delivery duration or order status. The comparator matches the estimate reference, but the arrival alternative is also plausible from this short wording.
+discordant	10	R	Looking up the origin of funds does not explicitly request verification evidence. The local model matches the reference grouping; the comparator rejects it under a narrower possible reading.
+discordant	11	S	Repeated inability to make transfers is an execution failure. The comparator matches failed_transfer; recipient non-receipt is not reported.
+discordant	12	M,S	The user asks normal transfer duration and says a just-completed incoming transfer is absent. The comparator follows the missing-balance complaint; the local model follows the timing subquestion.
+discordant	13	U,S	A payment has remained incomplete for days, supporting a pending-payment reading. The comparator matches the reference; the local model assumes an external transfer recipient.
+discordant	14	O	The user asks which currencies can be exchanged. The comparator matches currency support; the local model answers a rate enquiry rather than supported currency coverage.
+discordant	15	U,T	A payment has been declined, supporting a decline complaint, though card versus another payment type is unstated. The local model matches the reference; the comparator uses fallback.
+discordant	16	O	Whether a PIN is needed is a basic card/PIN-use question. The comparator matches the physical-card access grouping; the local model invents a PIN-change operation.
+discordant	17	G	The wrong rate is explicitly tied to a card payment. The comparator preserves that transaction-specific reference; the local model collapses it to general exchange rates.
+discordant	18	G	The query identifies a wrong exchange rate on a card payment. The comparator matches that complaint while the local prediction discards the payment context.
+discordant	19	T	The supported item is a country's currency, not geographic account eligibility. The comparator preserves currency support; the local model follows country terminology.
+discordant	20	M,O	The ATM dispensed a wrong amount and a remedy is requested. The comparator matches the concrete discrepancy; the local model follows the refund request instead.
+discordant	21	U,T	An additional payment charge is reported. The comparator matches the card-fee reference; the local model selects the generic extra-statement-charge category, with no small verification charge specified.
+discordant	22	T,I	The user explicitly identifies an unauthorized direct debit. The comparator matches that reference; identity-verification failure has no textual support.
+discordant	23	S	A submitted transfer explicitly remains pending. The comparator retains the transaction state; the local model follows its processing-time aspect only.
+discordant	24	G	An incorrect rate on an overseas purchase is explicit. The comparator retains the purchase-rate complaint; the local model loses it under the general-rate label.
+discordant	25	O,S,U	The user wants to reverse or cancel a purchase. The comparator matches the requested refund/remedy; the local model describes an already reversed payment instead of the requested action.
+discordant	26	S	The top-up explicitly remains pending. The comparator matches that state; the local model substitutes top-up limits despite no limit being mentioned.
+discordant	27	T	The user asks about receiving money from another person. The comparator matches receiving_money; the local model narrows this to a bank-transfer procedure without an explicit bank mechanism.
+discordant	28	T,U	An ATM retained something during withdrawal and the user asks to retrieve it, strongly suggesting the card. The comparator matches card_swallowed; a missing requested refund is not described.
+discordant	29	O,I	Changing a PIN at a location is explicit. The comparator preserves the requested operation; linking a card is not mentioned.
+discordant	30	S	The top-up is explicitly pending. The comparator matches the state; the local model assumes a limit issue that is not stated.
+discordant	31	G	A wrong rate was applied to a purchased item. The comparator matches the purchase-specific rate complaint; the local model selects a general rate enquiry.
+discordant	32	U,O	The question concerns obtaining multiple disposable cards, overlapping card-count restrictions and card acquisition. The local model matches the limits reference; the comparator assumes general spare cards.
+discordant	33	O	The question asks where to find an existing PIN, not how to change it. The comparator matches the reference's basic physical-card/PIN-access grouping.
+discordant	34	O	The user asks why verification is requested. The comparator preserves that purpose question; the local model assumes verification cannot be completed.
+discordant	35	T,I	The fee is for a card transaction. The comparator matches card-payment fees; the local model adds a currency-exchange context that is not stated.
+discordant	36	R,U	The user asks generally about SWIFT transfers without mentioning charges or incoming top-ups. The comparator matches the benchmark fee reference, but neither route is uniquely supported by the wording.
+discordant	37	T,U	A withdrawal on a statement is unrecognized. The comparator preserves that withdrawal-specific reference; the local model treats it as a generic extra charge.
+discordant	38	U,R	The account is blocked and login fails, but no PIN is identified. The comparator matches the benchmark PIN-blocking route; the local activation prediction also assumes an unstated remedy.
+discordant	39	R,O	The literal request concerns unsuccessful cryptocurrency exchange, not a disallowed transfer beneficiary. The comparator matches the benchmark, while the local exchange-service reading is textually plausible.
+discordant	40	T,S	The cash withdrawal explicitly remains pending. The comparator matches that transaction state; the local model switches to generic money-transfer timing.
+discordant	41	M,O	An unexplained one-dollar transaction has not reversed. The comparator captures the small extra-statement-charge issue; the local model emphasizes a refund remedy instead.
+discordant	42	R,O	The question is whether SWIFT transfers are accepted, not their fee. The comparator matches the benchmark, while the local supported-card/currency route also changes the transaction mechanism.
+discordant	43	U,R	The question concerns using an account before verification passes. The comparator matches verification necessity; the local failure reading is also plausible because verification has not passed.
+discordant	44	U,O	The app does not recognize the user, suggesting verification difficulty but also possible login trouble. The comparator matches the failure reference; the local model gives generic verification instructions.
+discordant	45	G,T	The wrong rate is explicitly for a cash withdrawal. The comparator retains that context; the local model selects a general exchange-rate question.
+discordant	46	G	An incorrect rate on a purchased item is explicit. The comparator matches the purchase-specific complaint; the local model discards that context.
+discordant	47	T,I	The fee is for adding money using an international card. The comparator matches top-up-by-card charges; the local model infers a standalone currency exchange.
+discordant	48	T	The user denies making a card charge. The comparator preserves unauthorized-payment recognition; the local extra-charge route omits the recognition complaint.
+discordant	49	U,R	A generic transfer error is stated without a beneficiary restriction. The comparator matches the benchmark beneficiary route, while local identity-verification failure has no stated evidence.
+discordant	50	O	The user objects to providing identity information. The comparator captures concerns about verification necessity; the local model treats that objection as inability to verify.
+discordant	51	S	The transfer explicitly failed. The comparator matches failure; the local model assumes the transfer was sent but not received.
+discordant	52	O,T	The request concerns virtual-card limits, not an actual card malfunction. The comparator matches usage restrictions; the local model assumes a failure state.
+discordant	53	O	A lost card has been found and should be reactivated. The comparator preserves the recovered-card linking context; the local model gives a generic physical-card route.
+discordant	54	O,T	American Express is named as the funding source. The comparator captures supported funding cards; the local model substitutes a bank-transfer mechanism.
+discordant	55	U,R	A failed account transfer is stated without identifying a recipient restriction. The comparator matches the specific beneficiary benchmark route; recipient non-receipt is also not explicit.
+discordant	56	U,S	Repeated transfer failure is explicit, but an explicit decline message is not. The comparator matches the reference; the local model instead assumes recipient non-receipt.
+discordant	57	M,U	The question is how long a friend takes to receive a transaction. The comparator matches recipient non-receipt; the local timing reading is also plausible without an explicit overdue status.
+discordant	58	O	The question concerns repeated verification requirements at login. The comparator captures necessity/frequency; the local model focuses on the verification procedure.
+discordant	59	O,T	The user wants to cancel a purchase, not a money transfer. The comparator matches the purchase-refund/remedy route; the local model changes the transaction type.

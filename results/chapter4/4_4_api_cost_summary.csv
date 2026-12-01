@@ -1,0 +1,19 @@
+phase,profile,scope,n_requests,n_successes,usage_missing_n,known_cost_sum,complete_calculated_total,cost_per_request,cost_per_success,currency,model,reasoning_effort,configuration_role
+pilot,api:five_enforced,in,12,11,0,0.004888399999999999,0.004888399999999999,0.00040736666666666663,0.00044439999999999996,USD,gpt-6.1-terra,low,active Terra reference
+pilot,api:five_enforced,oos,8,8,0,0.0031466000000000003,0.0031466000000000003,0.00039332500000000003,0.00039332500000000003,USD,gpt-6.1-terra,low,active Terra reference
+pilot,api:zs_enforced,in,12,11,0,0.0055672,0.0055672,0.0004639333333333333,0.0005061090909090908,USD,gpt-6.1-terra,low,active Terra reference
+pilot,api:zs_enforced,oos,8,8,0,0.0016506,0.0016506,0.000206325,0.000206325,USD,gpt-6.1-terra,low,active Terra reference
+pilot,api:zs_prompt_only,in,12,9,0,0.0045064,0.0045064,0.0003755333333333333,0.0005007111111111111,USD,gpt-6.1-terra,low,active Terra reference
+pilot,api:zs_prompt_only,oos,8,8,0,0.0012382,0.0012382,0.000154775,0.000154775,USD,gpt-6.1-terra,low,active Terra reference
+pilot,retired_sol:five_enforced,in,12,11,0,0.0100668,0.0100668,0.0008389000000000001,0.0009151636363636365,USD,gpt-6.1-sol,low,retired technical pilot
+pilot,retired_sol:five_enforced,oos,8,8,0,0.0062932000000000005,0.0062932000000000005,0.0007866500000000001,0.0007866500000000001,USD,gpt-6.1-sol,low,retired technical pilot
+pilot,retired_sol:zs_enforced,in,12,10,0,0.010434399999999998,0.010434399999999998,0.0008695333333333332,0.0010434399999999999,USD,gpt-6.1-sol,low,retired technical pilot
+pilot,retired_sol:zs_enforced,oos,8,8,0,0.0034511999999999998,0.0034511999999999998,0.00043139999999999997,0.00043139999999999997,USD,gpt-6.1-sol,low,retired technical pilot
+pilot,retired_sol:zs_prompt_only,in,12,10,0,0.0080628,0.0080628,0.0006719,0.00080628,USD,gpt-6.1-sol,low,retired technical pilot
+pilot,retired_sol:zs_prompt_only,oos,8,8,0,0.0024764,0.0024764,0.00030955,0.00030955,USD,gpt-6.1-sol,low,retired technical pilot
+test,api:five_enforced,in,3080,2535,2,1.2679976,,,,USD,gpt-6.1-terra,low,active Terra reference
+test,api:five_enforced,oos,987,985,0,0.39247869999999996,0.39247869999999996,0.00039764812563323197,0.00039845553299492384,USD,gpt-6.1-terra,low,active Terra reference
+test,api:zs_enforced,in,3080,2506,0,0.7916027999999999,0.7916027999999999,0.0002570138961038961,0.00031588300079808456,USD,gpt-6.1-terra,low,active Terra reference
+test,api:zs_enforced,oos,987,984,1,0.20542919999999998,,,,USD,gpt-6.1-terra,low,active Terra reference
+test,api:zs_prompt_only,in,3080,2431,1,0.66061845,,,,USD,gpt-6.1-terra,low,active Terra reference
+test,api:zs_prompt_only,oos,987,985,0,0.15532705000000002,0.15532705000000002,0.0001573728976697062,0.00015769243654822337,USD,gpt-6.1-terra,low,active Terra reference

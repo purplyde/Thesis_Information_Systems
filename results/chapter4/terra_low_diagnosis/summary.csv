@@ -1,0 +1,4 @@
+condition,n_in,correct,false_rejections,wrong_supported_intents,technical_failures_in,in_accuracy,false_rejection_rate,completed_usage_n,zero_reported_reasoning_n,positive_reported_reasoning_n,returned_models
+zs_enforced,3080,2506,253,321,0,0.8136363636363636,0.08214285714285714,4066,3176,890,gpt-6.1-terra
+five_enforced,3080,2535,248,295,2,0.823051948051948,0.08051948051948052,4065,3600,465,gpt-6.1-terra
+zs_prompt_only,3080,2431,355,293,1,0.7892857142857143,0.11525974025974026,4066,3003,1063,gpt-6.1-terra

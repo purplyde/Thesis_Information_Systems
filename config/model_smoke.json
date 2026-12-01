@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "ministral3",
+      "repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+      "revision": "0102285ad796bd99af90f58de616092e5630e970",
+      "gated": false,
+      "files": [
+        {
+          "name": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+          "size": 5198911904,
+          "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"
+        }
+      ]
+    },
+    {
+      "id": "phi4",
+      "repo": "bartowski/phi-4-GGUF",
+      "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+      "gated": false,
+      "files": [
+        {
+          "name": "phi-4-Q4_K_M.gguf",
+          "size": 9053114816,
+          "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+        }
+      ]
+    },
+    {
+      "id": "magistral",
+      "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+      "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+      "gated": false,
+      "files": [
+        {
+          "name": "mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+          "size": 14333910880,
+          "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+        }
+      ]
+    },
+    {
+      "id": "exaone4",
+      "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+      "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+      "gated": false,
+      "files": [
+        {
+          "name": "EXAONE-4.0-32B-Q4_K_M.gguf",
+          "size": 19343826720,
+          "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+        }
+      ]
+    },
+    {
+      "id": "qwen38",
+      "repo": "unsloth/Qwen3.8-27B-GGUF",
+      "revision": "4ca720788d1e01f1bff70c033e0d0028fd02e502",
+      "gated": false,
+      "files": [
+        {
+          "name": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+          "size": 16464440224,
+          "sha256": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"
+        }
+      ],
+      "enforcement_field": "response_format"
+    },
+    {
+      "id": "muse",
+      "repo": "meta-models/Muse-Glimmer-30B-GGUF",
+      "revision": "70bf1b61ac09f91b24d39038091b41c582bc5d7a",
+      "gated": false,
+      "files": [
+        {
+          "name": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+          "size": 16756683904,
+          "sha256": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"
+        }
+      ],
+      "enforcement_field": "response_format"
+    },
+    {
+      "id": "scout",
+      "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+      "revision": "72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+      "gated": false,
+      "files": [
+        {
+          "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+          "size": 49848379744,
+          "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"
+        },
+        {
+          "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf",
+          "size": 15511520608,
+          "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"
+        }
+      ]
+    },
+    {
+      "id": "gptoss",
+      "repo": "ggml-org/gpt-oss-120b-GGUF",
+      "revision": "238abdd290bb874b90a5da1b4549881b7d05c091",
+      "gated": false,
+      "files": [
+        {
+          "name": "gpt-oss-120b-MXFP4.gguf",
+          "size": 63387346208,
+          "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"
+        }
+      ],
+      "enforcement_field": "response_format"
+    }
+  ],
+  "gpu": 1,
+  "context_length": 8192,
+  "max_tokens": 4096,
+  "request_timeout_s": 120,
+  "scratch_cache": "~/SCRATCH/codema-models"
+}

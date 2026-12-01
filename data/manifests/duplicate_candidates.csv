@@ -1,0 +1,40 @@
+text,reference,sample_id,source_partition,partition,scope,domain,matching_rule,match_group,label_conflict_candidate
+I can't seem to be able to use my card,card_not_working,banking77_train_01246,train,train,in,banking,nfkc_casefold_whitespace,0147a7ca0ad72b724222d4582045df0d0135832f1412c58ccd66cd11edd08922,False
+"
+I can't seem to be able to use my card
+
+
+",card_not_working,banking77_train_01290,train,train,in,banking,nfkc_casefold_whitespace,0147a7ca0ad72b724222d4582045df0d0135832f1412c58ccd66cd11edd08922,False
+"
+I put the wrong pin too many times and now it is blocked. Can you help me unblock it?",pin_blocked,banking77_train_01710,train,train,in,banking,nfkc_casefold_whitespace,91033b11cacda0cddef1c37d3a28988e0433f7ad95d4da5ce964c5188dbb0bfb,False
+"
+How do I unblock my PIN?",pin_blocked,banking77_train_01722,train,train,in,banking,nfkc_casefold_whitespace,535668fa083e7033cfca4edcb4146af37a56423f4fd884d63c6bb669f95830f0,False
+I put the wrong pin too many times and now it is blocked. Can you help me unblock it?,pin_blocked,banking77_train_01724,train,train,in,banking,nfkc_casefold_whitespace,91033b11cacda0cddef1c37d3a28988e0433f7ad95d4da5ce964c5188dbb0bfb,False
+What businesses accept this card?,card_acceptance,banking77_train_03103,train,train,in,banking,nfkc_casefold_whitespace,724afa94f9a0ca7f0ae029058e1777a0f0ff81b9e3a6bba35ba95f77f12efaf3,False
+"
+Where can I use my card?",card_acceptance,banking77_train_03116,train,train,in,banking,nfkc_casefold_whitespace,6ab160b14fccaeb716e2895a2cd202e2c97b0b192a26e93f7922c1fbc3f8840c,False
+"There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.
+",compromised_card,banking77_train_04476,train,train,in,banking,nfkc_casefold_whitespace,b2deffd6582e84c7703f24d7c6a79d999ca72bf9f9bed7ff573f56492142bb1a,False
+"
+At which ATMs can I use this card?",atm_support,banking77_train_04576,train,train,in,banking,nfkc_casefold_whitespace,6fba0bce5eedd0fb815f52d1818ca8be0911639b753679ec4e9a2c6bce4180a5,False
+Where can I withdraw money from?,atm_support,banking77_train_04594,train,train,in,banking,nfkc_casefold_whitespace,24bd034c841f06f13737ed7127ae297d3ab5929dfe157811d10c5f72392dd767,False
+"
+Where can I withdraw money from?",atm_support,banking77_train_04595,train,train,in,banking,nfkc_casefold_whitespace,24bd034c841f06f13737ed7127ae297d3ab5929dfe157811d10c5f72392dd767,False
+Do I need to go to a physical bank to change my PIN?,change_pin,banking77_train_06910,train,train,in,banking,nfkc_casefold_whitespace,2107174e94dc3e0d4378996d0aafd1b555d5c15eea69faf1e69cc942808ee102,False
+"
+Do I need to go to a physical bank to change my PIN?",change_pin,banking77_train_06965,train,train,in,banking,nfkc_casefold_whitespace,2107174e94dc3e0d4378996d0aafd1b555d5c15eea69faf1e69cc942808ee102,False
+"
+Which cash machines will allow me to change my PIN?",change_pin,banking77_train_06984,train,train,in,banking,nfkc_casefold_whitespace,63e218aa0850510d23de271f4314b124f6288a7b5a3fe8caa42d58619edef3af,False
+I don't live in the UK. Can I still get a card?,country_support,banking77_train_09921,train,train,in,banking,nfkc_casefold_whitespace,767c4b5d0eec3a9caea346f0e0ff4910af9d2d66453d0738b470312ae8d67913,False
+How do I unblock my PIN?,pin_blocked,banking77_test_00554,test,test,in,banking,nfkc_casefold_whitespace,535668fa083e7033cfca4edcb4146af37a56423f4fd884d63c6bb669f95830f0,False
+"
+
+What businesses accept this card?",card_acceptance,banking77_test_00976,test,test,in,banking,nfkc_casefold_whitespace,724afa94f9a0ca7f0ae029058e1777a0f0ff81b9e3a6bba35ba95f77f12efaf3,False
+Where can I use my card?,card_acceptance,banking77_test_00977,test,test,in,banking,nfkc_casefold_whitespace,6ab160b14fccaeb716e2895a2cd202e2c97b0b192a26e93f7922c1fbc3f8840c,False
+"There are a few transaction that I don't recognize, I think someone managed to get my card details and use it.",compromised_card,banking77_test_01432,test,test,in,banking,nfkc_casefold_whitespace,b2deffd6582e84c7703f24d7c6a79d999ca72bf9f9bed7ff573f56492142bb1a,False
+Which ATMs accept this card?,atm_support,banking77_test_01441,test,test,in,banking,nfkc_casefold_whitespace,600a500ca2ec44d61d62ef0eb2ca9ffaf2be57eaee753128f08ad7936b6da075,False
+"
+Which ATMs accept this card?",atm_support,banking77_test_01461,test,test,in,banking,nfkc_casefold_whitespace,600a500ca2ec44d61d62ef0eb2ca9ffaf2be57eaee753128f08ad7936b6da075,False
+At which ATMs can I use this card?,atm_support,banking77_test_01474,test,test,in,banking,nfkc_casefold_whitespace,6fba0bce5eedd0fb815f52d1818ca8be0911639b753679ec4e9a2c6bce4180a5,False
+Which cash machines will allow me to change my PIN?,change_pin,banking77_test_02149,test,test,in,banking,nfkc_casefold_whitespace,63e218aa0850510d23de271f4314b124f6288a7b5a3fe8caa42d58619edef3af,False
+I don't live in the UK.  Can I still get a card?,country_support,banking77_test_03070,test,test,in,banking,nfkc_casefold_whitespace,767c4b5d0eec3a9caea346f0e0ff4910af9d2d66453d0738b470312ae8d67913,False

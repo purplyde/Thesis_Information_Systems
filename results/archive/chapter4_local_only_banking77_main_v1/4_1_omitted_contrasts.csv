@@ -1,0 +1,20 @@
+a,b,reason
+llama32:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+llama32:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+ministral3:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+ministral3:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+phi4:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+phi4:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+magistral:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+magistral:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+qwen38:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+qwen38:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+muse:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+muse:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+exaone4:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+exaone4:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+scout:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+scout:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+gptoss:zs_enforced,api:zs_enforced,missing complete executable profile; no replacement
+gptoss:five_enforced,api:five_enforced,missing complete executable profile; no replacement
+api:zs_enforced,api:zs_prompt_only,missing complete executable profile; no replacement

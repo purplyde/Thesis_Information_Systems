@@ -1,0 +1,17 @@
+{
+  "files": {
+    "README.md": "b3ceb7e81016b25cb53f127747ac6a1bde9cfcab7a478f794026d390724356ac",
+    "annotations.jsonl": "42fee5c74ea0122e1a5e368e8a0d1880bdbccaac912baa01f3dc069b6e3cdf99",
+    "before_review/4_5_discordant_review.csv": "e6bf0dde7c8b5e2bcaa34adab962b88d7dc9b8c9ca96d8dd1f14aa2e5477f341",
+    "before_review/4_5_discordant_review.tex": "e185b525398218411a2a40da07b94396adf8fc948cdd8a2018db413b056db4f4",
+    "before_review/4_5_error_review.csv": "3a3ce10a6c7bfcc210e6f8fb4e199a128048add8dbad07f53ddbd70b163080ea",
+    "before_review/4_5_error_review.tex": "c2cd7f7ea134015ca15d17d5489db62f76432c470185fa8d176ff460051d692a",
+    "before_review/analysis_manifest.json": "d32e096c9ced35b7dec7a05c970341d37205ea9b532ecc461c28af5f45713d98",
+    "before_review/archive_manifest.json": "9ffc54465437d5f488fa2ea7d4cc84f363b68339475e90e19b92e48ddac3b6a6",
+    "before_review/chapter4_export_guide.md": "da0de872b16aba25c591bf3fd61756031c2d298aba17560e36b80f79f5edaa98",
+    "review_execution.log": "1d647d7313eab1c8c564bbbca877a41d820db3804eec73ae2dd37733d8bec9f5",
+    "review_provenance.json": "2542e06f36512ba6fa345b07c947fbc28ae2b6c2e5b016d7dfab6055bb4ae172",
+    "row_notes.tsv": "9a5c9a9a92fe503213203bfa98d105ce444d2ecdf16f1ede850a4c910477f7cf",
+    "sample_tag_counts.csv": "4537185fedf68fc2f5c740a7fcb5661cfcbd239032395ac7b57d82f4393febdf"
+  }
+}

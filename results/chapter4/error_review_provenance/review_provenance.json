@@ -1,0 +1,119 @@
+{
+  "reviewer": {
+    "recorded_date": "2026-10-28",
+    "reported_by": "thesis author",
+    "source": "User instruction: Okay you can add a small note saying the error review sheets were completed using 6.1 Sol on High Reasoning",
+    "reported_reviewer_model": "gpt-6.1-sol",
+    "reported_reasoning_effort": "high",
+    "application": "Codex",
+    "scope": "The 300 sampled error rows and 60 sampled disagreement rows, not the evaluated banking classifiers.",
+    "verification_status": "author_reported; exact session model and reasoning configuration were not independently captured in repository logs",
+    "reviewer_type": "ai_assisted_human_review",
+    "separate_sol_api_evaluation_for_review": false,
+    "ai_role": "Tool that drafted the tags and rationales",
+    "human_review": "The error review sheets were completed by the author using GPT-6.1 Sol on high reasoning as assistance. The author reviewed all 360 AI-drafted rows.",
+    "human_review_recorded_date": "2026-11-28",
+    "human_review_source": "Author statement on 2026-11-28 that they reviewed the AI-drafted sheets",
+    "independent_second_review": false
+  },
+  "codebook": {
+    "reviewer": "Author review assisted by GPT-6.1 Sol in Codex",
+    "reviewer_type": "ai_assisted_human_review",
+    "human_review": "The thesis author reviewed all 360 AI-drafted tags and rationales. Single reviewer, not blind, no independent second reviewer or inter-rater agreement.",
+    "independent_second_review": false,
+    "blinded": false,
+    "multi_label": true,
+    "tags": {
+      "wrong_supported_intent": "A valid supported output differs from the fixed supported reference; this is benchmark accounting, not a claim the reference is uniquely supported by the wording.",
+      "false_rejection": "A valid None_of_the_above output on a case whose fixed reference is supported; applies regardless of ambiguity.",
+      "local_matches_reference": "The local Llama output matches the fixed reference and the comparator does not; not an independent correctness adjudication.",
+      "comparator_matches_reference": "The Terra-low or seed-42 encoder output matches the fixed reference and Llama does not; not an independent correctness adjudication.",
+      "transaction_type_confusion": "Different payment/funding/card/channel/direction subtypes are selected or conflated.",
+      "state_confusion": "Pending, declined, failed, already reversed or not-yet-refunded states are conflated or not disambiguated.",
+      "operation_confusion": "The selected operation differs: obtain versus use, change versus unblock, link versus activate, complaint versus remedy, purpose versus procedure.",
+      "over_generalization": "A prediction retains a broad topic while dropping a more specific cue present in the query.",
+      "underspecified_query": "The visible query omits context needed to distinguish at least two plausible routes; reference context is not inferred as a fact.",
+      "reference_definition_tension": "The literal wording does not clearly fit the written reference definition, or appears to fit another definition more directly; this is not a confirmed label error.",
+      "multiple_intents": "The query expresses more than one problem, remedy, condition or service aspect, permitting competing routing priorities.",
+      "negation_missed": "The predicted type contradicts an explicit negated qualifier in the visible text.",
+      "unsupported_inference": "A predicted mechanism, cause, subtype or remedy lacks a stated cue; no claim is made about hidden model reasoning.",
+      "paraphrase_or_typo": "A paraphrase, acronym or possibly corrupted word is relevant to interpreting the query; uncertainty is retained.",
+      "clear_supported_request": "The query explicitly matches a supported service more closely than fallback, without needing the disputed reference subtype to be inferred."
+    },
+    "input_code_mapping": {
+      "T": "transaction_type_confusion",
+      "S": "state_confusion",
+      "O": "operation_confusion",
+      "G": "over_generalization",
+      "U": "underspecified_query",
+      "R": "reference_definition_tension",
+      "M": "multiple_intents",
+      "N": "negation_missed",
+      "I": "unsupported_inference",
+      "P": "paraphrase_or_typo",
+      "C": "clear_supported_request"
+    },
+    "unit": "one sampled sheet row; repeated queries/models are not independent observations",
+    "limits": "AI-drafted assessment reviewed by one human (the author) with visible references and predictions. No independent expert validation or inter-rater agreement is claimed. Ambiguity flags are hypotheses, not corrected labels."
+  },
+  "review": {
+    "ai_draft_applied_at": "2026-10-28T20:56:29.509733+00:00",
+    "recorded_at": "2026-11-28T15:29:27.837889+00:00",
+    "reviewer": "Author review assisted by GPT-6.1 Sol in Codex",
+    "reviewer_type": "ai_assisted_human_review",
+    "ai_tool": "GPT-6.1 Sol, high reasoning, in Codex",
+    "human_review": "The thesis author reviewed all 360 AI-drafted tags and rationales. Single reviewer, not blind, no independent second reviewer or inter-rater agreement.",
+    "independent_second_review": false,
+    "blinded": false,
+    "scope": "The unchanged 300 error and 60 disagreement rows sampled by the frozen notebook; API rows mean Terra low.",
+    "inference_requests_sent": 0,
+    "labels_changed": 0,
+    "predictions_changed": 0,
+    "scores_changed": 0,
+    "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+    "script_sha256": "429532fd72388cd04ca291b77877e82403c6ebb9bbe63503efcab4cad92df9d6",
+    "row_notes_sha256": "9a5c9a9a92fe503213203bfa98d105ce444d2ecdf16f1ede850a4c910477f7cf",
+    "codebook_sha256": "2d8c56391bb63f5e6c2979ccb205d6795e902e36ec9d044c89c4b8e8f8da83df",
+    "annotations_sha256": "42fee5c74ea0122e1a5e368e8a0d1880bdbccaac912baa01f3dc069b6e3cdf99",
+    "sheets": {
+      "4_5_error_review": {
+        "rows": 300,
+        "all_review_fields_filled": true,
+        "all_other_fields_unchanged": true,
+        "unique_queries": 277,
+        "csv_sha256": "aae9e3be020f7be5d459c750f854087b90d4c1f429cc920fd19817d69f4def22",
+        "tex_sha256": "9e0e53aefa197ffb7afcc58867302f74c85d7da6a0273ffc9bf7e487c86e8986"
+      },
+      "4_5_discordant_review": {
+        "rows": 60,
+        "all_review_fields_filled": true,
+        "all_other_fields_unchanged": true,
+        "unique_queries": 60,
+        "csv_sha256": "5a3ffc198163084e52f7783d58588d7a6bb3d7916246746a63e1f7e7bf6c59b6",
+        "tex_sha256": "09a5762103a97158f2f6e3c0306bee81c4955c070a52f4975fbccf08008bdb64"
+      }
+    },
+    "pre_review_snapshot": "error_review_provenance/before_review/archive_manifest.json",
+    "interpretation": "Sample-specific, multi-label observations drafted with AI and reviewed by the author, not error-population prevalence, confirmed mislabels or independently validated findings.",
+    "historical_checksums": "Original completion/setup/export snapshots predate these authorized reviewer-field edits. Their archived state is retained; this record documents the post-run annotation delta."
+  },
+  "verification": {
+    "sampled_error_rows": 300,
+    "sampled_disagreement_rows": 60,
+    "all_non_review_row_fields_unchanged": true,
+    "all_360_annotations_match_evidence_hashes": true,
+    "frozen_error_review_roundtrip_preserves_all_annotations": true,
+    "combined_export_verification_passed": true,
+    "unchanged_original_export_files": 89,
+    "authorized_changed_exports": [
+      "4_5_discordant_review.csv",
+      "4_5_discordant_review.tex",
+      "4_5_error_review.csv",
+      "4_5_error_review.tex",
+      "chapter4_export_guide.md"
+    ],
+    "reviewer_type": "ai_assisted_human_review",
+    "inference_requests_sent": 0,
+    "independent_second_review": false
+  }
+}

@@ -1,0 +1,34 @@
+profile,model,condition,deployment,reasoning,source_study_id
+llama32:zs_enforced,meta-llama/Llama-3.2-3B-Instruct,zs_enforced,university,No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked.,banking77_main_v1
+llama32:five_enforced,meta-llama/Llama-3.2-3B-Instruct,five_enforced,university,No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked.,banking77_main_v1
+llama32:zs_prompt_only,meta-llama/Llama-3.2-3B-Instruct,zs_prompt_only,university,No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked.,banking77_main_v1
+ministral3:zs_enforced,mistralai/Ministral-3-8B-Instruct-2512-BF16,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+ministral3:five_enforced,mistralai/Ministral-3-8B-Instruct-2512-BF16,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+ministral3:zs_prompt_only,mistralai/Ministral-3-8B-Instruct-2512-BF16,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+phi4:zs_enforced,microsoft/phi-4,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+phi4:five_enforced,microsoft/phi-4,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+phi4:zs_prompt_only,microsoft/phi-4,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+magistral:zs_enforced,mistralai/Magistral-Small-2506,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+magistral:five_enforced,mistralai/Magistral-Small-2506,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+magistral:zs_prompt_only,mistralai/Magistral-Small-2506,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+qwen38:zs_enforced,Qwen/Qwen3.8-27B,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+qwen38:five_enforced,Qwen/Qwen3.8-27B,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+qwen38:zs_prompt_only,Qwen/Qwen3.8-27B,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+muse:zs_enforced,meta-models/Muse-Glimmer-30B,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+muse:five_enforced,meta-models/Muse-Glimmer-30B,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+muse:zs_prompt_only,meta-models/Muse-Glimmer-30B,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+exaone4:zs_enforced,LGAI-EXAONE/EXAONE-4.0-32B,zs_enforced,university,"Native EXAONE template default skip_think=true, empty thinking prefix; unchanged by template correction.",banking77_main_v1
+exaone4:five_enforced,LGAI-EXAONE/EXAONE-4.0-32B,five_enforced,university,"Native EXAONE template default skip_think=true, empty thinking prefix; unchanged by template correction.",banking77_main_v1
+exaone4:zs_prompt_only,LGAI-EXAONE/EXAONE-4.0-32B,zs_prompt_only,university,"Native EXAONE template default skip_think=true, empty thinking prefix; unchanged by template correction.",banking77_main_v1
+scout:zs_enforced,meta-llama/Llama-4-Scout-17B-16E-Instruct,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+scout:five_enforced,meta-llama/Llama-4-Scout-17B-16E-Instruct,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+scout:zs_prompt_only,meta-llama/Llama-4-Scout-17B-16E-Instruct,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+gptoss:zs_enforced,openai/gpt-oss-120b,zs_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+gptoss:five_enforced,openai/gpt-oss-120b,five_enforced,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+gptoss:zs_prompt_only,openai/gpt-oss-120b,zs_prompt_only,university,Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override.,banking77_main_v1
+api:zs_enforced,gpt-6.1-terra,zs_enforced,external,low,banking77_main_v1_terra_low_v1
+api:five_enforced,gpt-6.1-terra,five_enforced,external,low,banking77_main_v1_terra_low_v1
+api:zs_prompt_only,gpt-6.1-terra,zs_prompt_only,external,low,banking77_main_v1_terra_low_v1
+encoder_13:encoder,microsoft/deberta-v3-large,encoder,university,encoder,banking77_main_v1
+encoder_42:encoder,microsoft/deberta-v3-large,encoder,university,encoder,banking77_main_v1
+encoder_2026:encoder,microsoft/deberta-v3-large,encoder,university,encoder,banking77_main_v1

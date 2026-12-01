@@ -1,0 +1,2 @@
+# Already compressed archive parts: avoid expensive, ineffective delta searches.
+snapshot/*.tar.zst.part* binary -delta

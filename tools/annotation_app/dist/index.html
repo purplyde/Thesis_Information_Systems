@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banking77 · Annotation desk</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Annotation desk home"><span class="brand-icon">77</span><span>BANKING77<span class="brand-sub">Annotation desk</span></span></a>
+    <div class="session"><span class="local-dot"></span> Local workspace <span class="divider"></span><strong>H.A.</strong><span id="timezone">CEST</span></div>
+  </header>
+  <main>
+    <div class="workspace-head">
+      <div><div class="eyebrow">EMPIRICAL STUDY · OOS REVIEW</div><h1>One query. A considered decision.</h1><p>Assess each request against the complete 77-intent banking inventory.</p></div>
+      <div class="sheet-box"><label for="sheet">Annotation sheet</label><select id="sheet" aria-label="Annotation sheet"></select></div>
+    </div>
+    <section class="progress-panel" aria-label="Annotation progress">
+      <div><strong id="progress-count">Loading…</strong><span class="muted"> completed</span><span id="draft-count" class="muted"></span></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <div id="save-status" class="save-status" role="status" aria-live="polite">Connecting…</div>
+    </section>
+    <div id="error-banner" class="error-banner" role="alert" hidden></div>
+    <div id="empty-state" class="empty-state" hidden>No queries in this sheet yet. Generate the next annotation stage with the notebook’s <code>prepare</code> stage.</div>
+    <section id="editor" class="editor" aria-label="Query annotation">
+      <article class="query-card">
+        <div class="card-top"><span class="eyebrow">CUSTOMER QUERY</span><span id="partition" class="pill"></span></div>
+        <p id="query-text" class="query-text">Loading your annotation sheet…</p>
+        <div class="query-bottom"><label>Sample ID</label><code id="sample-id">—</code><div class="query-number"><span id="query-number">—</span><span id="completion-state" class="pill">Unannotated</span></div></div>
+        <div class="boundary-note"><strong>Scope ≠ topic</strong><p>A banking request can be unsupported. A financial word alone does not establish banking relevance.</p></div>
+      </article>
+      <article class="annotation-card">
+        <div class="card-top"><span class="eyebrow">YOUR ANNOTATION</span><span class="autosave-label">Autosave on</span></div>
+        <div class="fields-grid">
+          <div class="field"><label for="scope-input">Scope status</label><div id="scope-combo" class="combo"></div><p class="field-help">Does any supported banking intent apply?</p></div>
+          <div class="field"><label for="domain-input">Domain relation</label><div id="domain-combo" class="combo"></div><p class="field-help">Is the requested service related to banking?</p></div>
+        </div>
+        <div class="field"><label for="intent-input">Nearest or matching intent <span class="optional-hint">77 supported intents</span></label><div id="intent-combo" class="combo"></div><p id="intent-definition" class="intent-definition">Type a letter or keyword to search the labels.</p></div>
+        <div class="field"><label for="rationale">Short rationale</label><textarea id="rationale" rows="3" maxlength="10000" placeholder="Why does the closest intent apply—or why does it not?"></textarea><p class="field-help">For an unrelated query: “Weather question; no supported banking service requested.”</p></div>
+        <div class="stamp-row"><div><label>Annotator</label><strong>H.A.</strong></div><div><label>Last saved annotation time</label><span id="annotated-at">Filled automatically on save</span></div></div>
+      </article>
+    </section>
+    <nav class="navigation" aria-label="Annotation navigation">
+      <div class="nav-buttons"><button id="previous" class="button secondary">← Previous</button><button id="next" class="button primary">Save & next →</button><button id="next-incomplete" class="button quiet">Next incomplete</button></div>
+      <form id="jump-form" class="jump-form"><label for="jump-id">Jump to annotation number</label><div><input id="jump-id" type="number" min="0" step="1" placeholder="0" autocomplete="off"><button class="button secondary" type="submit">Go ↗</button></div></form>
+    </nav>
+    <div class="footer-note"><span>Changes save directly to your annotation CSV. You can revisit any entry.</span><span id="file-location">data/annotation/first_pass.csv</span></div>
+  </main>
+</body>
+</html>

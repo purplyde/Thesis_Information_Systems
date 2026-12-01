@@ -1,0 +1,39 @@
+\begin{tabular}{llllll}
+\toprule
+profile & model & condition & deployment & reasoning & source\_study\_id \\
+\midrule
+llama32:zs\_enforced & meta-llama/Llama-3.2-3B-Instruct & zs\_enforced & university & No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked. & banking77\_main\_v1 \\
+llama32:five\_enforced & meta-llama/Llama-3.2-3B-Instruct & five\_enforced & university & No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked. & banking77\_main\_v1 \\
+llama32:zs\_prompt\_only & meta-llama/Llama-3.2-3B-Instruct & zs\_prompt\_only & university & No explicit reasoning override; automatic backend parsing. Initial smoke test used a 128-token budget; configured 4096-token formal-pilot budget remains to be checked. & banking77\_main\_v1 \\
+ministral3:zs\_enforced & mistralai/Ministral-3-8B-Instruct-2512-BF16 & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+ministral3:five\_enforced & mistralai/Ministral-3-8B-Instruct-2512-BF16 & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+ministral3:zs\_prompt\_only & mistralai/Ministral-3-8B-Instruct-2512-BF16 & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+phi4:zs\_enforced & microsoft/phi-4 & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+phi4:five\_enforced & microsoft/phi-4 & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+phi4:zs\_prompt\_only & microsoft/phi-4 & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+magistral:zs\_enforced & mistralai/Magistral-Small-2506 & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+magistral:five\_enforced & mistralai/Magistral-Small-2506 & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+magistral:zs\_prompt\_only & mistralai/Magistral-Small-2506 & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+qwen38:zs\_enforced & Qwen/Qwen3.8-27B & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+qwen38:five\_enforced & Qwen/Qwen3.8-27B & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+qwen38:zs\_prompt\_only & Qwen/Qwen3.8-27B & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+muse:zs\_enforced & meta-models/Muse-Glimmer-30B & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+muse:five\_enforced & meta-models/Muse-Glimmer-30B & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+muse:zs\_prompt\_only & meta-models/Muse-Glimmer-30B & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+exaone4:zs\_enforced & LGAI-EXAONE/EXAONE-4.0-32B & zs\_enforced & university & Native EXAONE template default skip\_think=true, empty thinking prefix; unchanged by template correction. & banking77\_main\_v1 \\
+exaone4:five\_enforced & LGAI-EXAONE/EXAONE-4.0-32B & five\_enforced & university & Native EXAONE template default skip\_think=true, empty thinking prefix; unchanged by template correction. & banking77\_main\_v1 \\
+exaone4:zs\_prompt\_only & LGAI-EXAONE/EXAONE-4.0-32B & zs\_prompt\_only & university & Native EXAONE template default skip\_think=true, empty thinking prefix; unchanged by template correction. & banking77\_main\_v1 \\
+scout:zs\_enforced & meta-llama/Llama-4-Scout-17B-16E-Instruct & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+scout:five\_enforced & meta-llama/Llama-4-Scout-17B-16E-Instruct & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+scout:zs\_prompt\_only & meta-llama/Llama-4-Scout-17B-16E-Instruct & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+gptoss:zs\_enforced & openai/gpt-oss-120b & zs\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+gptoss:five\_enforced & openai/gpt-oss-120b & five\_enforced & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+gptoss:zs\_prompt\_only & openai/gpt-oss-120b & zs\_prompt\_only & university & Checkpoint-native default reasoning; llama.cpp automatic reasoning parsing; no explicit reasoning-effort override. & banking77\_main\_v1 \\
+api:zs\_enforced & gpt-6.1-terra & zs\_enforced & external & low & banking77\_main\_v1\_terra\_low\_v1 \\
+api:five\_enforced & gpt-6.1-terra & five\_enforced & external & low & banking77\_main\_v1\_terra\_low\_v1 \\
+api:zs\_prompt\_only & gpt-6.1-terra & zs\_prompt\_only & external & low & banking77\_main\_v1\_terra\_low\_v1 \\
+encoder\_13:encoder & microsoft/deberta-v3-large & encoder & university & encoder & banking77\_main\_v1 \\
+encoder\_42:encoder & microsoft/deberta-v3-large & encoder & university & encoder & banking77\_main\_v1 \\
+encoder\_2026:encoder & microsoft/deberta-v3-large & encoder & university & encoder & banking77\_main\_v1 \\
+\bottomrule
+\end{tabular}

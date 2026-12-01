@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-02T15:25:02.010409+00:00",
+  "profiles": 36,
+  "source_sha256": {
+    "4_1_in_scope_quality.csv": "b212e751ff763b1bbca4e916cbb6ad62703d40df0bf34c1225c31a3dd3b2cbab",
+    "4_2_validity.csv": "5a0de005f6e34f9b30fe176bb699d107e75a6927960b59486d3930a910433770",
+    "4_3_oos_rejection.csv": "e048e0a29ef0539560d4fb4190197cb76485f2608ec750f32c12f5510c5e2110",
+    "4_4_latency.csv": "8d003d0a23fe5b805cff5e92a0b151ab53e53710372a33592cd315ef7f25dcbc",
+    "profile_model_mapping.csv": "24874a04f2d082403c71e32dd14f0b006f82e29f88ab447f182ecd28bb291c11",
+    "terra_reasoning_comparison/quality_summary.csv": "35d7b25e208d777a36d6e6e1ed9df6ca9b22ecbc48488cf49338c04763a8bbb2",
+    "terra_reasoning_comparison/oos_rejection.csv": "3f3847ad66136b300932d34ed3f44ddc3680db5c184993cf919553eab5f45632",
+    "terra_reasoning_comparison/latency.csv": "3b92487d5e05a05874db07254cd3198698f3d05a844291b80cf65601ee18adc3",
+    "terra_reasoning_comparison/cost_and_tokens.csv": "4f079f266eb7879277a34eac3af2826191a68ff4b99548ac5438c5c4ab8552c3",
+    "terra_reasoning_comparison/primary_accuracy_comparisons.csv": "ff175e0b2c5571abd809b2c362498a878097d2d30f2d0f18dc83d19073c0d8a6",
+    "synthetic_banking_oos_v4/oos_rejection.csv": "2203a254398655081bc46f93073ec759d1ad1b2f6972b6f6efe2bb43fc6a48e6"
+  },
+  "module_sha256": "21f9f3af155e965860d331abad204c559c37264cabd95c9c7df11f734b0772ff",
+  "inference_requests_sent": 0,
+  "conditions": [
+    "zs_enforced",
+    "five_enforced",
+    "zs_prompt_only"
+  ],
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "interpretation": "Read-only presentation of existing estimates; no new statistical tests, profile selection or seed pooling.",
+  "output_sha256": {
+    "accuracy_by_condition.png": "e3a65b066d3dfab2fc8a16ff8bec780f12d50919717bf92113ac69f901393a1d",
+    "accuracy_by_condition.pdf": "c8c54946256dfbf069caaaf8ae8a65c9efd7301f00385b35c3fa5b8a44f06a1f",
+    "terra_reasoning_effect.png": "f1bf4e7e9a277b4dc1bff0e835f16fdd0f7569588b8482cf0db74c777cb371aa",
+    "terra_reasoning_effect.pdf": "0a95a62b2746ccbcfa9c087a7eaf09582c06d0df21c9a37c64f2683abd6b03a7",
+    "synthetic_banking_oos.png": "b9d1638e279a2ec1b85cdff087036b3ff0c9e4a9204f4362c5e5cc255eec90fd",
+    "synthetic_banking_oos.pdf": "4f12d24e7437d23239a36884abe91d8b74574d14a31cd934c837a5d5cf57df70",
+    "routing_zs_enforced.png": "34013a9938ef2354d14f1fd23c4b55135ad58216fed2b6edd48542e2f36ac918",
+    "routing_zs_enforced.pdf": "6e962f99658cecdabbe0b97d27d17492114a23fea966f66977616de8d226244d",
+    "operations_zs_enforced.png": "bbc43063479a210bcdb2f1db892bb7020d744a9f67ef37c5f3edefd4794ce930",
+    "operations_zs_enforced.pdf": "8c2a8bcfc0a57678521ff14d890fa641bcb500f79d306241af3662e0d5b5e0dd",
+    "routing_five_enforced.png": "1984bca46a2e4887957a2db8eb008f08bc6e3d22efd7efa0ff319dc8054ec065",
+    "routing_five_enforced.pdf": "42e5f8cfe4392e104cd5252273fbf0e5680be2d33593cbd448ccdbcd926ce682",
+    "operations_five_enforced.png": "430c5ab8ae9b3cd494a4efed260688c501daf215d837fbd22568db48ce7bc90e",
+    "operations_five_enforced.pdf": "12fc6e1c88343ec4edee48b87cf501b2a4cc54b4029117c525f2827fe8d3c75a",
+    "routing_zs_prompt_only.png": "4aebaae8741ad7d613fae094d4540c7dd7cf39a9cbc3762ec41403dfec396a6f",
+    "routing_zs_prompt_only.pdf": "3b121a03b90da9976efc0fa2be75bb1bffd6e20d26b62142db6b5c8b149abe4c",
+    "operations_zs_prompt_only.png": "95194e67e453a793c2342b289a943fbacdbaab16965440b5e7610e263daa489b",
+    "operations_zs_prompt_only.pdf": "1fdaa98ad48dcaac09b9973acd18551d7395c6ba457a6764091fa11f236388d5",
+    "all_model_metrics.csv": "677d712b5e4ccf9caa86a89bb002a0ae24157ddbd7893ffc7e41f8bf96688f7c"
+  }
+}

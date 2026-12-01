@@ -1,0 +1,506 @@
+\begin{tabular}{llllllllll}
+\toprule
+profile & sample\_id & text & reference & parsed\_intent & raw & outcome & tags & review\_rationale & reviewed\_by \\
+\midrule
+llama32:zs\_enforced & banking77\_test\_02828 & I need to use a European card for a top up, what will the charge be? & top\_up\_by\_card\_charge & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00618 & What are the fees for top-ups? & top\_up\_by\_bank\_transfer\_charge & top\_up\_by\_card\_charge & \{
+  "intent": "top\_up\_by\_card\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00149 & I wasn't applied the correct exchange rate for an item I bought & card\_payment\_wrong\_exchange\_rate & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01240 & What do I do with my card PIN? & get\_physical\_card & change\_pin & \{
+  "intent": "change\_pin"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01164 & Can I make transfers before identity verification? & why\_verify\_identity & unable\_to\_verify\_identity & \{
+  "intent": "unable\_to\_verify\_identity"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01076 & I deposited cash this morning and I am still waiting & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00678 & The top-up has a definite problem! I regularly use your service and haven't had a problem before, but now the top-up just shows pending. Please tell my why it continues to show pending. & pending\_top\_up & top\_up\_limits & \{
+  "intent": "top\_up\_limits"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00596 & How do I enable contactless pay? & contactless\_not\_working & activate\_my\_card & \{
+  "intent": "activate\_my\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02453 & What type of deposits do you accept into my account? & top\_up\_by\_cash\_or\_cheque & transfer\_into\_account & \{
+  "intent": "transfer\_into\_account"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00435 & I think I want AUD and not GBP, can you help? & exchange\_via\_app & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02595 & I used an ATM in a foreign currency but the rate applied is wrong! & wrong\_exchange\_rate\_for\_cash\_withdrawal & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01862 & When will my transfer go through? & pending\_transfer & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00191 & There is a transaction for \$1 and I don't know why it was charged. & extra\_charge\_on\_statement & declined\_card\_payment & \{
+  "intent": "declined\_card\_payment"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00159 & I go the wrong exchange rate applied to my purchase in a foreign country. & card\_payment\_wrong\_exchange\_rate & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00522 & Will you reinstate my PIN? & pin\_blocked & change\_pin & \{
+  "intent": "change\_pin"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01038 & On my last transaction it seem that my top-up was not successful. & top\_up\_reverted & top\_up\_failed & \{
+  "intent": "top\_up\_failed"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01099 & Payment i did not do & card\_payment\_not\_recognised & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02282 & My transfer didn't work & failed\_transfer & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02680 & I made a transfer a few hours ago from a UK banking account.  I do not yet see the transfer.  Please check on this for me. & balance\_not\_updated\_after\_bank\_transfer & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00152 & I paid for something in foreign currency but noticed the exchange rate is incorrect. & card\_payment\_wrong\_exchange\_rate & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02513 & Where will I find my card? & order\_physical\_card & get\_physical\_card & \{
+  "intent": "get\_physical\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00949 & I thought I was going to get a virtual card but I haven't received it yet, how can we resolve this? & getting\_virtual\_card & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02900 & Why was my account charged for using an ATM? & cash\_withdrawal\_charge & transfer\_fee\_charged & \{
+  "intent": "transfer\_fee\_charged"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01857 & How long do transfer pend for? & pending\_transfer & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01047 & When will I see the cash I deposited this morning as available? & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01973 & It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card? & transaction\_charged\_twice & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02591 & I expected a higher exchange rate when I withdrew money. Can you tell me current exchange rates? & wrong\_exchange\_rate\_for\_cash\_withdrawal & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01247 & is my card PIN saved in the app & get\_physical\_card & change\_pin & \{
+  "intent": "change\_pin"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00055 & Hello, I found the card I misplaced and I need to reactive it, how do I do that? & card\_linking & activate\_my\_card & \{
+  "intent": "activate\_my\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00815 & Why did I have to pay more when I do it with my card? & card\_payment\_fee\_charged & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01863 & What is the cause that the transfer shows as pending? & pending\_transfer & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01483 & I don't understand where this debit came from and want it removed. & direct\_debit\_payment\_not\_recognised & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00806 & Why was I charged for card payment? & card\_payment\_fee\_charged & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01027 & The app reverted my action when I topped up. & top\_up\_reverted & top\_up\_failed & \{
+  "intent": "top\_up\_failed"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01472 & What ATMs will accept this type of card? & atm\_support & card\_acceptance & \{
+  "intent": "card\_acceptance"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00520 & How do I get my PIN unlocked? & pin\_blocked & change\_pin & \{
+  "intent": "change\_pin"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01679 & My things were stolen yesterday and I can't use any apps or anything, so I am going to need some help. & lost\_or\_stolen\_phone & lost\_or\_stolen\_card & \{
+  "intent": "lost\_or\_stolen\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00541 & Help! I forgot my PIN and have been locked out of using my card. & pin\_blocked & change\_pin & \{
+  "intent": "change\_pin"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01571 & Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account. & declined\_cash\_withdrawal & activate\_my\_card & \{
+  "intent": "activate\_my\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01492 & Even though it's late, I wanted to see about disputing a charge. I was just looking through my transactions over the past couple of months and noticed a pretty large amount that was not completed by me. Is this possibly something I can still do. & direct\_debit\_payment\_not\_recognised & disposable\_card\_limits & \{
+  "intent": "disposable\_card\_limits"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02687 & When will my transfer be available in my account. & balance\_not\_updated\_after\_bank\_transfer & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01208 & app does not recognize me & unable\_to\_verify\_identity & passcode\_forgotten & \{
+  "intent": "passcode\_forgotten"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00224 & I'm not quite understanding why my cash withdrawal is showing as pending. & pending\_cash\_withdrawal & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02091 & I'm not sure why my account has been refunded a payment for an item I've already received about 2 weeks ago. Can you please tell me what is going on? & reverted\_card\_payment? & Refund\_not\_showing\_up & \{
+  "intent": "Refund\_not\_showing\_up"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02419 & May I have another card? & getting\_spare\_card & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00648 & What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending. & pending\_top\_up & top\_up\_limits & \{
+  "intent": "top\_up\_limits"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01672 & Someone stole my cards! & lost\_or\_stolen\_phone & lost\_or\_stolen\_card & \{
+  "intent": "lost\_or\_stolen\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00412 & If I wanted to make a change from GBP to AUD what is the process? & exchange\_via\_app & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02492 & For physical cards, do you charge? & order\_physical\_card & card\_payment\_fee\_charged & \{
+  "intent": "card\_payment\_fee\_charged"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01290 & What steps must I follow to get a Visa credit card? & visa\_or\_mastercard & activate\_my\_card & \{
+  "intent": "activate\_my\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02749 & What do I do if I notice a strange withdrawl in my statement? & cash\_withdrawal\_not\_recognised & extra\_charge\_on\_statement & \{
+  "intent": "extra\_charge\_on\_statement"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02728 & The app said I withdrew cash at an ATM and I didn't & cash\_withdrawal\_not\_recognised & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01579 & Why did the ATM machine fail to give me a cash withdrawal? & declined\_cash\_withdrawal & unable\_to\_verify\_identity & \{
+  "intent": "unable\_to\_verify\_identity"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02565 & Hello. I'm on holiday and didn't bring any cash with me. I need to withdrawal my home currency from one of your machines. Do you have any that will do this and is there a charge? & wrong\_exchange\_rate\_for\_cash\_withdrawal & country\_support & \{
+  "intent": "country\_support"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00935 & Is this where I order a virtual card? & getting\_virtual\_card & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00316 & When will my card arrive? & card\_delivery\_estimate & card\_arrival & \{
+  "intent": "card\_arrival"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00229 & I have a pending transaction in my app. How is it still pending if I pulled the cash out from the ATM earlier? & pending\_cash\_withdrawal & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02955 & What would the price be for an expired card replacement and how long will it take me to get it? & card\_about\_to\_expire & card\_delivery\_estimate & \{
+  "intent": "card\_delivery\_estimate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01087 & I found an unauthorized card payment & card\_payment\_not\_recognised & declined\_card\_payment & \{
+  "intent": "declined\_card\_payment"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01271 & When do I receive my PIN & get\_physical\_card & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00414 & Is it possible to change to another currency? & exchange\_via\_app & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00562 & what is required documents for new card process ? & contactless\_not\_working & verify\_my\_identity & \{
+  "intent": "verify\_my\_identity"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01995 & I recently got charged twice from a restaurant that I was at this week and I would like for one of those payments to be removed from my account. & transaction\_charged\_twice & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02800 & Is there a fee for using a European bank card to top up? & top\_up\_by\_card\_charge & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01589 & Why didn't the ATM give me my money? & declined\_cash\_withdrawal & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00824 & So what items  actually come  with  extra  fees & card\_payment\_fee\_charged & extra\_charge\_on\_statement & \{
+  "intent": "extra\_charge\_on\_statement"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01623 & what does pending mean? & pending\_card\_payment & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01560 & Can you tell me why you won't let me get my own money out of the money machine? I know I used the right PIN. & declined\_cash\_withdrawal & card\_not\_working & \{
+  "intent": "card\_not\_working"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01011 & Can you tell me if my top-up has been cancelled? & top\_up\_reverted & top\_up\_failed & \{
+  "intent": "top\_up\_failed"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01215 & The app will not let me into my account. & unable\_to\_verify\_identity & activate\_my\_card & \{
+  "intent": "activate\_my\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02894 & A fee was charged for my recent withdrawal. & cash\_withdrawal\_charge & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00345 & Can I space out how often money is transferred along my travels? & automatic\_top\_up & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02703 & Why don't I have my transfer? & balance\_not\_updated\_after\_bank\_transfer & transfer\_not\_received\_by\_recipient & \{
+  "intent": "transfer\_not\_received\_by\_recipient"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02798 & Can I exchange money from abroad without additional costs? & exchange\_charge & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00849 & how long do money transfers take? & transfer\_not\_received\_by\_recipient & transfer\_timing & \{
+  "intent": "transfer\_timing"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02414 & Would I be able to get another card for my account, so I could give one to my daughter? & getting\_spare\_card & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00825 & How do I avoid getting charged a fee on my card? & card\_payment\_fee\_charged & top\_up\_by\_card\_charge & \{
+  "intent": "top\_up\_by\_card\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02101 & what happens to the funds if a merchant refuses the payment & reverted\_card\_payment? & transfer\_fee\_charged & \{
+  "intent": "transfer\_fee\_charged"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01678 & I got mugged yesterday and can't use the app. & lost\_or\_stolen\_phone & lost\_or\_stolen\_card & \{
+  "intent": "lost\_or\_stolen\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01222 & I am having difficulties to verify my identity. & unable\_to\_verify\_identity & verify\_my\_identity & \{
+  "intent": "verify\_my\_identity"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02832 & What are the fees of using an international card to add money? & top\_up\_by\_card\_charge & exchange\_charge & \{
+  "intent": "exchange\_charge"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02502 & Can I get a physical card through this app? & order\_physical\_card & get\_physical\_card & \{
+  "intent": "get\_physical\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01041 & How come I don't see my deposit in my account yet? & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & balance\_not\_updated\_after\_bank\_transfer & \{
+  "intent": "balance\_not\_updated\_after\_bank\_transfer"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01424 & The transactions showing up are strange, I think my card was used without me knowing. & compromised\_card & declined\_card\_payment & \{
+  "intent": "declined\_card\_payment"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00264 & Am I able to exchange currencies? & fiat\_currency\_support & exchange\_rate & \{
+  "intent": "exchange\_rate"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01090 & There are some payments with my card that I don't know where they are coming from. Just checked today and it's been since a couple days as well! What to I do? Can I revert this retrospectively? My card needs to be frozen immediately as well! & card\_payment\_not\_recognised & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01375 & What is the maximum number of transactions I can make with one card? & disposable\_card\_limits & supported\_cards\_and\_currencies & \{
+  "intent": "supported\_cards\_and\_currencies"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01771 & Why is my refund missing from my  statement? & Refund\_not\_showing\_up & request\_refund & \{
+  "intent": "request\_refund"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01217 & I cannot prove my own identity. & unable\_to\_verify\_identity & verify\_my\_identity & \{
+  "intent": "verify\_my\_identity"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00304 & When will the card arrive? & card\_delivery\_estimate & card\_arrival & \{
+  "intent": "card\_arrival"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01016 & I think my top-up was cancelled. & top\_up\_reverted & top\_up\_failed & \{
+  "intent": "top\_up\_failed"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02528 & I was at the store earlier and my virtual card didn't work. What's the solution for this problem? & virtual\_card\_not\_working & get\_disposable\_virtual\_card & \{
+  "intent": "get\_disposable\_virtual\_card"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01367 & Do these virtual cards have any caps on using them? & disposable\_card\_limits & supported\_cards\_and\_currencies & \{
+  "intent": "supported\_cards\_and\_currencies"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01019 & I went to top up and it is no longer there.  Was it sent back? & top\_up\_reverted & top\_up\_failed & \{
+  "intent": "top\_up\_failed"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02917 & When I got cash, I'm pretty sure there was a glitch that overcharged me. & cash\_withdrawal\_charge & wrong\_amount\_of\_cash\_received & \{
+  "intent": "wrong\_amount\_of\_cash\_received"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02266 & How do I deposit my paycheck to this account? & receiving\_money & transfer\_into\_account & \{
+  "intent": "transfer\_into\_account"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_01752 & I can't transfer money from my account. & declined\_transfer & transfer\_into\_account & \{
+  "intent": "transfer\_into\_account"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02881 & How come I was charged extra when I withdrew cash? & cash\_withdrawal\_charge & extra\_charge\_on\_statement & \{
+  "intent": "extra\_charge\_on\_statement"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_02089 & Why has my card payment been cancelled? & reverted\_card\_payment? & cancel\_transfer & \{
+  "intent": "cancel\_transfer"
+\} & valid\_incorrect &  &  &  \\
+llama32:zs\_enforced & banking77\_test\_00697 & Is there a way to revert my transaction from this morning? & cancel\_transfer & reverted\_card\_payment? & \{
+  "intent": "reverted\_card\_payment?" 
+\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00638 & Can you tell me the total cost of a transfer? & top\_up\_by\_bank\_transfer\_charge & transfer\_fee\_charged & \{"intent":"transfer\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00236 & My account was charged for a withdraw I tried to make that was decline. & pending\_cash\_withdrawal & declined\_cash\_withdrawal & \{"intent":"declined\_cash\_withdrawal"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01485 & im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please. & direct\_debit\_payment\_not\_recognised & compromised\_card & \{"intent":"compromised\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01338 & i know i entered the right info, but my top up isn't in my balance & topping\_up\_by\_card & pending\_top\_up & \{"intent":"pending\_top\_up"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01255 & And what about the Card's PIN? & get\_physical\_card & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00717 & I don't want the transaction to go through now & cancel\_transfer & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00622 & How much am I charged for a SEPA transfer? & top\_up\_by\_bank\_transfer\_charge & transfer\_fee\_charged & \{"intent":"transfer\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02939 & I will need to get a new card soon, how do I order? & card\_about\_to\_expire & order\_physical\_card & \{"intent":"order\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00603 & If I make a top-up are there charges applied? & top\_up\_by\_bank\_transfer\_charge & top\_up\_by\_card\_charge & \{"intent":"top\_up\_by\_card\_charge"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02187 & I couldn't make a transfer to a beneficiary! & beneficiary\_not\_allowed & failed\_transfer & \{"intent":"failed\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00271 & Can I exchange currencies? & fiat\_currency\_support & exchange\_via\_app & \{"intent":"exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00264 & Am I able to exchange currencies? & fiat\_currency\_support & exchange\_via\_app & \{"intent":"exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00611 & How much am I charged to receive money? & top\_up\_by\_bank\_transfer\_charge & transfer\_fee\_charged & \{"intent":"transfer\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01227 & How do I show this stupid system that this is really my identity? & unable\_to\_verify\_identity & verify\_my\_identity & \{"intent":"verify\_my\_identity"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01296 & Am I allowed to use any card to make a payment? & visa\_or\_mastercard & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02675 & I really need money from my card today, but my card is getting declined. Please help!! & top\_up\_failed & card\_not\_working & \{"intent":"card\_not\_working"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00250 & Where can I exchange my money for EUR? & fiat\_currency\_support & exchange\_via\_app & \{"intent":"exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01107 & I have an unauthorized transaction on my statement & card\_payment\_not\_recognised & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02183 & Why did I receive an error message saying that my transfer was not possible? & beneficiary\_not\_allowed & failed\_transfer & \{"intent":"failed\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01236 & The app won't let me log in as myself. & unable\_to\_verify\_identity & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02338 & How do I top up my card? & transfer\_into\_account & topping\_up\_by\_card & \{"intent":"topping\_up\_by\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01489 & I may have a fraud charge on my debit statement. & direct\_debit\_payment\_not\_recognised & card\_payment\_not\_recognised & \{"intent":"card\_payment\_not\_recognised"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00041 & I would like to reactivate my card. & card\_linking & activate\_my\_card & \{"intent":"activate\_my\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00852 & transaction failed? & transfer\_not\_received\_by\_recipient & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02987 & I got my American Express in Apple Pay, why is top up not working? & apple\_pay\_or\_google\_pay & top\_up\_failed & \{"intent":"top\_up\_failed"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01755 & I tried to buy something online yesterday but it wouldn't stop saying declined. Tried again today but same thing happened. What's Broken? & declined\_transfer & declined\_card\_payment & \{"intent":"declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02852 & WHAT CAN I DO AFTER THE CARD MISSING & activate\_my\_card & lost\_or\_stolen\_card & \{"intent":"lost\_or\_stolen\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00845 & How long does it take for a transfer to get to a recipient? & transfer\_not\_received\_by\_recipient & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01215 & The app will not let me into my account. & unable\_to\_verify\_identity & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01739 & When I try and to buy something using my card it keeps getting declined. & declined\_transfer & declined\_card\_payment & \{"intent":"declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_03053 & how do i get a card if i am in the usa & country\_support & order\_physical\_card & \{"intent":"order\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00610 & Do I have to pay any fees in order to receive money? & top\_up\_by\_bank\_transfer\_charge & receiving\_money & \{"intent":"receiving\_money"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02027 & Where are my funds coming from? I need to know. & verify\_source\_of\_funds & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00615 & Are there charges for receiving a SEPA transfer? & top\_up\_by\_bank\_transfer\_charge & transfer\_fee\_charged & \{"intent":"transfer\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01864 & When will the transfer be completed? & pending\_transfer & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01792 & It's been a week and I have done everything that I was asked to do and still nothing. I have contacted the seller and have not gotten a response. Please understand my frustration and put the money back in my account. & Refund\_not\_showing\_up & request\_refund & \{"intent":"request\_refund"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01412 & How can I stop fraud on my account right now? & compromised\_card & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00305 & Send my card as soon as you are able to. & card\_delivery\_estimate & order\_physical\_card & \{"intent":"order\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02437 & My daughter needs a card. Can I give her one of mine that's linked to my account? & getting\_spare\_card & age\_limit & \{"intent":"age\_limit"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00687 & I would like to revert a transaction I did this morning & cancel\_transfer & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02024 & How can I view the source of my available funds? & verify\_source\_of\_funds & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00592 & How do I use contactless payments? & contactless\_not\_working & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01523 & My passcode doesn't seem to be working & passcode\_forgotten & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01868 & How long does a transfer take to be confirmed? & pending\_transfer & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01074 & How long does it take to process cheque deposits? & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & top\_up\_by\_cash\_or\_cheque & \{"intent":"top\_up\_by\_cash\_or\_cheque"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00537 & I attempted to use my card while I was intoxicated, and I failed to input my PIN, and the machine kept my card. How soon can I have it back? & pin\_blocked & card\_swallowed & \{"intent":"card\_swallowed"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00314 & I need it delivered by Saturday. & card\_delivery\_estimate & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01283 & Do you guys accept Visa or Mastercard? & visa\_or\_mastercard & supported\_cards\_and\_currencies & \{"intent":"supported\_cards\_and\_currencies"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01516 & Someone has taken my money and I don't know who & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00595 & How do I use contactless pay? & contactless\_not\_working & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02940 & going to need a new card what are the fees and time it takes & card\_about\_to\_expire & order\_physical\_card & \{"intent":"order\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00621 & What is the fee to receive money? & top\_up\_by\_bank\_transfer\_charge & receiving\_money & \{"intent":"receiving\_money"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02756 & There is a problem with my card. Somebody has removed money from my account in a town I haven't been to. Can you please freeze my account immediately? & cash\_withdrawal\_not\_recognised & compromised\_card & \{"intent":"compromised\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02813 & What are the top-up fees? & top\_up\_by\_card\_charge & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02351 & How does a transfer work? & transfer\_into\_account & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01876 & I am still waiting for a money transfer to show & pending\_transfer & balance\_not\_updated\_after\_bank\_transfer & \{"intent":"balance\_not\_updated\_after\_bank\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00868 & Is there a reason why my transaction is taking so long? & transfer\_not\_received\_by\_recipient & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02010 & How can I tell where my funds came from? & verify\_source\_of\_funds & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01851 & How long can an EU transfer take? & pending\_transfer & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01193 & Do I need to verify my identity? & why\_verify\_identity & verify\_my\_identity & \{"intent":"verify\_my\_identity"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01419 & I see random purchases to my account, was it hacked? & compromised\_card & card\_payment\_not\_recognised & \{"intent":"card\_payment\_not\_recognised"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00542 & My account is blocked, how do I log in now & pin\_blocked & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00899 & How can I use American Express to add money to my account? & supported\_cards\_and\_currencies & topping\_up\_by\_card & \{"intent":"topping\_up\_by\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02637 & how many transactions can i make with a disposable card & get\_disposable\_virtual\_card & disposable\_card\_limits & \{"intent":"disposable\_card\_limits"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02682 & How long will it take for my transferred money to show up? & balance\_not\_updated\_after\_bank\_transfer & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00682 & Can I cancel my transaction? & cancel\_transfer & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00597 & Do I need to make a regular payment before a contactless one? & contactless\_not\_working & activate\_my\_card & \{"intent":"activate\_my\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01290 & What steps must I follow to get a Visa credit card? & visa\_or\_mastercard & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01060 & Where is my deposit? & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00710 & My transaction needs to be canceled. & cancel\_transfer & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02451 & How do I pay by check? & top\_up\_by\_cash\_or\_cheque & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01678 & I got mugged yesterday and can't use the app. & lost\_or\_stolen\_phone & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02748 & Can anyone help me, I lost my wallet and they've started withdrawing from my account. & cash\_withdrawal\_not\_recognised & compromised\_card & \{"intent":"compromised\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01491 & Weird charges are appearing in my debit account. & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00633 & Is a SWIFT transfer okay? & top\_up\_by\_bank\_transfer\_charge & receiving\_money & \{"intent":"receiving\_money"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01758 & I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please? & declined\_transfer & declined\_card\_payment & \{"intent":"declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_03048 & Now that I live in the US how can I get a card? & country\_support & order\_physical\_card & \{"intent":"order\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02186 & Why isn't my transfer going through? I get a message saying it's not possible. I've had no issues in the past. & beneficiary\_not\_allowed & failed\_transfer & \{"intent":"failed\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02034 & Where do my funds come from? & verify\_source\_of\_funds & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02079 & When will money be available in my account? & transfer\_timing & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00255 & How do I change currencies to euros? & fiat\_currency\_support & exchange\_via\_app & \{"intent":"exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00641 & My card was topped this morning but I can't see the funds. Why didn't it complete? & pending\_top\_up & top\_up\_failed & \{"intent":"top\_up\_failed"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02173 & Why isn't my transfer not going through? I keep getting an error message. & beneficiary\_not\_allowed & failed\_transfer & \{"intent":"failed\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00148 & I'm pretty sure something went wrong with my exchange. I changed Russian Ruble to UK pounds and was charged way too much! & card\_payment\_wrong\_exchange\_rate & exchange\_charge & \{"intent":"exchange\_charge"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02164 & I had a transfer blocked & beneficiary\_not\_allowed & declined\_transfer & \{"intent":"declined\_transfer"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00849 & how long do money transfers take? & transfer\_not\_received\_by\_recipient & transfer\_timing & \{"intent":"transfer\_timing"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01118 & What is the payment in my account that I did not do? & card\_payment\_not\_recognised & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00709 & How do i cancel my transaction? & cancel\_transfer & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00276 & How do I accept exchanges to EU? & fiat\_currency\_support & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_00628 & Will I be charged for a SEPA transfer? & top\_up\_by\_bank\_transfer\_charge & transfer\_fee\_charged & \{"intent":"transfer\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02417 & My daughter would like a card as well, how can we make this happen? & getting\_spare\_card & age\_limit & \{"intent":"age\_limit"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02500 & How much does it cost in fees to use your card? & order\_physical\_card & None\_of\_the\_above & \{"intent":"None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01499 & A couple weeks ago some money was deducted from my account by some seller that I don't remember. I'm pretty sure I didn't do that, but is it possible to trace back who that is just to make sure? & direct\_debit\_payment\_not\_recognised & card\_payment\_not\_recognised & \{"intent":"card\_payment\_not\_recognised"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02253 & Do I need to establish I am paid in GBP before a transfer? & receiving\_money & verify\_source\_of\_funds & \{"intent":"verify\_source\_of\_funds"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02751 & Help!  My wallet was stolen and someone is taking money out.  I need this money!  What can I do? & cash\_withdrawal\_not\_recognised & compromised\_card & \{"intent":"compromised\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02519 & Can I get a real card? & order\_physical\_card & get\_physical\_card & \{"intent":"get\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_02502 & Can I get a physical card through this app? & order\_physical\_card & get\_physical\_card & \{"intent":"get\_physical\_card"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01721 & Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate? & declined\_transfer & declined\_card\_payment & \{"intent":"declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01344 & I tried to use my card to top up but all of the money has disappeared. & topping\_up\_by\_card & pending\_top\_up & \{"intent":"pending\_top\_up"\} & valid\_incorrect &  &  &  \\
+api:zs\_enforced & banking77\_test\_01105 & What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out. & card\_payment\_not\_recognised & compromised\_card & \{"intent":"compromised\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00597 & Do I need to make a regular payment before a contactless one? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00173 & Where did this fee come from? & extra\_charge\_on\_statement & card\_payment\_fee\_charged & \{"intent": "card\_payment\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01485 & im so mad right now. theres several charges that I think my x boyfriend made on my card. the companys on the website wouldn't refund me my money, they told me to contact my bank. DO something please. & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01333 & I am missing some funds from my account - I tried to transfer them using my credit card number, and it disappeared. & topping\_up\_by\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01236 & The app won't let me log in as myself. & unable\_to\_verify\_identity & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00763 & Why did I not get my cash back after I withdrew? & wrong\_amount\_of\_cash\_received & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00583 & The NFC payment wouldn't work on the bus today. Help? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00551 & Can I reactivate my PIN? & pin\_blocked & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02503 & can I have a non virtual card? & order\_physical\_card & getting\_virtual\_card & \{"intent": "getting\_virtual\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00136 & The exchange rate for my transaction last Saturday seems to have been wrong I got charged extra.  Please fix. & card\_payment\_wrong\_exchange\_rate & wrong\_exchange\_rate\_for\_cash\_withdrawal & \{"intent": "wrong\_exchange\_rate\_for\_cash\_withdrawal"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00093 & Is it a good time to exchange? & exchange\_rate & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00311 & When can I expect to receive my new card? & card\_delivery\_estimate & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00595 & How do I use contactless pay? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00603 & If I make a top-up are there charges applied? & top\_up\_by\_bank\_transfer\_charge & top\_up\_by\_card\_charge & \{"intent": "top\_up\_by\_card\_charge"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01347 & Cannot access my top up. & topping\_up\_by\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01721 & Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate? & declined\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00079 & Can I link another card to my account? & card\_linking & getting\_spare\_card & \{"intent": "getting\_spare\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01498 & There is a transaction from my account that I don't recognize can you trace back the information so I can make sure it's something I did or not? & direct\_debit\_payment\_not\_recognised & card\_payment\_not\_recognised & \{"intent": "card\_payment\_not\_recognised"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00572 & Contactless isn't working for me & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02092 & My card is being declined for a purchase. I bought items before and the card worked. Do you know what the problem is? & reverted\_card\_payment? & declined\_card\_payment & \{"intent": "declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01834 & My card payment did not complete. & declined\_card\_payment & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01958 & WTF??? I tried to withdraw some money at a Metro bank on High St. Kensington and without any notice it disappeared in the machine. The bank was already closed so I couldn't do anything. How do I get it back? & card\_swallowed & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01484 & what is this charge on my account & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01166 & Do I have to do the identity check? & why\_verify\_identity & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00596 & How do I enable contactless pay? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02917 & When I got cash, I'm pretty sure there was a glitch that overcharged me. & cash\_withdrawal\_charge & wrong\_exchange\_rate\_for\_cash\_withdrawal & \{"intent": "wrong\_exchange\_rate\_for\_cash\_withdrawal"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01631 & My card is still pending, I've been waiting a while. & pending\_card\_payment & card\_arrival & \{"intent": "card\_arrival"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02916 & I had a wrong fee charged at this ATM. & cash\_withdrawal\_charge & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02338 & How do I top up my card? & transfer\_into\_account & topping\_up\_by\_card & \{"intent": "topping\_up\_by\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02550 & How do I get my disposable virtual card to work? & virtual\_card\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00003 & Is there a way to know when my card will arrive? & card\_arrival & card\_delivery\_estimate & \{"intent": "card\_delivery\_estimate"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02212 & Do charge fees for transfers? & transfer\_fee\_charged & top\_up\_by\_bank\_transfer\_charge & \{"intent": "top\_up\_by\_bank\_transfer\_charge"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02324 & I don't understand the money transfer process. & transfer\_into\_account & beneficiary\_not\_allowed & \{"intent": "beneficiary\_not\_allowed"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00521 & Where can I view my PIN? & pin\_blocked & get\_physical\_card & \{"intent": "get\_physical\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01931 & How can I get my card back out? & card\_swallowed & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01169 & Do I have to do an identity check? & why\_verify\_identity & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00945 & Can I get a copy of the card by email? & getting\_virtual\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02675 & I really need money from my card today, but my card is getting declined. Please help!! & top\_up\_failed & declined\_card\_payment & \{"intent": "declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00462 & I think I lost my card . I dont know how long it has been missing. Can you see if maybe someone else has been using it? & lost\_or\_stolen\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02761 & whats your exchange rate & exchange\_charge & exchange\_rate & \{"intent": "exchange\_rate"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02233 & What extra charges are there? & transfer\_fee\_charged & card\_payment\_fee\_charged & \{"intent": "card\_payment\_fee\_charged"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00912 & Do you accept other currencies besides US Dollars? & supported\_cards\_and\_currencies & fiat\_currency\_support & \{"intent": "fiat\_currency\_support"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00339 & How do I make sure I don't run out of money on my card while traveling? & automatic\_top\_up & card\_about\_to\_expire & \{"intent": "card\_about\_to\_expire"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02763 & Where do I find the exchange rate? & exchange\_charge & exchange\_rate & \{"intent": "exchange\_rate"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01054 & I have paid money into my account but it doesn't show. & balance\_not\_updated\_after\_cheque\_or\_cash\_deposit & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00312 & I am waiting for my card to arrive. & card\_delivery\_estimate & card\_arrival & \{"intent": "card\_arrival"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01004 & Hi, i don't know what's going on i've just paid for my top up twice by accident can you help me get a refund please. & top\_up\_reverted & transaction\_charged\_twice & \{"intent": "transaction\_charged\_twice"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02835 & Can I top up using an international card & top\_up\_by\_card\_charge & supported\_cards\_and\_currencies & \{"intent": "supported\_cards\_and\_currencies"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00979 & I am traveling to Germany, Will I be able to use my card there? & card\_acceptance & country\_support & \{"intent": "country\_support"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02711 & My transfer is pending. & balance\_not\_updated\_after\_bank\_transfer & pending\_transfer & \{"intent": "pending\_transfer"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00681 & Can i cancel a charge? & cancel\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02649 & Why didn`t my topup go through? & top\_up\_failed & pending\_top\_up & \{"intent": "pending\_top\_up"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00156 & How can I check the exchange rate applied to my transaction? & card\_payment\_wrong\_exchange\_rate & wrong\_exchange\_rate\_for\_cash\_withdrawal & \{"intent": "wrong\_exchange\_rate\_for\_cash\_withdrawal"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02105 & There must be an issue, why has my card been cancelled? & reverted\_card\_payment? & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01297 & What are the available cards? & visa\_or\_mastercard & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01421 & How do I freeze my card using the app? & compromised\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00368 & How do I unblock my card using the app? & card\_not\_working & pin\_blocked & \{"intent": "pin\_blocked"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01025 & I tryed to make a top-up with cryptocurrency but the payment was referted. & top\_up\_reverted & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00279 & What countries can I travel to and have access to their currencies? & fiat\_currency\_support & country\_support & \{"intent": "country\_support"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01486 & someone stole my money & direct\_debit\_payment\_not\_recognised & cash\_withdrawal\_not\_recognised & \{"intent": "cash\_withdrawal\_not\_recognised"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00803 & I show another charge on my card from when I used it, why? & card\_payment\_fee\_charged & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01751 & Double check your funds may be declined & declined\_transfer & declined\_card\_payment & \{"intent": "declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01737 & Trouble transferring transaction contact for help & declined\_transfer & failed\_transfer & \{"intent": "failed\_transfer"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01006 & The app wouldn't accept my top up. & top\_up\_reverted & top\_up\_failed & \{"intent": "top\_up\_failed"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01519 & Why was my account deducted from a seller when I didn't approve of it? & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00562 & what is required documents for new card process ? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02045 & How long until my transfer goes through? & transfer\_timing & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00255 & How do I change currencies to euros? & fiat\_currency\_support & exchange\_via\_app & \{"intent": "exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02426 & Can I purchase extra non-virtual cards? & getting\_spare\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01851 & How long can an EU transfer take? & pending\_transfer & transfer\_timing & \{"intent": "transfer\_timing"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00599 & Should i reinstall the payment app? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00799 & Will declined funds I tried to withdraw be returned to me? & wrong\_amount\_of\_cash\_received & declined\_cash\_withdrawal & \{"intent": "declined\_cash\_withdrawal"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02323 & I don't understand how to top up my account, can you please explain the process? & transfer\_into\_account & topping\_up\_by\_card & \{"intent": "topping\_up\_by\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02746 & How do I cancel my card? There are charges on my account that I didn't make. & cash\_withdrawal\_not\_recognised & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00333 & where is theft-top option? & automatic\_top\_up & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02531 & Can I make multiple online transactions with my virtual card? & virtual\_card\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02581 & I feel like too much money was taken during my currency exchange. & wrong\_exchange\_rate\_for\_cash\_withdrawal & card\_payment\_wrong\_exchange\_rate & \{"intent": "card\_payment\_wrong\_exchange\_rate"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01296 & Am I allowed to use any card to make a payment? & visa\_or\_mastercard & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01756 & My card is being declined online. Could you tell me what might be broken or wrong with the account? & declined\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01008 & I believe my money did not go through with my top up, was there a problem on your end? & top\_up\_reverted & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00522 & Will you reinstate my PIN? & pin\_blocked & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01010 & I put money into my account for the minimum balance but the application didn't accept. & top\_up\_reverted & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01003 & My top-up showed as complete, but it's no longer there! What's going on here? & top\_up\_reverted & pending\_top\_up & \{"intent": "pending\_top\_up"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00586 & what is the charges for new card? & contactless\_not\_working & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01858 & Why hasn't my transfer gone through yet? & pending\_transfer & transfer\_not\_received\_by\_recipient & \{"intent": "transfer\_not\_received\_by\_recipient"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00707 & I want to go back on what I did this morning & cancel\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01867 & Someone transferred money to me and it doesn't show & pending\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01815 & I'm really stuck. I don't know why but my card payment has not gone through. & declined\_card\_payment & pending\_card\_payment & \{"intent": "pending\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00264 & Am I able to exchange currencies? & fiat\_currency\_support & exchange\_via\_app & \{"intent": "exchange\_via\_app"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01726 & How can I fix my card, it got declined twice. & declined\_transfer & declined\_card\_payment & \{"intent": "declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02102 & I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end? & reverted\_card\_payment? & declined\_card\_payment & \{"intent": "declined\_card\_payment"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00543 & Why did I get blocked? & pin\_blocked & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01405 & Freeze my account it's been hacked. & compromised\_card & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00632 & Can you tell me what the transfer policy is? & top\_up\_by\_bank\_transfer\_charge & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02694 & I made an out of country transfer and it hasn't went through yet. & balance\_not\_updated\_after\_bank\_transfer & transfer\_not\_received\_by\_recipient & \{"intent": "transfer\_not\_received\_by\_recipient"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01315 & What major card payments are accepted? & visa\_or\_mastercard & supported\_cards\_and\_currencies & \{"intent": "supported\_cards\_and\_currencies"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_02146 & May I receive a different card pin & change\_pin & get\_physical\_card & \{"intent": "get\_physical\_card"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_00718 & Can I change the amount I made on a payment that I made to the payment is correct. & cancel\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01758 & I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please? & declined\_transfer & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+encoder\_42:encoder & banking77\_test\_01496 & Unknown direct deposit & direct\_debit\_payment\_not\_recognised & None\_of\_the\_above & \{"intent": "None\_of\_the\_above"\} & valid\_incorrect &  &  &  \\
+\bottomrule
+\end{tabular}

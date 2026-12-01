@@ -1,0 +1,92 @@
+/Users/havin/CodeMA/scripts/diagnose_terra_low.py:136: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  pd.DataFrame(values).fillna(0 if name == 'per_class_errors' else float('nan')).to_csv(OUT / (name + '.csv'), index=False)
+{
+  "checks": {
+    "requests_and_scores_verified": 12201,
+    "timeout": 0,
+    "refusal": 0,
+    "truncated": 0
+  },
+  "summary": [
+    {
+      "condition": "zs_enforced",
+      "n_in": 3080,
+      "correct": 2506,
+      "false_rejections": 253,
+      "wrong_supported_intents": 321,
+      "technical_failures_in": 0,
+      "in_accuracy": 0.8136363636363636,
+      "false_rejection_rate": 0.08214285714285714,
+      "completed_usage_n": 4066,
+      "zero_reported_reasoning_n": 3176,
+      "positive_reported_reasoning_n": 890,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "five_enforced",
+      "n_in": 3080,
+      "correct": 2535,
+      "false_rejections": 248,
+      "wrong_supported_intents": 295,
+      "technical_failures_in": 2,
+      "in_accuracy": 0.823051948051948,
+      "false_rejection_rate": 0.08051948051948052,
+      "completed_usage_n": 4065,
+      "zero_reported_reasoning_n": 3600,
+      "positive_reported_reasoning_n": 465,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n_in": 3080,
+      "correct": 2431,
+      "false_rejections": 355,
+      "wrong_supported_intents": 293,
+      "technical_failures_in": 1,
+      "in_accuracy": 0.7892857142857143,
+      "false_rejection_rate": 0.11525974025974026,
+      "completed_usage_n": 4066,
+      "zero_reported_reasoning_n": 3003,
+      "positive_reported_reasoning_n": 1063,
+      "returned_models": "gpt-6.1-terra"
+    }
+  ],
+  "paired_gptoss": [
+    {
+      "condition": "zs_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 223,
+      "terra_correct_gptoss_wrong": 73,
+      "terra_lost_false_rejections": 154,
+      "terra_lost_wrong_intent": 69,
+      "terra_lost_technical": 0,
+      "net_correct_advantage_gptoss": 150,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "five_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 206,
+      "terra_correct_gptoss_wrong": 75,
+      "terra_lost_false_rejections": 148,
+      "terra_lost_wrong_intent": 56,
+      "terra_lost_technical": 2,
+      "net_correct_advantage_gptoss": 131,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 303,
+      "terra_correct_gptoss_wrong": 64,
+      "terra_lost_false_rejections": 226,
+      "terra_lost_wrong_intent": 76,
+      "terra_lost_technical": 1,
+      "net_correct_advantage_gptoss": 239,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    }
+  ]
+}

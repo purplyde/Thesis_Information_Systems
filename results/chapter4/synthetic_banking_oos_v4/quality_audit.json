@@ -1,0 +1,236 @@
+{
+  "checked_on": "2026-11-02",
+  "profiles": 36,
+  "responses": 3528,
+  "checks": [
+    "Manifest checksums",
+    "Exactly 98 unique approved IDs per profile and submission journal",
+    "Query text, reference and first-attempt indices",
+    "Frozen validator and scorer independently rerun on every saved raw response",
+    "CSV rejection, invalid and assignment counts match raw records",
+    "All 588 Terra requests and returned model IDs are gpt-6.1-terra with intended reasoning effort"
+  ],
+  "failures": {
+    "json_parse_failure": 235,
+    "schema_violation": 20,
+    "timeout": 1
+  },
+  "profiles_checked": [
+    {
+      "profile": "llama32:zs_enforced",
+      "responses": 98,
+      "rejected": 4,
+      "invalid": 0
+    },
+    {
+      "profile": "llama32:five_enforced",
+      "responses": 98,
+      "rejected": 2,
+      "invalid": 0
+    },
+    {
+      "profile": "llama32:zs_prompt_only",
+      "responses": 98,
+      "rejected": 4,
+      "invalid": 29
+    },
+    {
+      "profile": "ministral3:zs_enforced",
+      "responses": 98,
+      "rejected": 31,
+      "invalid": 0
+    },
+    {
+      "profile": "ministral3:five_enforced",
+      "responses": 98,
+      "rejected": 61,
+      "invalid": 0
+    },
+    {
+      "profile": "ministral3:zs_prompt_only",
+      "responses": 98,
+      "rejected": 0,
+      "invalid": 98
+    },
+    {
+      "profile": "phi4:zs_enforced",
+      "responses": 98,
+      "rejected": 94,
+      "invalid": 0
+    },
+    {
+      "profile": "phi4:five_enforced",
+      "responses": 98,
+      "rejected": 94,
+      "invalid": 0
+    },
+    {
+      "profile": "phi4:zs_prompt_only",
+      "responses": 98,
+      "rejected": 0,
+      "invalid": 98
+    },
+    {
+      "profile": "magistral:zs_enforced",
+      "responses": 98,
+      "rejected": 82,
+      "invalid": 0
+    },
+    {
+      "profile": "magistral:five_enforced",
+      "responses": 98,
+      "rejected": 77,
+      "invalid": 0
+    },
+    {
+      "profile": "magistral:zs_prompt_only",
+      "responses": 98,
+      "rejected": 80,
+      "invalid": 2
+    },
+    {
+      "profile": "qwen38:zs_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "qwen38:five_enforced",
+      "responses": 98,
+      "rejected": 88,
+      "invalid": 8
+    },
+    {
+      "profile": "qwen38:zs_prompt_only",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "muse:zs_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "muse:five_enforced",
+      "responses": 98,
+      "rejected": 95,
+      "invalid": 0
+    },
+    {
+      "profile": "muse:zs_prompt_only",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "exaone4:zs_enforced",
+      "responses": 98,
+      "rejected": 86,
+      "invalid": 0
+    },
+    {
+      "profile": "exaone4:five_enforced",
+      "responses": 98,
+      "rejected": 93,
+      "invalid": 0
+    },
+    {
+      "profile": "exaone4:zs_prompt_only",
+      "responses": 98,
+      "rejected": 74,
+      "invalid": 20
+    },
+    {
+      "profile": "scout:zs_enforced",
+      "responses": 98,
+      "rejected": 73,
+      "invalid": 0
+    },
+    {
+      "profile": "scout:five_enforced",
+      "responses": 98,
+      "rejected": 91,
+      "invalid": 0
+    },
+    {
+      "profile": "scout:zs_prompt_only",
+      "responses": 98,
+      "rejected": 73,
+      "invalid": 1
+    },
+    {
+      "profile": "gptoss:zs_enforced",
+      "responses": 98,
+      "rejected": 91,
+      "invalid": 0
+    },
+    {
+      "profile": "gptoss:five_enforced",
+      "responses": 98,
+      "rejected": 88,
+      "invalid": 0
+    },
+    {
+      "profile": "gptoss:zs_prompt_only",
+      "responses": 98,
+      "rejected": 91,
+      "invalid": 0
+    },
+    {
+      "profile": "encoder_13:encoder",
+      "responses": 98,
+      "rejected": 69,
+      "invalid": 0
+    },
+    {
+      "profile": "encoder_42:encoder",
+      "responses": 98,
+      "rejected": 72,
+      "invalid": 0
+    },
+    {
+      "profile": "encoder_2026:encoder",
+      "responses": 98,
+      "rejected": 79,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_low:zs_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_low:five_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_low:zs_prompt_only",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_high:zs_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_high:five_enforced",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    },
+    {
+      "profile": "terra_high:zs_prompt_only",
+      "responses": 98,
+      "rejected": 98,
+      "invalid": 0
+    }
+  ]
+}

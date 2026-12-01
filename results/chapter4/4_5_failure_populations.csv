@@ -1,0 +1,4 @@
+profile,failure_type,population_n,all_in_scope_n
+llama32:zs_enforced,valid_incorrect,1367,3080
+api:zs_enforced,valid_incorrect,574,3080
+encoder_42:encoder,valid_incorrect,264,3080

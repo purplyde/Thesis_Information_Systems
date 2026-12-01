@@ -1,0 +1,66 @@
+\begin{tabular}{llllrrrl}
+\toprule
+a & b & comparison & metric & difference\_pp & ci\_low\_pp & ci\_high\_pp & test \\
+\midrule
+llama32:five\_enforced & llama32:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 8.3442 & 7.0779 & 9.5779 & no additional primary test \\
+llama32:five\_enforced & llama32:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 7.7480 & 6.3855 & 9.1147 & no additional primary test \\
+llama32:five\_enforced & llama32:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -0.0325 & -0.0974 & 0.0000 & no additional primary test \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 15.2922 & 14.1883 & 16.4286 & no additional primary test \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 9.9557 & 9.0306 & 11.0548 & no additional primary test \\
+llama32:zs\_enforced & llama32:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.0000 & 0.0000 & 0.0000 & no additional primary test \\
+ministral3:five\_enforced & ministral3:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 1.1364 & 0.2597 & 2.0130 & no additional primary test \\
+ministral3:five\_enforced & ministral3:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 1.2957 & 0.3315 & 2.2638 & no additional primary test \\
+ministral3:five\_enforced & ministral3:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & 0.3896 & 0.1623 & 0.6169 & no additional primary test \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 76.3312 & 75.0649 & 77.6299 & no additional primary test \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 75.2311 & 73.7576 & 76.6059 & no additional primary test \\
+ministral3:zs\_enforced & ministral3:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.1623 & 0.0325 & 0.2922 & no additional primary test \\
+phi4:five\_enforced & phi4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 0.1299 & -0.8442 & 1.0398 & no additional primary test \\
+phi4:five\_enforced & phi4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & -0.2946 & -1.2684 & 0.6799 & no additional primary test \\
+phi4:five\_enforced & phi4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -1.2662 & -1.8182 & -0.7143 & no additional primary test \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 72.8247 & 71.4610 & 74.1883 & no additional primary test \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 73.2931 & 71.8230 & 74.6036 & no additional primary test \\
+phi4:zs\_enforced & phi4:zs\_prompt\_only & E2\_enforcement & false\_rejection & 4.2857 & 3.6364 & 4.9675 & no additional primary test \\
+magistral:five\_enforced & magistral:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 2.1429 & 1.2330 & 3.0195 & no additional primary test \\
+magistral:five\_enforced & magistral:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 1.7907 & 0.8629 & 2.7409 & no additional primary test \\
+magistral:five\_enforced & magistral:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -1.9805 & -2.4683 & -1.5252 & no additional primary test \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 0.8442 & 0.5844 & 1.1039 & no additional primary test \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 0.8382 & 0.6270 & 1.0288 & no additional primary test \\
+magistral:zs\_enforced & magistral:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.0325 & 0.0000 & 0.0974 & no additional primary test \\
+qwen38:five\_enforced & qwen38:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & -8.3766 & -9.5779 & -7.1753 & no additional primary test \\
+qwen38:five\_enforced & qwen38:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & -4.1458 & -5.2182 & -3.2747 & no additional primary test \\
+qwen38:five\_enforced & qwen38:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & 0.6169 & 0.0649 & 1.2013 & no additional primary test \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 0.0000 & 0.0000 & 0.0000 & no additional primary test \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & E2\_enforcement & macro\_f1 & -0.0009 & -0.0424 & 0.0406 & no additional primary test \\
+qwen38:zs\_enforced & qwen38:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.0000 & 0.0000 & 0.0000 & no additional primary test \\
+muse:five\_enforced & muse:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 3.6039 & 2.6291 & 4.6104 & no additional primary test \\
+muse:five\_enforced & muse:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 1.1671 & 0.2527 & 2.1373 & no additional primary test \\
+muse:five\_enforced & muse:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -6.8182 & -7.6299 & -5.9416 & no additional primary test \\
+muse:zs\_enforced & muse:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 0.1623 & 0.0325 & 0.2922 & no additional primary test \\
+muse:zs\_enforced & muse:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 0.1530 & 0.0203 & 0.3064 & no additional primary test \\
+muse:zs\_enforced & muse:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.0000 & 0.0000 & 0.0000 & no additional primary test \\
+exaone4:five\_enforced & exaone4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 0.4870 & -0.3580 & 1.3636 & no additional primary test \\
+exaone4:five\_enforced & exaone4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 1.1175 & 0.2383 & 1.9713 & no additional primary test \\
+exaone4:five\_enforced & exaone4:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & 1.7208 & 1.1364 & 2.3377 & no additional primary test \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 35.2922 & 33.8628 & 36.7208 & no additional primary test \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 25.9098 & 24.6000 & 27.5789 & no additional primary test \\
+exaone4:zs\_enforced & exaone4:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.9416 & 0.6169 & 1.2662 & no additional primary test \\
+scout:five\_enforced & scout:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & -0.6494 & -1.5584 & 0.2606 & no additional primary test \\
+scout:five\_enforced & scout:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & -0.0078 & -0.8688 & 0.9017 & no additional primary test \\
+scout:five\_enforced & scout:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & 1.5584 & 1.0065 & 2.1429 & no additional primary test \\
+scout:zs\_enforced & scout:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 0.7143 & 0.4870 & 0.9091 & no additional primary test \\
+scout:zs\_enforced & scout:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 0.6768 & 0.4565 & 0.8626 & no additional primary test \\
+scout:zs\_enforced & scout:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.0000 & 0.0000 & 0.0000 & no additional primary test \\
+gptoss:five\_enforced & gptoss:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 0.3247 & -0.1948 & 0.8442 & no additional primary test \\
+gptoss:five\_enforced & gptoss:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 0.1927 & -0.3368 & 0.7258 & no additional primary test \\
+gptoss:five\_enforced & gptoss:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -0.2597 & -0.5519 & 0.0325 & no additional primary test \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & E2\_enforcement & in\_accuracy & -0.4545 & -0.8766 & -0.0325 & no additional primary test \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & E2\_enforcement & macro\_f1 & -0.4020 & -0.8577 & 0.0177 & no additional primary test \\
+gptoss:zs\_enforced & gptoss:zs\_prompt\_only & E2\_enforcement & false\_rejection & 0.1948 & -0.0974 & 0.4870 & no additional primary test \\
+api:five\_enforced & api:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & in\_accuracy & 0.9416 & 0.2922 & 1.5917 & no additional primary test \\
+api:five\_enforced & api:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & macro\_f1 & 0.8666 & 0.2869 & 1.4588 & no additional primary test \\
+api:five\_enforced & api:zs\_enforced & fixed\_five\_minus\_zero\_descriptive & false\_rejection & -0.1623 & -0.7792 & 0.4221 & no additional primary test \\
+api:zs\_enforced & api:zs\_prompt\_only & E2\_enforcement & in\_accuracy & 2.4351 & 1.7857 & 3.1494 & no additional primary test \\
+api:zs\_enforced & api:zs\_prompt\_only & E2\_enforcement & macro\_f1 & 1.1759 & 0.6344 & 1.8252 & no additional primary test \\
+api:zs\_enforced & api:zs\_prompt\_only & E2\_enforcement & false\_rejection & -3.3117 & -3.9610 & -2.6948 & no additional primary test \\
+\bottomrule
+\end{tabular}

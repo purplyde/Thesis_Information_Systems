@@ -1,0 +1,53 @@
+sheet,group,tag,tagged_sample_rows,sample_rows,sample_fraction
+4_5_error_review,api:zs_enforced,clear_supported_request,1,100,0.01
+4_5_error_review,api:zs_enforced,false_rejection,34,100,0.34
+4_5_error_review,api:zs_enforced,multiple_intents,19,100,0.19
+4_5_error_review,api:zs_enforced,operation_confusion,22,100,0.22
+4_5_error_review,api:zs_enforced,over_generalization,4,100,0.04
+4_5_error_review,api:zs_enforced,paraphrase_or_typo,1,100,0.01
+4_5_error_review,api:zs_enforced,reference_definition_tension,40,100,0.4
+4_5_error_review,api:zs_enforced,state_confusion,14,100,0.14
+4_5_error_review,api:zs_enforced,transaction_type_confusion,11,100,0.11
+4_5_error_review,api:zs_enforced,underspecified_query,54,100,0.54
+4_5_error_review,api:zs_enforced,wrong_supported_intent,66,100,0.66
+4_5_error_review,encoder_42:encoder,clear_supported_request,16,100,0.16
+4_5_error_review,encoder_42:encoder,false_rejection,53,100,0.53
+4_5_error_review,encoder_42:encoder,multiple_intents,5,100,0.05
+4_5_error_review,encoder_42:encoder,negation_missed,1,100,0.01
+4_5_error_review,encoder_42:encoder,operation_confusion,16,100,0.16
+4_5_error_review,encoder_42:encoder,paraphrase_or_typo,3,100,0.03
+4_5_error_review,encoder_42:encoder,reference_definition_tension,35,100,0.35
+4_5_error_review,encoder_42:encoder,state_confusion,15,100,0.15
+4_5_error_review,encoder_42:encoder,transaction_type_confusion,23,100,0.23
+4_5_error_review,encoder_42:encoder,underspecified_query,55,100,0.55
+4_5_error_review,encoder_42:encoder,unsupported_inference,3,100,0.03
+4_5_error_review,encoder_42:encoder,wrong_supported_intent,47,100,0.47
+4_5_error_review,llama32:zs_enforced,multiple_intents,8,100,0.08
+4_5_error_review,llama32:zs_enforced,operation_confusion,26,100,0.26
+4_5_error_review,llama32:zs_enforced,over_generalization,7,100,0.07
+4_5_error_review,llama32:zs_enforced,reference_definition_tension,11,100,0.11
+4_5_error_review,llama32:zs_enforced,state_confusion,22,100,0.22
+4_5_error_review,llama32:zs_enforced,transaction_type_confusion,33,100,0.33
+4_5_error_review,llama32:zs_enforced,underspecified_query,29,100,0.29
+4_5_error_review,llama32:zs_enforced,unsupported_inference,18,100,0.18
+4_5_error_review,llama32:zs_enforced,wrong_supported_intent,100,100,1.0
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,comparator_matches_reference,27,30,0.9
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,local_matches_reference,3,30,0.1
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,multiple_intents,3,30,0.1
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,operation_confusion,7,30,0.23333333333333334
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,over_generalization,4,30,0.13333333333333333
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,reference_definition_tension,1,30,0.03333333333333333
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,state_confusion,8,30,0.26666666666666666
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,transaction_type_confusion,10,30,0.3333333333333333
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,underspecified_query,6,30,0.2
+4_5_discordant_review,llama32:zs_enforced vs api:zs_enforced,unsupported_inference,3,30,0.1
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,comparator_matches_reference,29,30,0.9666666666666667
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,local_matches_reference,1,30,0.03333333333333333
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,multiple_intents,2,30,0.06666666666666667
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,operation_confusion,13,30,0.43333333333333335
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,over_generalization,3,30,0.1
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,reference_definition_tension,7,30,0.23333333333333334
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,state_confusion,4,30,0.13333333333333333
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,transaction_type_confusion,9,30,0.3
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,underspecified_query,10,30,0.3333333333333333
+4_5_discordant_review,llama32:zs_enforced vs encoder_42:encoder,unsupported_inference,2,30,0.06666666666666667

@@ -1,0 +1,22 @@
+{
+  "review_rows": 360,
+  "reviewer": "Codex automated review (not human adjudication)",
+  "sheets": {
+    "4_5_error_review": {
+      "rows": 300,
+      "all_review_fields_filled": true,
+      "all_other_fields_unchanged": true,
+      "unique_queries": 277,
+      "csv_sha256": "02393e82ad54ccecd4a6d0cb0772467ff481c132650cfda6142e5df05751072e",
+      "tex_sha256": "d46725722eb66b5e119abefff36b2ebd26cbdc042b6f0f7e7894dfa076c916a4"
+    },
+    "4_5_discordant_review": {
+      "rows": 60,
+      "all_review_fields_filled": true,
+      "all_other_fields_unchanged": true,
+      "unique_queries": 60,
+      "csv_sha256": "bdd7dce497455491d107304344bc8e8271f45b9640c444f72085440bceadc557",
+      "tex_sha256": "664fc564364c33bf1deb5480b768c237c6208182e95f321e86eee1d73cba8216"
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-10-28T19:58:09.882257+00:00",
+  "inference_requests_sent": 0,
+  "script_sha256": "3821607d75d45cc3130444bb18169f809e0c478cf2a7a2254e2701500774d911",
+  "sources": {
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__zs_enforced/responses.jsonl": "feeb3e0acd9adfbd579b965b31257562883e9d609f2758b1351cc9f8eea2310c",
+    "runs/test/banking77_main_v1/gptoss__zs_enforced/responses.jsonl": "8c127e3d1b44d1d5c3e26aef3c688c737d9c925bce8a49d124331d584e040b26",
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__five_enforced/responses.jsonl": "8a772de6251801e3809d7cd20a95d5468fdf2ec20a961fe9179f615477eb5eb9",
+    "runs/test/banking77_main_v1/gptoss__five_enforced/responses.jsonl": "a08bb62589a32faefdb148f95af6b63a03eb7a6a1cde09edc4f30e24a376921d",
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__zs_prompt_only/responses.jsonl": "214da024d6544e31dc2384ab4eb8223d082b948377db2c7249f7ffecd5acaa79",
+    "runs/test/banking77_main_v1/gptoss__zs_prompt_only/responses.jsonl": "2a23203e21a0f9e4f6f37210dda0e969debb559bcedcb5e9282b330a91c20cd5"
+  },
+  "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "terra_manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "checks": {
+    "requests_and_scores_verified": 12201,
+    "timeout": 0,
+    "refusal": 0,
+    "truncated": 0
+  },
+  "summary": [
+    {
+      "condition": "zs_enforced",
+      "n_in": 3080,
+      "correct": 2515,
+      "false_rejections": 251,
+      "wrong_supported_intents": 314,
+      "technical_failures_in": 0,
+      "in_accuracy": 0.8165584415584416,
+      "false_rejection_rate": 0.08149350649350649,
+      "completed_usage_n": 4067,
+      "zero_reported_reasoning_n": 2450,
+      "positive_reported_reasoning_n": 1617,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "five_enforced",
+      "n_in": 3080,
+      "correct": 2530,
+      "false_rejections": 246,
+      "wrong_supported_intents": 304,
+      "technical_failures_in": 0,
+      "in_accuracy": 0.8214285714285714,
+      "false_rejection_rate": 0.07987012987012987,
+      "completed_usage_n": 4067,
+      "zero_reported_reasoning_n": 2788,
+      "positive_reported_reasoning_n": 1279,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n_in": 3080,
+      "correct": 2434,
+      "false_rejections": 346,
+      "wrong_supported_intents": 299,
+      "technical_failures_in": 1,
+      "in_accuracy": 0.7902597402597402,
+      "false_rejection_rate": 0.11233766233766233,
+      "completed_usage_n": 4066,
+      "zero_reported_reasoning_n": 2340,
+      "positive_reported_reasoning_n": 1726,
+      "returned_models": "gpt-6.1-terra"
+    }
+  ],
+  "paired_gptoss": [
+    {
+      "condition": "zs_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 213,
+      "terra_correct_gptoss_wrong": 72,
+      "terra_lost_false_rejections": 146,
+      "terra_lost_wrong_intent": 67,
+      "terra_lost_technical": 0,
+      "net_correct_advantage_gptoss": 141,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "five_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 215,
+      "terra_correct_gptoss_wrong": 79,
+      "terra_lost_false_rejections": 151,
+      "terra_lost_wrong_intent": 64,
+      "terra_lost_technical": 0,
+      "net_correct_advantage_gptoss": 136,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 304,
+      "terra_correct_gptoss_wrong": 68,
+      "terra_lost_false_rejections": 225,
+      "terra_lost_wrong_intent": 78,
+      "terra_lost_technical": 1,
+      "net_correct_advantage_gptoss": 236,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    }
+  ],
+  "limitations": [
+    "Descriptive post-test analysis; no causal attribution to reasoning effort.",
+    "Reported reasoning-token counts do not expose or prove internal reasoning processes.",
+    "Illustrations are selected by stated rules; no annotation or human-review edits.",
+    "GPT-OSS used native medium; effort labels are not equal compute across models."
+  ],
+  "output_checksums": {
+    "condition_changes.csv": "36c56bd6c5d8dcbd6972216e3954ab9a1b26403e407e78146fa7d2bf9c820820",
+    "confusion_pairs.csv": "0e0665a3495a02e241edcb79b52f1323244fab3088f76ad2e4cd48da29366e69",
+    "illustrative_rejections.csv": "a4830d65c23836fa7e4e70e11d14642d00aba05de2ba5e3f2a18619c94c9e0b2",
+    "low_high_error_transitions.csv": "005010dd23637b2c00dcf47fecaff115d620e6d73009a5eadcf10538ab2bd744",
+    "low_high_summary.csv": "ed7e248308def49c2377cf31423c1c90f7015f9883674ffdbb26af063ae942ca",
+    "paired_gptoss.csv": "b89701b2be29c00083157279d475f3c6878521d3982f36e0e2180d9222d7c1e6",
+    "per_class_errors.csv": "535b3bebfdd495248008810168603c6670037f63cc681c63de1471ec6a78e50b",
+    "previous_low_examples_followup.csv": "5b7c636f4e0d2e61cf1c9bafcef69e58a144319a8724622e8436bb0995cdbf49",
+    "reported_reasoning_by_outcome.csv": "e1114e49feef67cdd796c2b252ed4ac6e8b6b075343cc328e04fae2278671a72",
+    "summary.csv": "53c108133ec3bdc3299c8ea49727da9fe9d3f21b0646cb030b7249b18c52bfb8"
+  },
+  "paired_low_sources": {
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__zs_enforced/responses.jsonl": "16806da9108eeef192f68f3153d91e1eb5db3c52e339205233127beffe0290bc",
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__five_enforced/responses.jsonl": "029e51f3fc9e95ce52d707f5e0db5616fb358ac91e7a55b61694f1e7712997a6",
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__zs_prompt_only/responses.jsonl": "4dd1eac6235ac2dcbcab00f5df5085a848142ce435f744d9988d5edca7b1b64d",
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__zs_enforced/responses.jsonl": "feeb3e0acd9adfbd579b965b31257562883e9d609f2758b1351cc9f8eea2310c",
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__five_enforced/responses.jsonl": "8a772de6251801e3809d7cd20a95d5468fdf2ec20a961fe9179f615477eb5eb9",
+    "runs/api_extension/banking77_main_v1_terra_high_v1/test/banking77_main_v1_terra_high_v1/api__zs_prompt_only/responses.jsonl": "214da024d6544e31dc2384ab4eb8223d082b948377db2c7249f7ffecd5acaa79"
+  },
+  "comparison_manifest_sha256": "cd646c26073f25fc499f7fcb2112040ed938921ae548d28ad3b63446b27e9c59"
+}

@@ -1,0 +1,7 @@
+{
+  "actual_private_release_download_verified": true,
+  "checkpoint": "seed_13",
+  "bytes": 1740611956,
+  "sha256": "0555dc50f639eea235181bdab3b18b9b261a02f890e41eb1f3a6b460ca37be27",
+  "recovery_script": "scripts/restore_encoder_weights.py"
+}

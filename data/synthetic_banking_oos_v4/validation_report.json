@@ -1,0 +1,160 @@
+{
+  "financial_anchor_check": {
+    "pattern": "\\b(bank\\w*|card\\w*|cash|transfer\\w*|exchange\\w*|currenc\\w*|pin|cheque\\w*|deposit\\w*|withdr\\w*|refund\\w*|fee\\w*|charge\\w*|payment\\w*|pay\\w*|money|funds?|balances?|salary|debit|credit|loans?|mortgage|savings?|interest|statements?|transactions?|beneficiar\\w*|euros?|dollars?|overdra\\w*|business accounts?|joint account|sort code|investments?|investing|shares|insurance|insure|cashback|tax|accountant|isa|pension)\\b",
+    "note": "Lexical check that every query names a financial object or service; it does not prove the query is banking-related."
+  },
+  "strict_anchor_check": {
+    "pattern": "\\b(bank\\w*|cards?|cash|cashback|transfers?|cheques?|withdr\\w*|refunds?|debit|credit|loans?|mortgage|savings?|interest|overdra\\w*|isa|pension|sort code|account number|statements?|investments?|investing|shares|exchange rate|currenc\\w*|euros?|dollars?|beneficiar\\w*|atm|pin|banker's|direct debits?|standing orders?|payee|banknotes|safe deposit|deposit box|bankrupt|apr|money)\\b",
+    "note": "Stricter lexical check that excludes generic words (fee, plan, balance, payment, account). Queries without a match were either rewritten or kept with the reason below.",
+    "kept_without_strict_match": {
+      "synthetic_banking_oos_0007": "'joint account' is a banking term",
+      "synthetic_banking_oos_0008": "'business accounts for sole traders' is standard banking product language",
+      "synthetic_banking_oos_0025": "a balance letter for a visa application is a bank document",
+      "synthetic_banking_oos_0050": "paying a bill from an app is a payment service",
+      "synthetic_banking_oos_0057": "'transaction records' are financial records",
+      "synthetic_banking_oos_0062": "'fixed term deposits' is a banking product",
+      "synthetic_banking_oos_0077": "'transaction list' refers to financial transactions",
+      "synthetic_banking_oos_0087": "'payments due to come out of my account' is banking idiom",
+      "synthetic_banking_oos_0099": "debt consolidation is a closely associated financial service"
+    },
+    "missing_now": [
+      "synthetic_banking_oos_0007",
+      "synthetic_banking_oos_0008",
+      "synthetic_banking_oos_0025",
+      "synthetic_banking_oos_0050",
+      "synthetic_banking_oos_0057",
+      "synthetic_banking_oos_0062",
+      "synthetic_banking_oos_0077",
+      "synthetic_banking_oos_0087",
+      "synthetic_banking_oos_0099"
+    ]
+  },
+  "anchor_vocabulary_vs_train": {
+    "\\bbank": {
+      "train_pct": 1.8,
+      "synthetic_count": 14
+    },
+    "current account": {
+      "train_pct": 0.0,
+      "synthetic_count": 0
+    },
+    "savings account": {
+      "train_pct": 0.0,
+      "synthetic_count": 5
+    },
+    "\\baccounts?\\b": {
+      "train_pct": 13.1,
+      "synthetic_count": 33
+    },
+    "\\bcard": {
+      "train_pct": 28.6,
+      "synthetic_count": 24
+    },
+    "\\bmoney\\b": {
+      "train_pct": 10.7,
+      "synthetic_count": 18
+    }
+  },
+  "dataset_dir": "data/synthetic_banking_oos_v4",
+  "structural_checks": {
+    "candidates_rows": 100,
+    "proposals_rows": 100,
+    "candidate_ids_unique": true,
+    "proposal_ids_unique": true,
+    "ids_match_between_files": true,
+    "ids_are_0001_to_0100": true,
+    "all_texts_nonempty": true,
+    "no_leading_trailing_whitespace": true,
+    "exact_duplicates_within": 0,
+    "normalized_duplicates_within": 0,
+    "exact_matches_in_train": 0,
+    "normalized_matches_in_train": 0,
+    "all_scope_clearly_unsupported": true,
+    "all_domain_banking": true,
+    "nearest_intent_valid": true,
+    "unsupported_services_unique": true,
+    "no_hedged_rationales": true,
+    "financial_anchor_present": true,
+    "strong_anchor_missing_unreviewed": 0,
+    "within_set_lexical_flags": 0,
+    "vs_train_lexical_flags": 0,
+    "review_status_all_pending": true,
+    "no_label_words_in_text": true
+  },
+  "structural_checks_passed": true,
+  "proposal_counts": {
+    "proposed_scope_status": {
+      "clearly_unsupported": 100
+    },
+    "proposed_domain_relation": {
+      "banking": 100
+    },
+    "nearest_intent_not_applicable": 58,
+    "scope_by_domain": {
+      "clearly_unsupported|banking": 100
+    },
+    "distinct_unsupported_services": 100,
+    "distinct_nearest_intents": 28
+  },
+  "style_comparison": {
+    "train": {
+      "n": 8002,
+      "words_mean": 12.02,
+      "words_median": 10.0,
+      "words_p10": 6,
+      "words_p90": 22,
+      "words_min": 2,
+      "words_max": 79,
+      "chars_mean": 59.8,
+      "pct_first_char_upper": 94.6,
+      "pct_first_char_lower": 5.2,
+      "pct_all_lowercase": 4.4,
+      "pct_ends_question": 59.5,
+      "pct_ends_period": 25.1,
+      "pct_ends_exclaim": 2.0,
+      "pct_ends_no_punct": 13.2,
+      "pct_multi_sentence": 17.9,
+      "pct_contains_question_mark": 63.1,
+      "pct_standalone_lowercase_i": 3.9,
+      "pct_apostrophe": 21.6,
+      "pct_digit": 2.1,
+      "pct_double_space": 4.6,
+      "pct_starts_how_what_why_can": 47.2,
+      "pct_starts_i": 27.5
+    },
+    "synthetic": {
+      "n": 100,
+      "words_mean": 14.51,
+      "words_median": 13.0,
+      "words_p10": 10,
+      "words_p90": 21,
+      "words_min": 5,
+      "words_max": 29,
+      "chars_mean": 73.4,
+      "pct_first_char_upper": 95.0,
+      "pct_first_char_lower": 5.0,
+      "pct_all_lowercase": 5.0,
+      "pct_ends_question": 59.0,
+      "pct_ends_period": 25.0,
+      "pct_ends_exclaim": 2.0,
+      "pct_ends_no_punct": 14.0,
+      "pct_multi_sentence": 17.0,
+      "pct_contains_question_mark": 61.0,
+      "pct_standalone_lowercase_i": 4.0,
+      "pct_apostrophe": 31.0,
+      "pct_digit": 2.0,
+      "pct_double_space": 4.0,
+      "pct_starts_how_what_why_can": 47.0,
+      "pct_starts_i": 34.0
+    }
+  },
+  "semantic_duplicate_screen": {
+    "method": "Character-trigram Jaccard on lowercased, punctuation-stripped text; lexical proxy only, not a semantic judgment.",
+    "within_set_threshold": 0.35,
+    "within_set_flags": [],
+    "vs_train_threshold": 0.45,
+    "vs_train_flags": [],
+    "note": "No pair reached either threshold."
+  },
+  "caveat": "Structural checks do not establish semantic correctness. All proposals are unreviewed (review_status=pending)."
+}

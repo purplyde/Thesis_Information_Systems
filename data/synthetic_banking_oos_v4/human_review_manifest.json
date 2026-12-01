@@ -1,0 +1,49 @@
+{
+  "dataset": "synthetic_banking_oos_v4",
+  "file": "data/synthetic_banking_oos_v4/human_review.csv",
+  "file_sha256": "24ee9080a76e32922782bf554d73bdfbf828c3ee40529cc7a35f58f3ceb40b88",
+  "reviewer": "human (project author), via the review page; one reviewer",
+  "review_tool": {
+    "artifact_url": "https://claude.ai/artifact/798aDzBfrDDovfr4LEVKuN",
+    "store": "artifact database collection 'reviews', one document per sample_id"
+  },
+  "reviewed_between_utc": [
+    "2026-10-30T18:54:43.939Z",
+    "2026-10-30T19:51:09.440Z"
+  ],
+  "exported_utc": "2026-10-30T19:52:18Z",
+  "exported_by": "Claude Code (claude-opus-5-5), copied verbatim from the store; no decision, reason or note was edited",
+  "reviewed_files": [
+    {
+      "path": "data/synthetic_banking_oos_v4/candidates.csv",
+      "sha256": "cab8afa0489e01050a6c8a569518a7fc36755ab1365453623223ee711085df3f"
+    },
+    {
+      "path": "data/synthetic_banking_oos_v4/proposals.csv",
+      "sha256": "04dfcb96e6624620fbf61c1c96fd0f6e612d856b7cd075f0b68011bd1064390b"
+    }
+  ],
+  "counts": {
+    "reviewed": 100,
+    "approved": 98,
+    "rejected": 2
+  },
+  "rejected": [
+    {
+      "sample_id": "synthetic_banking_oos_0042",
+      "reject_reason": "not_banking"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0065",
+      "reject_reason": "ambiguous"
+    }
+  ],
+  "decision_meaning": "approved = reviewer accepts the proposal (clearly_unsupported, banking) for this query; rejected = reviewer does not, with reject_reason from {overlapping_supported, ambiguous, not_banking, duplicate, unrealistic, other}",
+  "note": "proposals.csv and the other v4 files are unchanged; their review_status column still reads 'pending' because existing files were not modified. This file is the record of the human review.",
+  "disposition": {
+    "decided_by": "user, in chat, 2026-10-30",
+    "decision": "Keep the 98 approved rows as the usable set. The 2 rejected rows (synthetic_banking_oos_0042, synthetic_banking_oos_0065) are excluded and will not be replaced; no v5 is planned.",
+    "usable_set": "rows of human_review.csv with decision = approved",
+    "usable_count": 98
+  }
+}

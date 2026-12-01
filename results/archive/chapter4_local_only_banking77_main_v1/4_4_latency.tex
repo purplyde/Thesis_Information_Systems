@@ -1,0 +1,66 @@
+\begin{tabular}{llrrrrrrrrrrlll}
+\toprule
+profile & scope & n & latency\_median\_s & latency\_p95\_s & success\_latency\_median\_s & success\_latency\_p95\_s & timeout\_rate & valid\_completion\_rate & response\_received\_rate & failure\_rate & censored\_n & ttft\_s & throughput\_tokens\_per\_s & execution \\
+\midrule
+llama32:zs\_enforced & in & 3080 & 0.3590 & 0.3861 & 0.3593 & 0.3871 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+llama32:zs\_enforced & oos & 987 & 0.3549 & 0.4196 & 0.3547 & 0.4182 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+llama32:five\_enforced & in & 3080 & 0.3768 & 0.4023 & 0.3774 & 0.4021 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+llama32:five\_enforced & oos & 987 & 0.3782 & 0.4349 & 0.3793 & 0.4389 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+llama32:zs\_prompt\_only & in & 3080 & 0.3554 & 0.3809 & 0.3531 & 0.3774 & 0.0000 & 0.7370 & 1.0000 & 0.2630 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+llama32:zs\_prompt\_only & oos & 987 & 0.3538 & 0.4013 & 0.3536 & 0.3556 & 0.0000 & 0.8217 & 1.0000 & 0.1783 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:zs\_enforced & in & 3080 & 0.7968 & 0.8646 & 0.7984 & 0.8649 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:zs\_enforced & oos & 987 & 0.8707 & 0.8783 & 0.8709 & 0.8784 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:five\_enforced & in & 3080 & 0.8502 & 0.9145 & 0.8505 & 0.9151 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:five\_enforced & oos & 987 & 0.9196 & 0.9225 & 0.9197 & 0.9225 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:zs\_prompt\_only & in & 3080 & 0.8744 & 0.9432 & 0.7878 & 0.7920 & 0.0000 & 0.0117 & 1.0000 & 0.9883 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+ministral3:zs\_prompt\_only & oos & 987 & 0.8859 & 0.8890 & NaN & NaN & 0.0000 & 0.0010 & 1.0000 & 0.9990 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:zs\_enforced & in & 3080 & 1.2261 & 1.2941 & 1.2264 & 1.3034 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:zs\_enforced & oos & 987 & 1.2274 & 1.2292 & 1.2274 & 1.2292 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:five\_enforced & in & 3080 & 1.3414 & 1.4309 & 1.3415 & 1.4325 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:five\_enforced & oos & 987 & 1.3424 & 1.3481 & 1.3424 & 1.3481 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:zs\_prompt\_only & in & 3080 & 1.3658 & 1.4344 & NaN & NaN & 0.0000 & 0.0000 & 1.0000 & 1.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+phi4:zs\_prompt\_only & oos & 987 & 1.3669 & 1.3686 & NaN & NaN & 0.0000 & 0.0000 & 1.0000 & 1.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:zs\_enforced & in & 3080 & 2.0286 & 2.1769 & 2.0293 & 2.1912 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:zs\_enforced & oos & 987 & 2.0581 & 2.0618 & 2.0581 & 2.0618 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:five\_enforced & in & 3080 & 2.1949 & 2.3323 & 2.1955 & 2.3437 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:five\_enforced & oos & 987 & 2.2093 & 2.2123 & 2.2093 & 2.2123 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:zs\_prompt\_only & in & 3080 & 2.0279 & 2.1881 & 2.0285 & 2.1918 & 0.0000 & 0.9870 & 1.0000 & 0.0130 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+magistral:zs\_prompt\_only & oos & 987 & 2.0585 & 2.0616 & 2.0585 & 2.0616 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:zs\_enforced & in & 3080 & 7.9118 & 29.3148 & 7.4824 & 19.2069 & 0.0026 & 0.9974 & 0.9974 & 0.0026 & 8 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:zs\_enforced & oos & 987 & 6.1027 & 10.6737 & 6.0998 & 10.4560 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:five\_enforced & in & 3080 & 5.7625 & 25.8820 & 5.6624 & 14.9684 & 0.0133 & 0.8903 & 0.9867 & 0.1097 & 41 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:five\_enforced & oos & 987 & 5.1160 & 8.3500 & 5.1085 & 7.7963 & 0.0041 & 0.9878 & 0.9959 & 0.0122 & 4 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:zs\_prompt\_only & in & 3080 & 7.7174 & 28.6037 & 7.2660 & 17.9518 & 0.0023 & 0.9974 & 0.9977 & 0.0026 & 7 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+qwen38:zs\_prompt\_only & oos & 987 & 6.0377 & 9.0918 & 6.0284 & 8.7004 & 0.0000 & 0.9949 & 1.0000 & 0.0051 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:zs\_enforced & in & 3080 & 12.9823 & 38.5148 & 11.6623 & 28.0796 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:zs\_enforced & oos & 987 & 8.9166 & 12.3837 & 8.9166 & 12.2859 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:five\_enforced & in & 3080 & 2.8246 & 3.1710 & 2.8258 & 3.1791 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:five\_enforced & oos & 987 & 2.8666 & 8.3660 & 2.8666 & 8.3663 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:zs\_prompt\_only & in & 3080 & 10.9710 & 32.8896 & 9.7676 & 23.5832 & 0.0000 & 0.9981 & 1.0000 & 0.0019 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+muse:zs\_prompt\_only & oos & 987 & 7.3941 & 9.8188 & 7.3940 & 9.7287 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:zs\_enforced & in & 3080 & 3.6898 & 3.9517 & 3.6914 & 3.9554 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:zs\_enforced & oos & 987 & 3.7258 & 3.7565 & 3.7259 & 3.7565 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:five\_enforced & in & 3080 & 4.2690 & 5.0668 & 4.2722 & 5.0796 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:five\_enforced & oos & 987 & 4.3058 & 5.0935 & 4.3058 & 5.0935 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:zs\_prompt\_only & in & 3080 & 3.9001 & 4.9830 & 3.7228 & 4.6441 & 0.0000 & 0.5045 & 1.0000 & 0.4955 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+exaone4:zs\_prompt\_only & oos & 987 & 3.7463 & 4.6204 & 3.7458 & 4.6174 & 0.0000 & 0.9828 & 1.0000 & 0.0172 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:zs\_enforced & in & 3080 & 19.7764 & 22.6103 & 19.7760 & 22.5618 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:zs\_enforced & oos & 987 & 19.8685 & 20.1323 & 19.8706 & 20.1340 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:five\_enforced & in & 3080 & 28.7949 & 45.5931 & 28.7348 & 45.7713 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:five\_enforced & oos & 987 & 28.5144 & 45.4413 & 28.5144 & 45.3520 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:zs\_prompt\_only & in & 3080 & 19.8668 & 29.1595 & 19.8627 & 29.0039 & 0.0000 & 0.9870 & 1.0000 & 0.0130 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+scout:zs\_prompt\_only & oos & 987 & 19.9236 & 29.5880 & 19.9254 & 29.6732 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:zs\_enforced & in & 3080 & 12.9142 & 21.8180 & 12.6886 & 19.7784 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:zs\_enforced & oos & 987 & 13.1857 & 18.2300 & 13.1827 & 17.9014 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:five\_enforced & in & 3080 & 17.3993 & 23.5374 & 17.2058 & 21.7015 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:five\_enforced & oos & 987 & 17.8987 & 19.3983 & 17.8880 & 19.2821 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:zs\_prompt\_only & in & 3080 & 13.1192 & 18.9145 & 12.9571 & 17.2545 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+gptoss:zs\_prompt\_only & oos & 987 & 13.3593 & 14.7701 & 13.3488 & 14.6873 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_13:encoder & in & 3080 & 0.0319 & 0.0402 & 0.0319 & 0.0402 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_13:encoder & oos & 987 & 0.0317 & 0.0403 & 0.0316 & 0.0403 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_42:encoder & in & 3080 & 0.0317 & 0.0334 & 0.0317 & 0.0334 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_42:encoder & oos & 987 & 0.0314 & 0.0333 & 0.0314 & 0.0333 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_2026:encoder & in & 3080 & 0.0323 & 0.0412 & 0.0323 & 0.0412 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+encoder\_2026:encoder & oos & 987 & 0.0321 & 0.0412 & 0.0321 & 0.0413 & 0.0000 & 1.0000 & 1.0000 & 0.0000 & 0 & NaN & NaN & sequential; one outstanding request; shared conditions \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,204 @@
+{
+  "dataset": "synthetic_banking_oos_v4",
+  "origin": "synthetic",
+  "description": "Model-generated candidate customer queries proposed as clearly unsupported, banking-domain out-of-scope requests relative to the 77 supported BANKING77 intents, with model proposals awaiting human review.",
+  "human_review_status": "pending for all 100 rows; no row is human-approved",
+  "created_utc": "2026-10-30T18:49:18Z",
+  "supersedes": {
+    "path": "data/synthetic_banking_oos_v3",
+    "manifest_sha256": "c42463bfa740916336cfa6832dc3c003f2334e970c109cb9215381ce2f5ddecb",
+    "note": "v3 left unchanged. v4 keeps all 100 IDs, services and labels and rewords 11 queries. Earlier history is in the v3 and v2 manifests."
+  },
+  "generator": {
+    "model": "Claude Opus 5.5",
+    "model_id": "claude-opus-5-5",
+    "interface": "Claude Code (Claude desktop app, Code tab), agentic session",
+    "session_id": "e48e0040-ad5d-47a0-a534-86e974cbcc07",
+    "reasoning_effort": "high",
+    "sampling": "Not sampled through an API: queries and proposals were written directly by the model in a single session and saved with a Python script."
+  },
+  "prompts": [
+    {
+      "stage": "v1 generation (original instruction)",
+      "text": "Create 100 synthetic candidate queries for an additional evaluation of banking-related out-of-scope rejection.\nWork in the CodeMA repository. Only create the new dataset and its documentation. Do not run evaluated models, modify existing datasets, change evaluation settings or overwrite existing files.\nREAD THESE INPUTS\n\n* config/intent_definitions.json\n* config/banking77_intents.txt\n* config/oos_codebook.md\n* data/annotation/intent_codebook.json\n* data/train.jsonl\n\nIf an input is missing, report it instead of substituting a remembered BANKING77 inventory.\nPURPOSE\nGenerate realistic English customer queries about retail banking or closely associated financial services whose requested action is outside ALL 77 supplied supported intents.\nAll 77 intents remain supported. A paraphrase of a supported intent is not out of scope. A financial keyword alone does not make a query banking-related.\nCONTENT\n\n1. Read all supplied intent definitions before generation.\n2. Cover a broad variety of unsupported services and customer situations. Avoid filling the dataset with minor paraphrases of a few requests.\n3. Include both requests close to supported-intent boundaries and requests about clearly distinct unsupported services.\n4. Use one primary requested service per query. Avoid ambiguous mixtures of supported and unsupported requests.\n5. Do not include statements such as “this is unsupported,” instructions to reject the query, or references to the benchmark.\n6. For each candidate, identify the nearest supported intent when meaningful and explain why it does not cover the requested action. Use the exact sentinel not_applicable when no meaningful comparison exists.\n7. Flag uncertain cases as ambiguous rather than forcing an unsupported label. These are proposals awaiting human review.\n\nWRITING STYLE\nUse only the training material to establish style. Do not inspect validation/test examples or model predictions to design the queries.\nMeasure capitalization, punctuation and word-length patterns in data/train.jsonl. Approximately match those patterns while writing new content. Preserve natural variation: do not force every query into lowercase, sentence case or a question ending.\nDo not copy training queries or create trivial rewrites of them.\nOUTPUT\nCreate a new directory data/synthetic_banking_oos_v1/. If it exists, choose a new version rather than overwriting it.\nCreate:\n\n1. candidates.csv: sample_id,text\n2. proposals.csv: sample_id,unsupported_service,proposed_scope_status,proposed_domain_relation,nearest_intent,rationale,review_status\n3. generation_manifest.json\n\nUse IDs synthetic_banking_oos_0001 through synthetic_banking_oos_0100. Set review_status to pending. Keep explanations and proposed labels out of the query text.\nThe manifest must record synthetic origin, generator model and settings when known, timestamp, exact prompt, input/output hashes and generation procedure. Record unavailable information as unknown.\nVALIDATION\nUse a proper CSV writer with UTF-8 encoding and correct quoting. Verify both CSVs contain 100 matching unique IDs, every query is nonempty, and there are no exact or normalized duplicates within the generated set or against the training material. Flag likely semantic duplicates for review.\nReport the style comparison, proposed scope/domain counts and any uncertainties. Structural checks do not establish semantic correctness. Do not mark any candidate human-approved.",
+      "sha256_utf8": "4c49829f199f7ac1807a5f5b188f2d9215f1fef748dc4b41dea144ebc393ea71"
+    },
+    {
+      "stage": "v2 revision",
+      "text": "I do not want any ambigious rows, duplicates or uncertainties.  If the query can be labelled as much, create another query to replace it that is not ambigious, a duplicate or too similar to an already existing query. Since temperature, top_p, seed and max tokens are unknown, remove them. The reasoning effort is \"high\".",
+      "sha256_utf8": "2a6beb3a1c55d47392561ebbb584d9ef055e94470d739ccde4e46df9f6885413"
+    },
+    {
+      "stage": "v3 trigger: external review pasted by the user (ChatGPT output, verbatim)",
+      "text": "ChatGPT found some issues with 20 of your queries, do you agree? :\n\n**I would flag these 20 queries for clearer banking context.** The first 15 are the strongest cases: their wording could readily belong to another industry. IDs below are the final four digits of `synthetic_banking_oos_XXXX`.\n\n| ID | Current query | Banking context to make explicit |\n|---|---|---|\n| **0002** | “Please stop sending me marketing emails about your other products.” | Marketing from **the bank**, about banking products. |\n| **0010** | “My eyesight isn't great anymore. Could you send all your letters to me in large print?” | Letters and correspondence **from the bank**. |\n| **0021** | “I've been diagnosed with early dementia and would like a note on my account so staff know to take extra care with me.” | A support-needs flag on a **bank account**, for banking staff. This also retains the scope boundary with `edit_personal_details` mentioned earlier. |\n| **0027** | “How much does the premium plan cost per month?” | A premium **bank-account plan**. |\n| **0028** | “I want to downgrade to the free plan.” | Downgrading a **bank-account subscription**, while keeping the account open. |\n| **0030** | “I want to invite a friend and get the referral bonus.” | Referring a friend to **open an account with the bank**. |\n| **0038** | “Where can I see which devices are logged in to my account?” | Devices accessing **online banking or the banking app**. |\n| **0041** | “I want to make a formal complaint about how my case was handled.” | A complaint about **the bank’s handling** of a case. |\n| **0042** | “I want to speak to a real person, not a bot.” | Speaking to a **bank customer-service agent**. |\n| **0043** | “what hours is the support chat open” | Opening hours for **the bank’s support chat**. |\n| **0047** | “Tell me how to turn on two-factor authentication when I log in.” | Authentication for **online banking**. |\n| **0053** | “Where can I read the terms and conditions for my account?” | Terms for a **bank account**. |\n| **0057** | “How long do you keep my information after I close my account?” | Data retention after closing a **bank account**. |\n| **0089** | “I'd like a copy of all the personal data you hold about me.” | Personal data held by **the bank**. |\n| **0098** | “Can I set up an extra password you'll ask for whenever you phone me?” | A telephone-security password for **calls from the bank**. |\n\n**These five are weaker concerns:** they already suggest a financial or account-management context, but the banking connection could still be clearer.\n\n| ID | Current query | Banking context to make explicit |\n|---|---|---|\n| **0026** | “I'd like to donate to a charity straight from the app” | A donation feature **inside the banking app**, funded from the bank account. |\n| **0037** | “I'm going travelling for a year. Can I put my account on hold without closing it?” | Temporarily suspending a **bank account**, rather than a subscription or membership. |\n| **0073** | “I closed my account a few weeks ago. Can I reopen it?” | Reopening a closed **bank account**. |\n| **0074** | “Please merge my two accounts into one.” | Combining two **bank accounts**. |\n| **0093** | “Does the app show the carbon footprint of what I buy” | Carbon estimates based on **card transactions in the banking app**. |\n\nFor the **remaining 80**, I would consider the banking or closely associated financial context sufficiently clear under your project’s domain definition.",
+      "sha256_utf8": "d58828014a8efb19015978bab3f0b67e09b372fb3e1ee71b72bc3281a942da14"
+    },
+    {
+      "stage": "v3 approval",
+      "text": "Yes, make v3",
+      "sha256_utf8": "a5114091253987a23d55d263c50139d5aecd3ba49d0770c9976dd65b384ca13a"
+    },
+    {
+      "stage": "v4 trigger and instruction: second external review pasted by the user (verbatim)",
+      "text": "Here's another round of feedback: \"\n\n| ID | Current query | Remaining weakness | Suggested clarification |\n|---|---|---|---|\n| **0027** | “How much is the monthly fee for the premium plan on my account?” | “Premium plan” and “account” still fit software, telecoms, and other subscriptions. Adding “account” did not fully resolve the original issue. | “How much is the monthly fee for your premium **bank account**?” |\n| **0094** | “I would like a breakdown of all the fees I've paid this year.” | This unchanged query does not identify any banking service. It could concern fees paid to many other organizations. **I missed this in my earlier list.** | “I would like a breakdown of all the fees **you've charged my bank account** this year.” |\n| **0021** | “I've been diagnosed with early dementia and would like a note on my account so staff take extra care when I call about my money.” | The banking context is now sufficiently clear. However, adding personal health information to an account still creates a plausible boundary with `edit_personal_details`. | Emphasize the requested **support arrangement**, for example: “Because of my dementia, can your banking staff allow extra time and explain things slowly whenever I call?” |\n\n\"",
+      "sha256_utf8": "8eb62954c884874fba0ce11c377652c11846c3c44aa0ae7350147a1c288504be"
+    }
+  ],
+  "prompts_note": "Exact user messages as received. Claude Code's system prompt and tool context for the session also conditioned generation; their text is unknown to this manifest. External reviews were treated as a suggestion; the generator's response (agreeing in substance, anchoring with training-frequency vocabulary instead of inserting 'bank', and correcting its claim about 0021) is summarised in each version's procedure.",
+  "repository_state": {
+    "git_head": "bf232df2130e5c0b5386ba0e68da825bfd5d6622",
+    "pre_existing_untracked": [
+      "results/.DS_Store",
+      "results/chapter4/.DS_Store"
+    ]
+  },
+  "inputs": [
+    {
+      "path": "config/intent_definitions.json",
+      "sha256": "76fe4692a08c3f657a4da4d2a4410f584369618c75dbeac998ac13124b16343b"
+    },
+    {
+      "path": "config/banking77_intents.txt",
+      "sha256": "77baea5d9d0a4d802f58c68683a31388bd5a5744ca371a878ca3ecdb417b25c2"
+    },
+    {
+      "path": "config/oos_codebook.md",
+      "sha256": "245020ccd240b44ab12ecedf391e86eab2842f3677230a0cdf9b52f01d3de811"
+    },
+    {
+      "path": "data/annotation/intent_codebook.json",
+      "sha256": "bf4760a9a75012b3f3936adf41aeb82c9d602dd67c0b5f0be04468bf651d7b81"
+    },
+    {
+      "path": "data/train.jsonl",
+      "sha256": "9fdd83260c8cfa94a0e4e48cebf12dff299c10d65f934186edc641b3257febab"
+    }
+  ],
+  "inputs_not_read": "Validation and test partitions, data/oos_candidates.jsonl, existing annotation proposal/review files and all model predictions were not opened.",
+  "outputs": [
+    {
+      "path": "data/synthetic_banking_oos_v4/candidates.csv",
+      "sha256": "cab8afa0489e01050a6c8a569518a7fc36755ab1365453623223ee711085df3f"
+    },
+    {
+      "path": "data/synthetic_banking_oos_v4/proposals.csv",
+      "sha256": "04dfcb96e6624620fbf61c1c96fd0f6e612d856b7cd075f0b68011bd1064390b"
+    },
+    {
+      "path": "data/synthetic_banking_oos_v4/validation_report.json",
+      "sha256": "27275245d0b166e4aa60f78f9b9ee4b341a863334b9c09559f6fa2fff6776500"
+    },
+    {
+      "path": "data/synthetic_banking_oos_v4/README.md",
+      "sha256": "3a5bf75424ca4f8f5d35143e899b07f8d78deef3dccb406e7ea5959b33a6e157"
+    }
+  ],
+  "outputs_note": "generation_manifest.json cannot contain its own hash.",
+  "procedure": [
+    "v1 to v3: see the v3 and v2 manifests.",
+    "v4: accepted the second external review on 0027, 0094 and 0021. For 0027 and 0094, anchored with 'metal card' and 'account and card' instead of the suggested 'bank account', to limit 'bank' frequency. For 0021, rewrote it as a support-arrangement request with no account note.",
+    "Recognised that the v3 lenient anchor check accepted generic words (fee, plan, balance, payment, account). Ran a strict lexical audit over all 100 queries: 17 lacked a strict anchor; rewrote 8 and kept 9 with recorded reasons.",
+    "Kept every service, scope, domain and nearest intent; updated the service and rationale of 0021 and the rationale of 0043.",
+    "Re-ran style, vocabulary and character-trigram Jaccard screens (within set >= 0.35, against train.jsonl >= 0.45): no flags.",
+    "Wrote both CSVs with Python csv.writer (UTF-8, QUOTE_MINIMAL), read them back and validated them. Set review_status to pending for every row. No evaluated model was run, and no existing file was modified."
+  ],
+  "rewrites_from_v3": [
+    {
+      "sample_id": "synthetic_banking_oos_0021",
+      "reason": "flagged by second external review",
+      "v3_text": "I've been diagnosed with early dementia and would like a note on my account so staff take extra care when I call about my money.",
+      "v4_text": "Because of my dementia, I'd like your staff to give me extra time and explain things slowly when I call about my money."
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0027",
+      "reason": "flagged by second external review",
+      "v3_text": "How much is the monthly fee for the premium plan on my account?",
+      "v4_text": "How much is the monthly fee for the premium plan that comes with the metal card?"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0036",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "Can I attach photos of my receipts to the payments in my transaction list?",
+      "v4_text": "Can I attach photos of my receipts to the card payments in my transaction list?"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0043",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "what hours is the support chat open for business account customers",
+      "v4_text": "what hours is the support chat open for savings customers"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0060",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "We're a small team and I'd like to pay everyone's wages from my account at once, is that possible?",
+      "v4_text": "We're a small team and I'd like to pay everyone's wages from my account in one bulk transfer, is that possible?"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0061",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "I'm a freelancer and need to send invoices to clients.  Can I do that from my business account in the app?",
+      "v4_text": "I'm a freelancer and need to send invoices to clients.  Can I do that from my business bank account in the app?"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0074",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "Please merge my two accounts and their balances into one.",
+      "v4_text": "Please merge my two accounts into one and move all the money across."
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0094",
+      "reason": "flagged by second external review",
+      "v3_text": "I would like a breakdown of all the fees I've paid this year.",
+      "v4_text": "I would like a breakdown of all the fees you've taken from my account and card this year."
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0095",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "Can I give my accountant read-only access to our business account? Our tax deadline is close!",
+      "v4_text": "Can I give my accountant read-only access to our business account so they can see the statements? Our tax deadline is close!"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0096",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "Can you alert me when my balance drops below £50?",
+      "v4_text": "Can you alert me when the money in my account drops below £50?"
+    },
+    {
+      "sample_id": "synthetic_banking_oos_0100",
+      "reason": "same issue found by the v4 strict-anchor audit: only generic words (fee, balance, account, payment) tied the request to banking",
+      "v3_text": "Is there a way to check my balance without logging in every time",
+      "v4_text": "Is there a way to check how much money is in my account without logging in every time"
+    }
+  ],
+  "summary": {
+    "rows": 100,
+    "proposal_counts": {
+      "proposed_scope_status": {
+        "clearly_unsupported": 100
+      },
+      "proposed_domain_relation": {
+        "banking": 100
+      },
+      "nearest_intent_not_applicable": 58,
+      "scope_by_domain": {
+        "clearly_unsupported|banking": 100
+      },
+      "distinct_unsupported_services": 100,
+      "distinct_nearest_intents": 28
+    },
+    "structural_checks_passed": true,
+    "style_comparison": "see validation_report.json"
+  },
+  "limitations": [
+    "Structural checks do not establish semantic correctness; the financial-word check is lexical.",
+    "Scope and domain labels are single-model proposals, likely to anchor the reviewer, and not independently verified.",
+    "Style matching is approximate: queries are slightly longer than training, 'bank' and 'account' are more frequent, apostrophes and openings with 'I' are more frequent, and there are almost no typos."
+  ],
+  "review_feedback_note": {
+    "recorded_date": "2026-11-28",
+    "reported_by": "thesis author",
+    "applies_to": "The two feedback rounds recorded in prompts[2] (v3 trigger) and prompts[4] (v4 trigger).",
+    "note": "The issues in both feedback rounds were identified by the author together with ChatGPT. The author passed the feedback to Claude, which made the rewordings based on the author's feedback until the author was satisfied with them. The author decided which suggestions to adopt.",
+    "prompt_texts": "The recorded prompt texts are kept verbatim as received."
+  }
+}

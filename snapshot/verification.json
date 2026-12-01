@@ -1,0 +1,74 @@
+{
+  "initial_git_clone_and_archive_verification": {
+    "fresh_github_clone_verified": true,
+    "verified_snapshot_commit": "ec439d3c2d32a448aecff87f8c4d9ae18e0a8f15",
+    "snapshot_manifest_sha256": "3d142fc9b9658ed611dcf7b01c09a02dbb1f7ed66527f0887d0e745bd9c571c7",
+    "direct_files_and_links_verified": 700,
+    "test_responses_preserved": 122010,
+    "local_profiles_preserved": 30,
+    "archive_parts_verified": 51,
+    "commercial_api_enabled": false,
+    "trained_model_weights_preserved": false,
+    "archives_restored_and_verified": true,
+    "backends_files": 11107,
+    "environment_files": 23523,
+    "weights_restored": false,
+    "original_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+    "exceptions": [
+      "large model weights, including trained DeBERTa checkpoints",
+      "credentials and cloud configuration",
+      "backend internal Git databases",
+      "system installations and disposable Python caches"
+    ]
+  },
+  "snapshot_manifest_sha256": "cc03bd4ee8ef03a1d11d97b9243fbc929b3c9cba0c30508887b43526a9e697fc",
+  "trained_encoder_weight_backup": {
+    "release_id": 416395259,
+    "release_url": "https://github.com/purplyde/CodeMA/releases/tag/codema-trained-encoder-snapshot-2026-10-18",
+    "files": {
+      "seed_13": {
+        "asset_id": 653257731,
+        "bytes": 1740611956,
+        "sha256": "0555dc50f639eea235181bdab3b18b9b261a02f890e41eb1f3a6b460ca37be27",
+        "download_verified": true
+      },
+      "seed_42": {
+        "asset_id": 653263641,
+        "bytes": 1740611956,
+        "sha256": "864979d4370104d32339777b665b04016c00fe902f41bedb1c02676d6bdb0fab",
+        "download_verified": true
+      },
+      "seed_2026": {
+        "asset_id": 653269431,
+        "bytes": 1740611956,
+        "sha256": "cbe6819867820c2710521423d1482acf4fef1c4d47ea8b5bf541ef146a869467",
+        "download_verified": true
+      },
+      "search_lr_1e-05": {
+        "asset_id": 653275410,
+        "bytes": 1740611956,
+        "sha256": "b7bfa44b71571fa14c4a38ba3a0fbf3d11779ef832d74285fca2ece4a21762db",
+        "download_verified": true
+      },
+      "search_lr_2e-05": {
+        "asset_id": 653282879,
+        "bytes": 1740611956,
+        "sha256": "ecd87e5b0d2b5a00c9d5572ff0c1abc3bc604cdfbf4ad8e3f07e33206141081d",
+        "download_verified": true
+      }
+    },
+    "complete": true
+  },
+  "actual_encoder_recovery_test": {
+    "actual_private_release_download_verified": true,
+    "checkpoint": "seed_13",
+    "bytes": 1740611956,
+    "sha256": "0555dc50f639eea235181bdab3b18b9b261a02f890e41eb1f3a6b460ca37be27",
+    "recovery_script": "scripts/restore_encoder_weights.py"
+  },
+  "tests_passed": 32,
+  "commercial_api_enabled": false,
+  "protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "current_local_snapshot_verified": true,
+  "all_five_local_encoder_weights_verified": true
+}

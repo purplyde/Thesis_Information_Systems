@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Claude proposal review</h1>
+    <span class="tag">Model proposals — your decision is final</span>
+  </div>
+  <div class="progress">
+    <div class="bar"><div id="bar-fill"></div></div>
+    <span id="progress-text">Loading…</span>
+  </div>
+  <span id="save-state" class="save-state">Not saved yet</span>
+</header>
+
+<main>
+  <aside>
+    <div class="filters">
+      <div class="seg" id="status-filter">
+        <button data-v="all" class="on">All</button>
+        <button data-v="unreviewed">Open</button>
+        <button data-v="approved">Approved</button>
+        <button data-v="changed">Changed</button>
+      </div>
+      <select id="scope-filter" aria-label="Filter by Claude scope">
+        <option value="">Any Claude scope</option>
+        <option value="clearly_unsupported">clearly_unsupported</option>
+        <option value="overlapping_supported">overlapping_supported</option>
+        <option value="ambiguous">ambiguous</option>
+        <option value="nonunrelated">Not unrelated (banking / uncertain)</option>
+      </select>
+      <input id="search" type="search" placeholder="Search text or ID">
+      <div id="list-count" class="muted"></div>
+    </div>
+    <ol id="list"></ol>
+  </aside>
+
+  <section id="detail">
+    <div class="nav">
+      <button id="prev" title="Previous (←)">← Prev</button>
+      <span id="position" class="muted"></span>
+      <button id="next" title="Next (→)">Next →</button>
+      <button id="next-open" title="Next open item (N)">Next open</button>
+    </div>
+
+    <div class="meta"><span id="sid"></span> · <span id="part"></span> <span id="status-badge" class="badge"></span></div>
+    <blockquote id="text"></blockquote>
+
+    <div class="cols">
+      <div class="card proposal">
+        <h2>Claude proposal</h2>
+        <dl id="proposal"></dl>
+      </div>
+
+      <div class="card review">
+        <h2>Your review</h2>
+        <div class="field">
+          <label>Scope status</label>
+          <div class="seg" id="f-scope">
+            <button data-v="clearly_unsupported">clearly_unsupported</button>
+            <button data-v="overlapping_supported">overlapping_supported</button>
+            <button data-v="ambiguous">ambiguous</button>
+          </div>
+        </div>
+        <div class="field">
+          <label>Domain relation</label>
+          <div class="seg" id="f-domain">
+            <button data-v="banking">banking</button>
+            <button data-v="unrelated">unrelated</button>
+            <button data-v="uncertain">uncertain</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-nearest">Nearest intent</label>
+          <select id="f-nearest"></select>
+          <div class="def" id="d-nearest"></div>
+        </div>
+        <div class="field">
+          <label for="f-alt">Alternative intent</label>
+          <select id="f-alt"></select>
+          <div class="def" id="d-alt"></div>
+        </div>
+        <div class="field">
+          <label for="f-rationale">Rationale</label>
+          <textarea id="f-rationale" rows="3"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-note">Review note <span class="muted">(optional, private)</span></label>
+          <textarea id="f-note" rows="2"></textarea>
+        </div>
+        <div id="error" class="error" hidden></div>
+        <div class="actions">
+          <button id="approve" class="primary" title="Approve the proposal and go to next (A)">Approve proposal &amp; next</button>
+          <button id="reset" title="Restore Claude's values in the form">Reset to proposal</button>
+          <button id="unreview" title="Clear your decision">Mark open</button>
+        </div>
+        <p class="muted small">Edits save automatically and mark the item <b>changed</b>. Keys: A approve, ← → move, N next open.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+sample_id,unsupported_service,proposed_scope_status,proposed_domain_relation,nearest_intent,rationale,review_status
+synthetic_banking_oos_0001,personal loan application,clearly_unsupported,banking,not_applicable,Requests a lending product; no supported intent covers loan applications or other credit products.,pending
+synthetic_banking_oos_0002,marketing opt-out,clearly_unsupported,banking,edit_personal_details,edit_personal_details changes personal or contact details; withdrawing marketing consent changes no detail.,pending
+synthetic_banking_oos_0003,mortgage application,clearly_unsupported,banking,failed_transfer,Training mentions mortgages only for failing mortgage payments (failed_transfer); obtaining a mortgage is a lending product no intent covers.,pending
+synthetic_banking_oos_0004,arranged overdraft,clearly_unsupported,banking,not_applicable,Requests an overdraft credit facility; no supported intent covers borrowing.,pending
+synthetic_banking_oos_0005,savings interest rate,clearly_unsupported,banking,exchange_rate,"Shares the word rate, but exchange_rate concerns currency conversion; deposit interest rates are not covered.",pending
+synthetic_banking_oos_0006,savings account opening,clearly_unsupported,banking,not_applicable,"Opening a separate savings product; account intents cover eligibility, closure and details, not new product types.",pending
+synthetic_banking_oos_0007,joint account,clearly_unsupported,banking,getting_spare_card,getting_spare_card covers an additional card on an existing account; a jointly owned account is a different product.,pending
+synthetic_banking_oos_0008,business account,clearly_unsupported,banking,card_acceptance,"In training, business mostly refers to merchants accepting the card (card_acceptance); this asks for a business account product.",pending
+synthetic_banking_oos_0009,statement download,clearly_unsupported,banking,extra_charge_on_statement,"extra_charge_on_statement concerns an unexplained charge on a statement, not obtaining the statement document.",pending
+synthetic_banking_oos_0010,large-print correspondence,clearly_unsupported,banking,not_applicable,Accessible format for statements and letters; no supported intent covers document formats.,pending
+synthetic_banking_oos_0011,telephone banking registration,clearly_unsupported,banking,not_applicable,Enrolment in a phone banking channel; no supported intent covers banking channels.,pending
+synthetic_banking_oos_0012,direct debit setup,clearly_unsupported,banking,direct_debit_payment_not_recognised,"The supported intent covers unknown or unauthorized direct debits, not creating a new mandate.",pending
+synthetic_banking_oos_0013,sharia-compliant account,clearly_unsupported,banking,not_applicable,Islamic banking product; no supported intent covers account product types.,pending
+synthetic_banking_oos_0014,chequebook order,clearly_unsupported,banking,top_up_by_cash_or_cheque,top_up_by_cash_or_cheque covers paying in cheques; ordering a chequebook to write cheques is not covered.,pending
+synthetic_banking_oos_0015,bankruptcy account treatment,clearly_unsupported,banking,not_applicable,Effect of insolvency on the account; no supported intent covers bankruptcy.,pending
+synthetic_banking_oos_0016,share dealing,clearly_unsupported,banking,not_applicable,Securities trading; no supported intent concerns investments.,pending
+synthetic_banking_oos_0017,bank guarantee,clearly_unsupported,banking,not_applicable,Trade-finance guarantee for a business; no supported intent covers guarantees.,pending
+synthetic_banking_oos_0018,managed investment account,clearly_unsupported,banking,not_applicable,Managed investment product; no supported intent concerns investments.,pending
+synthetic_banking_oos_0019,precious metals holding,clearly_unsupported,banking,fiat_currency_support,"fiat_currency_support concerns fiat currencies only; gold is a commodity, not a fiat currency.",pending
+synthetic_banking_oos_0020,travel insurance,clearly_unsupported,banking,not_applicable,Insurance product; no supported intent concerns insurance cover.,pending
+synthetic_banking_oos_0021,vulnerable customer support arrangement,clearly_unsupported,banking,not_applicable,"Support arrangement for a customer with a health condition; no supported intent covers vulnerability support, and no personal details are being changed.",pending
+synthetic_banking_oos_0022,account aggregation,clearly_unsupported,banking,card_linking,card_linking adds this provider's card to its app; displaying accounts held at other banks is a different feature.,pending
+synthetic_banking_oos_0023,credit score,clearly_unsupported,banking,not_applicable,Credit reporting; no supported intent covers credit scores.,pending
+synthetic_banking_oos_0024,interest tax certificate,clearly_unsupported,banking,not_applicable,Tax documentation for earned interest; no supported intent covers tax documents.,pending
+synthetic_banking_oos_0025,balance confirmation letter,clearly_unsupported,banking,verify_source_of_funds,verify_source_of_funds is the customer evidencing where funds came from; this asks the bank to issue a balance letter.,pending
+synthetic_banking_oos_0026,charity donation,clearly_unsupported,banking,not_applicable,In-app charitable giving; no supported intent covers donations.,pending
+synthetic_banking_oos_0027,subscription plan pricing,clearly_unsupported,banking,not_applicable,Account plan pricing; no supported intent covers plan tiers or subscription fees.,pending
+synthetic_banking_oos_0028,plan downgrade,clearly_unsupported,banking,terminate_account,terminate_account covers closing the account; downgrading the plan keeps the account open.,pending
+synthetic_banking_oos_0029,cashback rewards,clearly_unsupported,banking,not_applicable,Rewards programme; no supported intent covers cashback.,pending
+synthetic_banking_oos_0030,referral bonus,clearly_unsupported,banking,not_applicable,Referral programme; no supported intent covers referral rewards.,pending
+synthetic_banking_oos_0031,spending analytics,clearly_unsupported,banking,not_applicable,Spending categorisation and insights; no supported intent covers budgeting analytics.,pending
+synthetic_banking_oos_0032,round-up savings,clearly_unsupported,banking,not_applicable,Automatic round-up saving feature; no supported intent covers savings features.,pending
+synthetic_banking_oos_0033,escrow service,clearly_unsupported,banking,not_applicable,Holding third-party funds in escrow; no supported intent covers escrow.,pending
+synthetic_banking_oos_0034,future-dated transfer,clearly_unsupported,banking,transfer_timing,transfer_timing covers how long a transfer takes to process; choosing a future execution date is not covered.,pending
+synthetic_banking_oos_0035,outgoing transfer limit increase,clearly_unsupported,banking,top_up_limits,top_up_limits covers limits on adding money; outgoing transfer limits are not covered.,pending
+synthetic_banking_oos_0036,receipt attachment,clearly_unsupported,banking,not_applicable,Adding receipt images to transactions; no supported intent covers transaction annotations.,pending
+synthetic_banking_oos_0037,account suspension,clearly_unsupported,banking,terminate_account,terminate_account covers closing or deleting the account; the customer explicitly wants to keep it open but paused.,pending
+synthetic_banking_oos_0038,logged-in device list,clearly_unsupported,banking,lost_or_stolen_phone,"lost_or_stolen_phone covers a lost or stolen phone; no device is lost here, and viewing active sessions is not covered.",pending
+synthetic_banking_oos_0039,branch location,clearly_unsupported,banking,atm_support,atm_support covers ATM availability for withdrawals; a staffed branch is a different service.,pending
+synthetic_banking_oos_0040,damaged banknote replacement,clearly_unsupported,banking,exchange_via_app,"Shares the word exchange, but exchange_via_app concerns currency conversion; replacing damaged notes is not covered.",pending
+synthetic_banking_oos_0041,formal complaint,clearly_unsupported,banking,not_applicable,Complaint about the handling of a mortgage application; no supported intent covers complaints or lending.,pending
+synthetic_banking_oos_0042,human agent escalation,clearly_unsupported,banking,not_applicable,Escalation to a human about investments; no supported intent covers agent escalation or investments.,pending
+synthetic_banking_oos_0043,support opening hours,clearly_unsupported,banking,not_applicable,Support availability for savings customers; no supported intent covers contact hours or savings products.,pending
+synthetic_banking_oos_0044,notification settings,clearly_unsupported,banking,not_applicable,App notification preference; no supported intent covers alert settings.,pending
+synthetic_banking_oos_0045,lost chequebook report,clearly_unsupported,banking,lost_or_stolen_card,lost_or_stolen_card is defined for a lost or stolen card; a chequebook is not a card.,pending
+synthetic_banking_oos_0046,mortgage overpayment,clearly_unsupported,banking,not_applicable,Overpaying a mortgage; no supported intent covers lending products.,pending
+synthetic_banking_oos_0047,two-factor authentication,clearly_unsupported,banking,passcode_forgotten,passcode_forgotten covers forgotten login credentials; enabling an extra login factor is not covered.,pending
+synthetic_banking_oos_0048,credit limit reduction,clearly_unsupported,banking,top_up_limits,"Shares the word limit, but top_up_limits concerns adding money; a credit card's borrowing limit is not covered.",pending
+synthetic_banking_oos_0049,power of attorney,clearly_unsupported,banking,not_applicable,Third-party legal authority over an account; no supported intent covers this.,pending
+synthetic_banking_oos_0050,bill payment,clearly_unsupported,banking,not_applicable,"Paying a utility biller; supported transfer intents concern problems, fees and timing, not bill-pay setup.",pending
+synthetic_banking_oos_0051,custom account number,clearly_unsupported,banking,transfer_into_account,transfer_into_account includes giving existing account details; choosing a new number is not covered.,pending
+synthetic_banking_oos_0052,private banking eligibility,clearly_unsupported,banking,not_applicable,Private banking tier; no supported intent covers service tiers or their eligibility.,pending
+synthetic_banking_oos_0053,account terms and conditions,clearly_unsupported,banking,not_applicable,Access to contractual terms; no supported intent covers account documentation.,pending
+synthetic_banking_oos_0054,pension product,clearly_unsupported,banking,not_applicable,Retirement product; no supported intent covers pensions.,pending
+synthetic_banking_oos_0055,payee deletion,clearly_unsupported,banking,beneficiary_not_allowed,beneficiary_not_allowed covers a blocked recipient; removing a saved payee is not covered.,pending
+synthetic_banking_oos_0056,standing order amendment,clearly_unsupported,banking,cancel_transfer,cancel_transfer covers cancelling or stopping a transfer; changing a standing order's amount keeps it running.,pending
+synthetic_banking_oos_0057,data retention policy,clearly_unsupported,banking,terminate_account,terminate_account covers closing the account; how long transaction records are retained afterwards is not covered.,pending
+synthetic_banking_oos_0058,safe deposit box,clearly_unsupported,banking,not_applicable,Physical safekeeping service; no supported intent covers it.,pending
+synthetic_banking_oos_0059,merchant card acquiring,clearly_unsupported,banking,card_acceptance,card_acceptance concerns where the customer's own card can be used; taking card payments as a merchant is different.,pending
+synthetic_banking_oos_0060,bulk payroll payments,clearly_unsupported,banking,receiving_money,receiving_money covers receiving salary; paying staff wages is an outgoing bulk payment.,pending
+synthetic_banking_oos_0061,invoicing,clearly_unsupported,banking,not_applicable,Invoice creation tool; no supported intent covers invoicing.,pending
+synthetic_banking_oos_0062,fixed-term deposit,clearly_unsupported,banking,not_applicable,Term deposit product; no supported intent covers deposit products.,pending
+synthetic_banking_oos_0063,credit card APR,clearly_unsupported,banking,not_applicable,Credit card interest; no supported intent covers credit products or their pricing.,pending
+synthetic_banking_oos_0064,trust account,clearly_unsupported,banking,not_applicable,Account for a trust entity; no supported intent covers non-personal account types.,pending
+synthetic_banking_oos_0065,credit card balance transfer,clearly_unsupported,banking,transfer_into_account,transfer_into_account covers moving money in by bank transfer; a balance transfer moves card debt.,pending
+synthetic_banking_oos_0066,instalment payment plan,clearly_unsupported,banking,not_applicable,Buy-now-pay-later credit; no supported intent covers instalment plans.,pending
+synthetic_banking_oos_0067,extended warranty benefit,clearly_unsupported,banking,not_applicable,Card benefit for warranty cover; no supported intent covers card perks.,pending
+synthetic_banking_oos_0068,bereavement notification,clearly_unsupported,banking,not_applicable,Notifying the bank of a customer's death; no supported intent covers bereavement.,pending
+synthetic_banking_oos_0069,payment discoverability privacy,clearly_unsupported,banking,receiving_money,receiving_money covers how to receive payments; hiding the account from phone-number lookup is a privacy setting.,pending
+synthetic_banking_oos_0070,gambling transaction block,clearly_unsupported,banking,card_acceptance,card_acceptance concerns where the card can be used; voluntarily blocking a merchant category is a control feature not covered.,pending
+synthetic_banking_oos_0071,document witnessing,clearly_unsupported,banking,not_applicable,Witnessing a signature on a financial form; no supported intent covers witnessing services.,pending
+synthetic_banking_oos_0072,lost account tracing,clearly_unsupported,banking,not_applicable,Tracing a forgotten old account; no supported intent covers account searches.,pending
+synthetic_banking_oos_0073,account reopening,clearly_unsupported,banking,terminate_account,terminate_account covers closing an account; reopening a closed account is the reverse action and is not covered.,pending
+synthetic_banking_oos_0074,account merge,clearly_unsupported,banking,not_applicable,Combining accounts; no supported intent covers account consolidation.,pending
+synthetic_banking_oos_0075,account switching service,clearly_unsupported,banking,transfer_into_account,transfer_into_account covers moving money in; migrating payment mandates from another bank is not covered.,pending
+synthetic_banking_oos_0076,banker's draft,clearly_unsupported,banking,not_applicable,Bank-guaranteed payment instrument; no supported intent covers drafts.,pending
+synthetic_banking_oos_0077,hide transaction,clearly_unsupported,banking,not_applicable,Transaction history display control; no supported intent covers hiding entries.,pending
+synthetic_banking_oos_0078,overdraft removal,clearly_unsupported,banking,not_applicable,Removing an overdraft facility; no supported intent covers credit facilities.,pending
+synthetic_banking_oos_0079,airport lounge perk,clearly_unsupported,banking,not_applicable,Card travel perk; no supported intent covers card benefits.,pending
+synthetic_banking_oos_0080,rewards points conversion,clearly_unsupported,banking,not_applicable,Loyalty points conversion; no supported intent covers rewards.,pending
+synthetic_banking_oos_0081,student account,clearly_unsupported,banking,age_limit,age_limit covers minimum age or children's eligibility; a student account product is not covered.,pending
+synthetic_banking_oos_0082,loan payment holiday,clearly_unsupported,banking,not_applicable,Loan repayment arrangement; no supported intent covers lending.,pending
+synthetic_banking_oos_0083,safe deposit key replacement,clearly_unsupported,banking,lost_or_stolen_card,lost_or_stolen_card is defined for a lost or stolen card; a deposit-box key is not a card.,pending
+synthetic_banking_oos_0084,deposit protection information,clearly_unsupported,banking,not_applicable,Deposit guarantee question; no supported intent covers deposit protection.,pending
+synthetic_banking_oos_0085,death beneficiary nomination,clearly_unsupported,banking,beneficiary_not_allowed,"Shares the word beneficiary, but beneficiary_not_allowed concerns blocked transfer recipients, not inheritance nominations.",pending
+synthetic_banking_oos_0086,authentication card reader,clearly_unsupported,banking,order_physical_card,order_physical_card covers the payment card itself; a login authentication device is different.,pending
+synthetic_banking_oos_0087,upcoming payments view,clearly_unsupported,banking,not_applicable,Viewing scheduled future payments; no supported intent covers this.,pending
+synthetic_banking_oos_0088,account recommendation,clearly_unsupported,banking,not_applicable,Product recommendation; no supported intent covers choosing between account products.,pending
+synthetic_banking_oos_0089,personal data access request,clearly_unsupported,banking,edit_personal_details,"edit_personal_details covers changing personal information; requesting a copy of held data, including credit-agency sharing, is not covered.",pending
+synthetic_banking_oos_0090,notice savings withdrawal rules,clearly_unsupported,banking,not_applicable,Withdrawal terms of a savings product; no supported intent covers savings products.,pending
+synthetic_banking_oos_0091,confirmation of payee,clearly_unsupported,banking,beneficiary_not_allowed,beneficiary_not_allowed concerns a blocked recipient; pre-checking a payee name is not covered.,pending
+synthetic_banking_oos_0092,proof of payment document,clearly_unsupported,banking,transfer_not_received_by_recipient,transfer_not_received_by_recipient concerns funds not arriving; this requests a payment confirmation document.,pending
+synthetic_banking_oos_0093,carbon footprint tracking,clearly_unsupported,banking,not_applicable,Environmental impact insight on spending; no supported intent covers it.,pending
+synthetic_banking_oos_0094,annual fee summary,clearly_unsupported,banking,card_payment_fee_charged,Fee intents explain a specific charged fee; an annual summary of fees is not covered.,pending
+synthetic_banking_oos_0095,accountant read-only access,clearly_unsupported,banking,not_applicable,Delegated view access for a third party; no supported intent covers access delegation.,pending
+synthetic_banking_oos_0096,low balance alert,clearly_unsupported,banking,automatic_top_up,automatic_top_up adds money when the balance is low; an alert does not move money.,pending
+synthetic_banking_oos_0097,home visit service,clearly_unsupported,banking,not_applicable,In-person home visit; no supported intent covers home visits.,pending
+synthetic_banking_oos_0098,call verification password,clearly_unsupported,banking,passcode_forgotten,passcode_forgotten covers a forgotten login passcode; a password for verifying the bank's calls is not covered.,pending
+synthetic_banking_oos_0099,debt consolidation,clearly_unsupported,banking,not_applicable,Debt consolidation lending or advice; no supported intent covers it.,pending
+synthetic_banking_oos_0100,balance preview without login,clearly_unsupported,banking,not_applicable,Quick balance view outside login; no supported intent covers balance display features.,pending

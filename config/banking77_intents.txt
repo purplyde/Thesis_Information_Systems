@@ -1,0 +1,235 @@
+BANKING77 — supported intents and project annotation definitions
+
+Use the exact label spelling below. Definitions are the project codebook definitions.
+not_applicable is an annotation sentinel, not one of the 77 intents.
+
+01. card_arrival
+    An ordered card has not arrived or is late; checking its delivery status.
+
+02. card_linking
+    Linking or relinking a card to the app/account, including a recovered card.
+
+03. exchange_rate
+    General questions about the exchange rate offered or used for currency conversion.
+
+04. card_payment_wrong_exchange_rate
+    An unexpectedly poor or incorrect exchange rate on a card purchase.
+
+05. extra_charge_on_statement
+    An unexplained extra small charge or verification charge on a statement.
+
+06. pending_cash_withdrawal
+    An ATM cash withdrawal remains pending.
+
+07. fiat_currency_support
+    Which fiat currencies can be held or supported in the account.
+
+08. card_delivery_estimate
+    Expected delivery duration, expedited shipping or delivery scheduling for a card.
+
+09. automatic_top_up
+    Setting up, changing or troubleshooting automatic balance top-ups.
+
+10. card_not_working
+    A physical card generally fails to work, without a more specific failure identified.
+
+11. exchange_via_app
+    How to exchange currencies using the app.
+
+12. lost_or_stolen_card
+    A card is lost or stolen; reporting or blocking it.
+
+13. age_limit
+    Minimum age or eligibility for children to open or use the account.
+
+14. pin_blocked
+    A card PIN is blocked after incorrect attempts; unblocking it.
+
+15. contactless_not_working
+    Contactless card payments do not work.
+
+16. top_up_by_bank_transfer_charge
+    Charges for topping up the account through a bank transfer.
+
+17. pending_top_up
+    A top-up remains pending rather than completed.
+
+18. cancel_transfer
+    Cancelling or stopping a money transfer.
+
+19. top_up_limits
+    Limits on the amount or frequency of account top-ups.
+
+20. wrong_amount_of_cash_received
+    An ATM dispensed a different amount of cash than requested.
+
+21. card_payment_fee_charged
+    A fee was charged for a card payment, rather than an exchange-rate discrepancy.
+
+22. transfer_not_received_by_recipient
+    A recipient has not received a sent transfer.
+
+23. supported_cards_and_currencies
+    Cards or currencies accepted for topping up by card.
+
+24. getting_virtual_card
+    Obtaining or locating a reusable virtual card.
+
+25. card_acceptance
+    Where, or at which merchants, a card can be used.
+
+26. top_up_reverted
+    A previously made top-up was reversed or returned.
+
+27. balance_not_updated_after_cheque_or_cash_deposit
+    A cheque or cash deposit has not been reflected in the balance.
+
+28. card_payment_not_recognised
+    A specific card purchase or merchant charge is unrecognized.
+
+29. edit_personal_details
+    Changing account personal information such as address, name or contact details.
+
+30. why_verify_identity
+    Why identity verification is required or concerns about that requirement.
+
+31. unable_to_verify_identity
+    Identity verification is failing or cannot be completed.
+
+32. get_physical_card
+    Whether a physical card is needed/available and how physical-card/PIN access works.
+
+33. visa_or_mastercard
+    Choosing or identifying the card network: Visa versus Mastercard.
+
+34. topping_up_by_card
+    How to add money by card, or basic questions about card top-ups.
+
+35. disposable_card_limits
+    Usage restrictions, limits or number of disposable virtual cards.
+
+36. compromised_card
+    A card or its credentials may be compromised or fraudulently used; security action.
+
+37. atm_support
+    Which ATMs support cash withdrawals with the card.
+
+38. direct_debit_payment_not_recognised
+    A specific direct debit is unknown or unauthorized.
+
+39. passcode_forgotten
+    The app/account login passcode or password has been forgotten.
+
+40. declined_cash_withdrawal
+    A requested ATM cash withdrawal was declined.
+
+41. pending_card_payment
+    A card payment remains pending.
+
+42. lost_or_stolen_phone
+    A phone used for banking has been lost or stolen.
+
+43. request_refund
+    Requesting a refund, refund procedure or eligibility for a purchase.
+
+44. declined_transfer
+    A transfer was explicitly declined or rejected.
+
+45. Refund_not_showing_up
+    An already requested or issued merchant refund has not appeared in the account.
+
+46. declined_card_payment
+    A particular card purchase/payment was declined.
+
+47. pending_transfer
+    A money transfer remains pending.
+
+48. terminate_account
+    Closing or deleting the banking account.
+
+49. card_swallowed
+    An ATM retained or swallowed the card.
+
+50. transaction_charged_twice
+    The same transaction was charged or recorded twice.
+
+51. verify_source_of_funds
+    Providing evidence or verification of where money/funds originated.
+
+52. transfer_timing
+    General expected processing time for a money transfer.
+
+53. reverted_card_payment?
+    A card payment was reversed and money returned or the purchase not completed.
+
+54. change_pin
+    Changing the card PIN.
+
+55. beneficiary_not_allowed
+    A transfer cannot be sent because its beneficiary is not allowed.
+
+56. transfer_fee_charged
+    A fee was charged for a money transfer.
+
+57. receiving_money
+    Receiving salary or other incoming payments into the account.
+
+58. failed_transfer
+    A transfer failed technically or did not complete, without an explicit decline.
+
+59. transfer_into_account
+    How to transfer money from a bank into this account, including account details.
+
+60. verify_top_up
+    Verifying a card used to top up or locating its verification code.
+
+61. getting_spare_card
+    Obtaining an extra/spare card in addition to an existing card.
+
+62. top_up_by_cash_or_cheque
+    Whether and how to add money using cash or a cheque.
+
+63. order_physical_card
+    Ordering a physical card, including order cost or delivery arrangements.
+
+64. virtual_card_not_working
+    A virtual/disposable card fails to work.
+
+65. wrong_exchange_rate_for_cash_withdrawal
+    An incorrect or unexpectedly poor exchange rate on an ATM withdrawal.
+
+66. get_disposable_virtual_card
+    Obtaining or learning how to use a disposable virtual card.
+
+67. top_up_failed
+    A top-up failed rather than remaining pending or being reversed.
+
+68. balance_not_updated_after_bank_transfer
+    An incoming bank transfer has not updated the account balance.
+
+69. cash_withdrawal_not_recognised
+    A recorded ATM cash withdrawal is unrecognized or unauthorized.
+
+70. exchange_charge
+    Fees or charges for exchanging currencies.
+
+71. top_up_by_card_charge
+    Fees or charges for topping up by card.
+
+72. activate_my_card
+    Activating a card or troubleshooting activation.
+
+73. cash_withdrawal_charge
+    Fees charged for withdrawing cash from an ATM.
+
+74. card_about_to_expire
+    Renewal or replacement of a card that is expiring or expired.
+
+75. apple_pay_or_google_pay
+    Using Apple Pay or Google Pay with the account/card, including topping up.
+
+76. verify_my_identity
+    How to verify identity and which identity documents/procedures are required.
+
+77. country_support
+    Countries in which residency/account registration or the service is supported.

@@ -1,0 +1,24 @@
+\begin{tabular}{lllrrrrrrrllll}
+\toprule
+phase & profile & scope & n\_requests & n\_successes & usage\_missing\_n & known\_cost\_sum & complete\_calculated\_total & cost\_per\_request & cost\_per\_success & currency & model & reasoning\_effort & configuration\_role \\
+\midrule
+pilot & api:five\_enforced & in & 12 & 11 & 0 & 0.0049 & 0.0049 & 0.0004 & 0.0004 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & api:five\_enforced & oos & 8 & 8 & 0 & 0.0031 & 0.0031 & 0.0004 & 0.0004 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & api:zs\_enforced & in & 12 & 11 & 0 & 0.0056 & 0.0056 & 0.0005 & 0.0005 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & api:zs\_enforced & oos & 8 & 8 & 0 & 0.0017 & 0.0017 & 0.0002 & 0.0002 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & api:zs\_prompt\_only & in & 12 & 9 & 0 & 0.0045 & 0.0045 & 0.0004 & 0.0005 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & api:zs\_prompt\_only & oos & 8 & 8 & 0 & 0.0012 & 0.0012 & 0.0002 & 0.0002 & USD & gpt-6.1-terra & low & active Terra reference \\
+pilot & retired\_sol:five\_enforced & in & 12 & 11 & 0 & 0.0101 & 0.0101 & 0.0008 & 0.0009 & USD & gpt-6.1-sol & low & retired technical pilot \\
+pilot & retired\_sol:five\_enforced & oos & 8 & 8 & 0 & 0.0063 & 0.0063 & 0.0008 & 0.0008 & USD & gpt-6.1-sol & low & retired technical pilot \\
+pilot & retired\_sol:zs\_enforced & in & 12 & 10 & 0 & 0.0104 & 0.0104 & 0.0009 & 0.0010 & USD & gpt-6.1-sol & low & retired technical pilot \\
+pilot & retired\_sol:zs\_enforced & oos & 8 & 8 & 0 & 0.0035 & 0.0035 & 0.0004 & 0.0004 & USD & gpt-6.1-sol & low & retired technical pilot \\
+pilot & retired\_sol:zs\_prompt\_only & in & 12 & 10 & 0 & 0.0081 & 0.0081 & 0.0007 & 0.0008 & USD & gpt-6.1-sol & low & retired technical pilot \\
+pilot & retired\_sol:zs\_prompt\_only & oos & 8 & 8 & 0 & 0.0025 & 0.0025 & 0.0003 & 0.0003 & USD & gpt-6.1-sol & low & retired technical pilot \\
+test & api:five\_enforced & in & 3080 & 2535 & 2 & 1.2680 & NaN & NaN & NaN & USD & gpt-6.1-terra & low & active Terra reference \\
+test & api:five\_enforced & oos & 987 & 985 & 0 & 0.3925 & 0.3925 & 0.0004 & 0.0004 & USD & gpt-6.1-terra & low & active Terra reference \\
+test & api:zs\_enforced & in & 3080 & 2506 & 0 & 0.7916 & 0.7916 & 0.0003 & 0.0003 & USD & gpt-6.1-terra & low & active Terra reference \\
+test & api:zs\_enforced & oos & 987 & 984 & 1 & 0.2054 & NaN & NaN & NaN & USD & gpt-6.1-terra & low & active Terra reference \\
+test & api:zs\_prompt\_only & in & 3080 & 2431 & 1 & 0.6606 & NaN & NaN & NaN & USD & gpt-6.1-terra & low & active Terra reference \\
+test & api:zs\_prompt\_only & oos & 987 & 985 & 0 & 0.1553 & 0.1553 & 0.0002 & 0.0002 & USD & gpt-6.1-terra & low & active Terra reference \\
+\bottomrule
+\end{tabular}

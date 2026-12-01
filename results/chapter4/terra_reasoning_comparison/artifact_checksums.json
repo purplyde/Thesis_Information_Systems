@@ -1,0 +1,13 @@
+{
+  "files": {
+    "REPORT.md": "1fbf129c622c5e091d5895070985606c47c4cb8955c1d5d9ee7af84e3bd94dd6",
+    "analysis_manifest.json": "cd646c26073f25fc499f7fcb2112040ed938921ae548d28ad3b63446b27e9c59",
+    "case_comparison.csv": "3b9cff327bef7e08b71fa152ae3620fdcd51e437f69105da7fd1b9890f36da45",
+    "cost_and_tokens.csv": "4f079f266eb7879277a34eac3af2826191a68ff4b99548ac5438c5c4ab8552c3",
+    "latency.csv": "3b92487d5e05a05874db07254cd3198698f3d05a844291b80cf65601ee18adc3",
+    "oos_rejection.csv": "3f3847ad66136b300932d34ed3f44ddc3680db5c184993cf919553eab5f45632",
+    "per_class_changes.csv": "31c2bae669e34f363f59f34da00656d14718580571936d52eb7afbb46da949f0",
+    "primary_accuracy_comparisons.csv": "ff175e0b2c5571abd809b2c362498a878097d2d30f2d0f18dc83d19073c0d8a6",
+    "quality_summary.csv": "35d7b25e208d777a36d6e6e1ed9df6ca9b22ecbc48488cf49338c04763a8bbb2"
+  }
+}

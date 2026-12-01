@@ -1,0 +1,18 @@
+{
+  "files": {
+    "REPORT.md": "632441b8753bbe7f24a5218d8ad3d75f3f10dc4161ebffcfd178ea23c960e58e",
+    "condition_changes.csv": "36c56bd6c5d8dcbd6972216e3954ab9a1b26403e407e78146fa7d2bf9c820820",
+    "confusion_pairs.csv": "0e0665a3495a02e241edcb79b52f1323244fab3088f76ad2e4cd48da29366e69",
+    "diagnosis.json": "b0082dc56ed9a4e2ae6c2b950507777e1284e18d4b5cead8a989a38d7c7b8cae",
+    "diagnosis_execution.log": "fe2bba55a42b2a48276fccbe5eca928de9f71b28918d1535117d1c7c64dd7e58",
+    "export_verification.json": "d4796365e96f1f33c67fca55b4aa6e458166842b5a04eb2382b1b0b5aaac0eee",
+    "illustrative_rejections.csv": "a4830d65c23836fa7e4e70e11d14642d00aba05de2ba5e3f2a18619c94c9e0b2",
+    "low_high_error_transitions.csv": "005010dd23637b2c00dcf47fecaff115d620e6d73009a5eadcf10538ab2bd744",
+    "low_high_summary.csv": "ed7e248308def49c2377cf31423c1c90f7015f9883674ffdbb26af063ae942ca",
+    "paired_gptoss.csv": "b89701b2be29c00083157279d475f3c6878521d3982f36e0e2180d9222d7c1e6",
+    "per_class_errors.csv": "535b3bebfdd495248008810168603c6670037f63cc681c63de1471ec6a78e50b",
+    "previous_low_examples_followup.csv": "5b7c636f4e0d2e61cf1c9bafcef69e58a144319a8724622e8436bb0995cdbf49",
+    "reported_reasoning_by_outcome.csv": "e1114e49feef67cdd796c2b252ed4ac6e8b6b075343cc328e04fae2278671a72",
+    "summary.csv": "53c108133ec3bdc3299c8ea49727da9fe9d3f21b0646cb030b7249b18c52bfb8"
+  }
+}

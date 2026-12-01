@@ -1,0 +1,118 @@
+{
+  "generated_at": "2026-10-28T13:40:43.907008+00:00",
+  "inference_requests_sent": 0,
+  "script_sha256": "bfaf405bc98f309313f2e1870b93fdad8a49e4e265c7502af09c3e5b838fb7ca",
+  "sources": {
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__zs_enforced/responses.jsonl": "16806da9108eeef192f68f3153d91e1eb5db3c52e339205233127beffe0290bc",
+    "runs/test/banking77_main_v1/gptoss__zs_enforced/responses.jsonl": "8c127e3d1b44d1d5c3e26aef3c688c737d9c925bce8a49d124331d584e040b26",
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__five_enforced/responses.jsonl": "029e51f3fc9e95ce52d707f5e0db5616fb358ac91e7a55b61694f1e7712997a6",
+    "runs/test/banking77_main_v1/gptoss__five_enforced/responses.jsonl": "a08bb62589a32faefdb148f95af6b63a03eb7a6a1cde09edc4f30e24a376921d",
+    "runs/api_extension/banking77_main_v1_terra_low_v1/test/banking77_main_v1_terra_low_v1/api__zs_prompt_only/responses.jsonl": "4dd1eac6235ac2dcbcab00f5df5085a848142ce435f744d9988d5edca7b1b64d",
+    "runs/test/banking77_main_v1/gptoss__zs_prompt_only/responses.jsonl": "2a23203e21a0f9e4f6f37210dda0e969debb559bcedcb5e9282b330a91c20cd5"
+  },
+  "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "terra_manifest_sha256": "f8ed5dd86f765086507db8e559d7157538006e93e7497ed9ec405532163ac2e7",
+  "checks": {
+    "requests_and_scores_verified": 12201,
+    "timeout": 0,
+    "refusal": 0,
+    "truncated": 0
+  },
+  "summary": [
+    {
+      "condition": "zs_enforced",
+      "n_in": 3080,
+      "correct": 2506,
+      "false_rejections": 253,
+      "wrong_supported_intents": 321,
+      "technical_failures_in": 0,
+      "in_accuracy": 0.8136363636363636,
+      "false_rejection_rate": 0.08214285714285714,
+      "completed_usage_n": 4066,
+      "zero_reported_reasoning_n": 3176,
+      "positive_reported_reasoning_n": 890,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "five_enforced",
+      "n_in": 3080,
+      "correct": 2535,
+      "false_rejections": 248,
+      "wrong_supported_intents": 295,
+      "technical_failures_in": 2,
+      "in_accuracy": 0.823051948051948,
+      "false_rejection_rate": 0.08051948051948052,
+      "completed_usage_n": 4065,
+      "zero_reported_reasoning_n": 3600,
+      "positive_reported_reasoning_n": 465,
+      "returned_models": "gpt-6.1-terra"
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n_in": 3080,
+      "correct": 2431,
+      "false_rejections": 355,
+      "wrong_supported_intents": 293,
+      "technical_failures_in": 1,
+      "in_accuracy": 0.7892857142857143,
+      "false_rejection_rate": 0.11525974025974026,
+      "completed_usage_n": 4066,
+      "zero_reported_reasoning_n": 3003,
+      "positive_reported_reasoning_n": 1063,
+      "returned_models": "gpt-6.1-terra"
+    }
+  ],
+  "paired_gptoss": [
+    {
+      "condition": "zs_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 223,
+      "terra_correct_gptoss_wrong": 73,
+      "terra_lost_false_rejections": 154,
+      "terra_lost_wrong_intent": 69,
+      "terra_lost_technical": 0,
+      "net_correct_advantage_gptoss": 150,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "five_enforced",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 206,
+      "terra_correct_gptoss_wrong": 75,
+      "terra_lost_false_rejections": 148,
+      "terra_lost_wrong_intent": 56,
+      "terra_lost_technical": 2,
+      "net_correct_advantage_gptoss": 131,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    },
+    {
+      "condition": "zs_prompt_only",
+      "n": 3080,
+      "gptoss_correct_terra_wrong": 303,
+      "terra_correct_gptoss_wrong": 64,
+      "terra_lost_false_rejections": 226,
+      "terra_lost_wrong_intent": 76,
+      "terra_lost_technical": 1,
+      "net_correct_advantage_gptoss": 239,
+      "gptoss_nonempty_reasoning_n": 4067,
+      "gptoss_rendered_medium_n": 4067
+    }
+  ],
+  "limitations": [
+    "Descriptive post-test analysis; no causal attribution to reasoning effort.",
+    "Reported reasoning-token counts do not expose or prove internal reasoning processes.",
+    "Illustrations are selected by stated rules; no annotation or human-review edits.",
+    "GPT-OSS used native medium; effort labels are not equal compute across models."
+  ],
+  "output_checksums": {
+    "condition_changes.csv": "2e4df4231ede8ff5af9c5d26aaab4686e9b32d752a14c4cade384dc96c3a9f99",
+    "confusion_pairs.csv": "e68ba78db74fc97fa2b8083f1a6227ac705cf0b5aa2ed4587cff050b2d8bcf19",
+    "illustrative_rejections.csv": "20a645a8952410ce30cc20aedf86ef13aa0127a9bbd7d4d2909f14184ae8c654",
+    "paired_gptoss.csv": "6140318f79892e12898b8d42c8f06ad80cc42bb9252ace801312408412d9ea92",
+    "per_class_errors.csv": "04297785f645df43d5d86c8d2efbeb08755fea958eacabe3406b0934425835e7",
+    "reported_reasoning_by_outcome.csv": "52292c88370ae121fa9d79ca7d4f7b898197ed4b26aaec34c43f788507531bd2",
+    "summary.csv": "8be0a9f0f809a9526815277eaa97a099a00f1b096532c3f248c1464cbcb7ca3d"
+  }
+}

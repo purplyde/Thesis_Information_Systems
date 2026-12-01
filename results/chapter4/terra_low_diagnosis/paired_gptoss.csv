@@ -1,0 +1,4 @@
+condition,n,gptoss_correct_terra_wrong,terra_correct_gptoss_wrong,terra_lost_false_rejections,terra_lost_wrong_intent,terra_lost_technical,net_correct_advantage_gptoss,gptoss_nonempty_reasoning_n,gptoss_rendered_medium_n
+zs_enforced,3080,223,73,154,69,0,150,4067,4067
+five_enforced,3080,206,75,148,56,2,131,4067,4067
+zs_prompt_only,3080,303,64,226,76,1,239,4067,4067
