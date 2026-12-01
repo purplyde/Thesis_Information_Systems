@@ -102,7 +102,9 @@ Open [empirical_chapter4.ipynb](empirical_chapter4.ipynb) from the repository ro
 | `study.results()` | Comparison tables and figures |
 
 Every step checks for saved results first and only runs what is missing. All results are in
-the repository, so a fresh clone shows them without running any model. Paid API calls are
+the repository, so a fresh clone shows them without running any model. **Run All** therefore
+does not repeat the study. A complete new run requires moving the saved run records under
+`runs/` aside first. Paid API calls are
 off unless `ALLOW_PAID_API_CALLS = True` is set in the notebook. The full local evaluation
 took about 10 days on one GPU.
 
