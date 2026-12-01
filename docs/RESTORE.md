@@ -14,10 +14,23 @@ machine works if it has:
 
 - Linux with one NVIDIA GPU and its driver (`nvidia-smi`)
 - the CUDA toolkit (`nvcc`), `cmake`, `git` and a C++ compiler (`g++`)
-- Python 3.11 with the packages in
-  [config/requirements.server.txt](../config/requirements.server.txt)
-- enough free disk space for the nine GGUF model files, which are downloaded on first use
-  (`CODEMA_MODEL_CACHE` sets where they go)
+- Python 3.11 in a fresh virtual environment with the packages in
+  [config/requirements.rerun.txt](../config/requirements.rerun.txt), installed with
+  `pip install --no-deps -r config/requirements.rerun.txt`. That file is the frozen inventory
+  [config/requirements.server.txt](../config/requirements.server.txt) without the Anaconda
+  tools pip cannot install, and its header lists every change.
+- disk space, which is the main constraint:
+
+| Item | Size |
+|---|---|
+| The nine GGUF model files, downloaded on first use | about 210 GB in all, the largest about 65 GB |
+| Trained encoder weights | 8.7 GB |
+| Python environment | about 8 GB |
+| This repository | about 5.5 GB |
+
+Personal home folders are often too small (50 GB on spekulatius). Set `CODEMA_MODEL_CACHE` to a
+folder on larger storage before the first run. A model file is only needed while that model
+runs, so on tight storage the models can be run and removed one after another.
 
 Check a machine without changing anything:
 

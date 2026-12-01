@@ -55,8 +55,9 @@ banking, out-of-scope detection, Task-Technology Fit, structured output, BANKING
   markers (macOS and Linux). [requirements.in](requirements.in) lists the direct
   dependencies.
 - **Local model runs** additionally need Linux with one NVIDIA GPU, the CUDA toolkit,
-  `cmake`, `git`, a C++ compiler and the package set in
-  [config/requirements.server.txt](config/requirements.server.txt). The study ran on the
+  `cmake`, `git`, a C++ compiler, the packages in
+  [config/requirements.rerun.txt](config/requirements.rerun.txt) and about 230 GB of disk
+  space, mostly for the model files. The study ran on the
   HU Berlin GPU server `spekulatius.hu-berlin.de` (Quadro RTX 8000, CUDA 11.8). On first
   use the notebook builds the two llama.cpp servers it needs from the pinned source, which
   takes a few minutes. `python3 scripts/build_llama_server.py --check` tells whether a
@@ -67,7 +68,7 @@ Reading the saved results needs none of the GPU or API parts.
 
 ### Setup
 
-1. Clone this repository. It is about 2.6 GB because it contains every saved model response.
+1. Clone this repository. It takes about 5.5 GB on disk because it contains every saved model response.
 ```bash
 git clone https://github.com/purplyde/Thesis_Information_Systems.git
 cd Thesis_Information_Systems

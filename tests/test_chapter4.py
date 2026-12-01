@@ -152,7 +152,38 @@ class StudyTests(unittest.TestCase):
             with self.assertRaises(Stop):
                 self.study._reproduction_context({'hardware_snapshot': dict}, self.study.protocol, 'fixture', [])
         build.assert_called_once()
-        self.assertEqual(saved['deviations']['llama_server_source_builds'], [record])
+        self.assertIn('llama_server_source_builds', saved['deviations'])
+
+    def test_reproduction_manifest_is_identical_across_sessions(self):
+        """An interrupted reproduction must be able to resume: telemetry may not enter the compared manifest."""
+        weights = [n for n in self.study.protocol['hashes'] if n.endswith('model.safetensors')]
+        if not all((chapter4.ROOT / n).is_file() for n in weights):
+            self.skipTest('needs the encoder weights present to reach the reproduction record')
+        manifests, readings = [], iter(['GPU 41C 120W 3815MiB', 'GPU 63C 240W 44535MiB'])
+
+        class Stop(Exception):
+            pass
+
+        def capture(path, manifest):
+            manifests.append(manifest)
+            raise Stop
+
+        def snapshot():
+            return {'host': 'fixture', 'nvidia_smi': next(readings)}
+
+        with tempfile.NamedTemporaryFile() as binary, patch.dict(os.environ, {'LLAMA_SERVER': binary.name}), \
+                patch.object(chapter4.syn, 'verify_or_save_manifest', side_effect=capture), \
+                patch.object(chapter4, 'gpu_inventory', return_value=['Quadro RTX 8000, 610.57.04']):
+            for _ in range(2):
+                with self.assertRaises(Stop):
+                    self.study._reproduction_context({'hardware_snapshot': snapshot}, self.study.protocol, 'fixture', [])
+        self.assertEqual(manifests[0], manifests[1])
+        self.assertNotIn('nvidia_smi', manifests[0]['deviations']['hardware'])
+        self.assertEqual(manifests[0]['deviations']['hardware']['gpus'], ['Quadro RTX 8000, 610.57.04'])
+
+    def test_package_comparison_reads_local_builds(self):
+        packages = chapter4.installed_packages('Babel==2.11.0\nnumpy @ file:///croot/numpy_1/work\n# note\n')
+        self.assertEqual(packages, {'babel': '2.11.0', 'numpy': 'local build'})
 
 
 class ChangedAfterArchiveTests(unittest.TestCase):

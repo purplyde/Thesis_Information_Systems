@@ -56,6 +56,38 @@ def ids_in(path):
     return {r['sample_id'] for r in syn.read_jsonl(path)}
 
 
+def installed_packages(freeze_text):
+    """Map package name to version from pip freeze output, including 'name @ url' lines.
+
+    The frozen server environment lists most packages as local Conda builds ('name @ file://...'),
+    which carry no version number; those are kept as 'local build' so they are not mistaken for
+    missing packages.
+    """
+    packages = {}
+    for line in freeze_text.splitlines():
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        if '==' in line:
+            name, version = line.split('==', 1)
+        elif ' @ ' in line:
+            name, version = line.split(' @ ', 1)[0], 'local build'
+        else:
+            continue
+        packages[re.sub(r'[-_.]+', '-', name.strip()).lower()] = version.strip()
+    return packages
+
+
+def gpu_inventory():
+    """GPU names and driver versions; stable between sessions, unlike the full nvidia-smi output."""
+    try:
+        out = subprocess.run(['nvidia-smi', '--query-gpu=name,driver_version', '--format=csv,noheader'],
+                             capture_output=True, text=True, timeout=10, check=True).stdout
+    except (FileNotFoundError, subprocess.SubprocessError):
+        return None
+    return sorted(line.strip() for line in out.splitlines() if line.strip())
+
+
 def all_complete(folder, keys, ids):
     return all(ids_in(Path(folder) / key.replace(':', '__') / 'responses.jsonl') == ids for key in keys)
 
@@ -172,18 +204,21 @@ class Study:
             raise Skip('Local model runs need exactly one visible NVIDIA GPU with CUDA (the frozen run used a '
                        'Quadro RTX 8000). Run this notebook on the GPU server to execute them.')
         ensure_encoder_weights(self.root)
-        log = self.root / 'runs/notebook_logs/frozen_prepare.log'
-        log.parent.mkdir(parents=True, exist_ok=True)
         buffer = io.StringIO()
         capture = contextlib.redirect_stdout(buffer)
         ns, protocol, changes = frozen_source.load(self.root, stage='prepare', capture=capture)
-        log.write_text(buffer.getvalue())
+        # The tracked runs/notebook_logs/frozen_prepare.log belongs to the original run. A reproduction
+        # writes its own copy into its reproduction folder instead.
+        self._prepare_log = buffer.getvalue()
         try:
             ns['verify_frozen']()
             mode, reason = 'original', None
         except (AssertionError, RuntimeError, TypeError, OSError) as error:  # OSError: e.g. another account's unreadable llama-server
             mode, reason = 'reproduction', f'{type(error).__name__}: {error}'
         if mode == 'original':
+            log = self.root / 'runs/notebook_logs/frozen_prepare.log'
+            log.parent.mkdir(parents=True, exist_ok=True)
+            log.write_text(self._prepare_log)
             self.context = {'ns': ns, 'protocol': protocol, 'profiles': syn.local_profiles(protocol),
                             'verify': ns['verify_frozen'], 'mode': 'original', 'prefix': None,
                             'execution': 'Frozen code from chapter4_frozen.py; verify_frozen() passed before and after; '
@@ -239,11 +274,16 @@ class Study:
             raise RuntimeError(f'Frozen inputs differ, so this would not be the same experiment: {mismatched}')
         frozen_binary = sorted(set(protocol['binary_sha256'].values()))
         actual_binary = frozen_source.sha(binary) if binary.is_file() else None
-        current = dict(x.split('==', 1) for x in subprocess.check_output(
-            [sys.executable, '-m', 'pip', 'freeze'], text=True).splitlines() if '==' in x)
-        frozen = dict(x.split('==', 1) for x in protocol['environment'].splitlines() if '==' in x)
+        current = installed_packages(subprocess.check_output([sys.executable, '-m', 'pip', 'freeze'], text=True))
+        frozen = installed_packages(protocol['environment'])
         packages = {k: {'frozen': frozen.get(k), 'here': current.get(k)}
                     for k in sorted(set(frozen) | set(current)) if frozen.get(k) != current.get(k)}
+        # The manifest must stay identical between sessions so an interrupted run can resume. Changing
+        # telemetry (nvidia-smi readings) and the session's own details go to sessions.jsonl instead.
+        hardware = ns['hardware_snapshot']()
+        stable_hardware = {k: v for k, v in hardware.items() if k != 'nvidia_smi'}
+        stable_hardware['gpus'] = gpu_inventory()
+        builds = [json.loads(p.read_text()) for p in sorted((root / '.runtime').glob('*/source_build.json'))]
         manifest = {
             'mode': 'reproduction', 'study_id': STUDY_ID, 'host': platform.node(),
             'why_not_original': reason,
@@ -254,11 +294,16 @@ class Study:
                                   'prompts, grammar, chat template, backend patch and study code',
             'deviations': {'llama_server_sha256': None if actual_binary in frozen_binary else
                            {'frozen': frozen_binary, 'here': actual_binary},
-                           'llama_server_source_builds': source_builds,
-                           'python_packages': packages, 'hardware': ns['hardware_snapshot'](),
+                           'llama_server_source_builds': builds,
+                           'python_packages': packages, 'hardware': stable_hardware,
                            'frozen_code_rewrites_restored': [c['path'] for c in changes]},
         }
-        syn.verify_or_save_manifest(root / 'runs' / self.reproduction_phase / 'manifest.json', manifest)
+        folder = root / 'runs' / self.reproduction_phase
+        syn.verify_or_save_manifest(folder / 'manifest.json', manifest)
+        with (folder / 'sessions.jsonl').open('a') as stream:
+            stream.write(json.dumps({'started_at': now(), 'hardware_snapshot': hardware,
+                                     'built_this_session': source_builds}) + '\n')
+        (folder / 'frozen_prepare.log').write_text(self._prepare_log)
         say(f'Setup differs from the frozen run ({reason}).')
         say(f'Running in reproduction mode; results go to runs/{self.reproduction_phase}/. '
             f'Differences are recorded in runs/{self.reproduction_phase}/manifest.json.')
