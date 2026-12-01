@@ -1,0 +1,169 @@
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+test: api:zs_enforced (4067 cases, resume enabled)
+api:zs_enforced 100 / 4067
+api:zs_enforced 200 / 4067
+api:zs_enforced 300 / 4067
+api:zs_enforced 400 / 4067
+api:zs_enforced 500 / 4067
+api:zs_enforced 600 / 4067
+api:zs_enforced 700 / 4067
+api:zs_enforced 800 / 4067
+api:zs_enforced 900 / 4067
+api:zs_enforced 1000 / 4067
+api:zs_enforced 1100 / 4067
+api:zs_enforced 1200 / 4067
+api:zs_enforced 1300 / 4067
+api:zs_enforced 1400 / 4067
+api:zs_enforced 1500 / 4067
+api:zs_enforced 1600 / 4067
+api:zs_enforced 1700 / 4067
+api:zs_enforced 1800 / 4067
+api:zs_enforced 1900 / 4067
+Paused after a transport error; inspect the saved response: HTTPError
+
+Resume 2026-10-27T20:26:32.419622+00:00: preserve 1947 first attempts including the HTTP 503; continue at next unsubmitted case.
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+test: api:zs_enforced (4067 cases, resume enabled)
+api:zs_enforced 2000 / 4067
+api:zs_enforced 2100 / 4067
+api:zs_enforced 2200 / 4067
+api:zs_enforced 2300 / 4067
+api:zs_enforced 2400 / 4067
+api:zs_enforced 2500 / 4067
+api:zs_enforced 2600 / 4067
+api:zs_enforced 2700 / 4067
+api:zs_enforced 2800 / 4067
+api:zs_enforced 2900 / 4067
+api:zs_enforced 3000 / 4067
+api:zs_enforced 3100 / 4067
+api:zs_enforced 3200 / 4067
+api:zs_enforced 3300 / 4067
+api:zs_enforced 3400 / 4067
+api:zs_enforced 3500 / 4067
+api:zs_enforced 3600 / 4067
+api:zs_enforced 3700 / 4067
+api:zs_enforced 3800 / 4067
+api:zs_enforced 3900 / 4067
+api:zs_enforced 4000 / 4067
+test: api:five_enforced (4067 cases, resume enabled)
+api:five_enforced 100 / 4067
+api:five_enforced 200 / 4067
+api:five_enforced 300 / 4067
+api:five_enforced 400 / 4067
+api:five_enforced 500 / 4067
+api:five_enforced 600 / 4067
+api:five_enforced 700 / 4067
+api:five_enforced 800 / 4067
+api:five_enforced 900 / 4067
+api:five_enforced 1000 / 4067
+api:five_enforced 1100 / 4067
+api:five_enforced 1200 / 4067
+api:five_enforced 1300 / 4067
+api:five_enforced 1400 / 4067
+api:five_enforced 1500 / 4067
+api:five_enforced 1600 / 4067
+api:five_enforced 1700 / 4067
+api:five_enforced 1800 / 4067
+api:five_enforced 1900 / 4067
+api:five_enforced 2000 / 4067
+api:five_enforced 2100 / 4067
+api:five_enforced 2200 / 4067
+api:five_enforced 2300 / 4067
+api:five_enforced 2400 / 4067
+Paused after a transport error; inspect the saved response: HTTPError
+
+Supervised resume 2026-10-27T22:47:19.406867+00:00: 6543 first attempts preserved; continue with unsubmitted cases.
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+test: api:zs_enforced (4067 cases, resume enabled)
+test: api:five_enforced (4067 cases, resume enabled)
+api:five_enforced 2500 / 4067
+api:five_enforced 2600 / 4067
+api:five_enforced 2700 / 4067
+api:five_enforced 2800 / 4067
+api:five_enforced 2900 / 4067
+api:five_enforced 3000 / 4067
+api:five_enforced 3100 / 4067
+api:five_enforced 3200 / 4067
+api:five_enforced 3300 / 4067
+api:five_enforced 3400 / 4067
+api:five_enforced 3500 / 4067
+Paused after a transport error; inspect the saved response: HTTPError
+
+Supervised resume 2026-10-27T23:11:27.230482+00:00: 7569 first attempts preserved; continue with unsubmitted cases.
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+test: api:zs_enforced (4067 cases, resume enabled)
+test: api:five_enforced (4067 cases, resume enabled)
+api:five_enforced 3600 / 4067
+api:five_enforced 3700 / 4067
+api:five_enforced 3800 / 4067
+api:five_enforced 3900 / 4067
+api:five_enforced 4000 / 4067
+test: api:zs_prompt_only (4067 cases, resume enabled)
+api:zs_prompt_only 100 / 4067
+api:zs_prompt_only 200 / 4067
+api:zs_prompt_only 300 / 4067
+Paused after a transport error; inspect the saved response: HTTPError
+
+Supervised resume 2026-10-27T23:38:31.576008+00:00: 8468 first attempts preserved; continue with unsubmitted cases.
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+test: api:zs_enforced (4067 cases, resume enabled)
+test: api:five_enforced (4067 cases, resume enabled)
+test: api:zs_prompt_only (4067 cases, resume enabled)
+api:zs_prompt_only 400 / 4067
+api:zs_prompt_only 500 / 4067
+api:zs_prompt_only 600 / 4067
+api:zs_prompt_only 700 / 4067
+api:zs_prompt_only 800 / 4067
+api:zs_prompt_only 900 / 4067
+api:zs_prompt_only 1000 / 4067
+api:zs_prompt_only 1100 / 4067
+api:zs_prompt_only 1200 / 4067
+api:zs_prompt_only 1300 / 4067
+api:zs_prompt_only 1400 / 4067
+api:zs_prompt_only 1500 / 4067
+api:zs_prompt_only 1600 / 4067
+api:zs_prompt_only 1700 / 4067
+api:zs_prompt_only 1800 / 4067
+api:zs_prompt_only 1900 / 4067
+api:zs_prompt_only 2000 / 4067
+api:zs_prompt_only 2100 / 4067
+api:zs_prompt_only 2200 / 4067
+api:zs_prompt_only 2300 / 4067
+api:zs_prompt_only 2400 / 4067
+api:zs_prompt_only 2500 / 4067
+api:zs_prompt_only 2600 / 4067
+api:zs_prompt_only 2700 / 4067
+api:zs_prompt_only 2800 / 4067
+api:zs_prompt_only 2900 / 4067
+api:zs_prompt_only 3000 / 4067
+api:zs_prompt_only 3100 / 4067
+api:zs_prompt_only 3200 / 4067
+api:zs_prompt_only 3300 / 4067
+api:zs_prompt_only 3400 / 4067
+api:zs_prompt_only 3500 / 4067
+api:zs_prompt_only 3600 / 4067
+api:zs_prompt_only 3700 / 4067
+api:zs_prompt_only 3800 / 4067
+api:zs_prompt_only 3900 / 4067
+api:zs_prompt_only 4000 / 4067
+Completed stage: evaluate

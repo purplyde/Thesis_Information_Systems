@@ -1,0 +1,14 @@
+{
+  "upstream": "microsoft/phi-4",
+  "upstream_revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+  "artifact": {
+    "repo": "bartowski/phi-4-GGUF",
+    "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+    "files": [
+      "phi-4-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/SCRATCH/codema-models/phi4/phi-4-Q4_K_M.gguf": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+  }
+}

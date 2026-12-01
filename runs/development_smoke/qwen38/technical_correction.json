@@ -1,0 +1,18 @@
+{
+  "observed_defect": "Raw GBNF forced JSON into the pre-opened reasoning channel; all six enforced final content fields were empty.",
+  "remedy": "Use response_format json_schema so the runtime applies the same intent schema to final content while preserving native reasoning.",
+  "changed_settings": [
+    "enforcement_field: grammar -> response_format"
+  ],
+  "semantic_prompt_changed": false,
+  "artifact_changed": false,
+  "reasoning_mode_changed": false,
+  "first_attempt_preserved": "first_attempt/",
+  "verification": {
+    "status": "tested",
+    "n_requests": 9,
+    "valid_final_answers": 9,
+    "server_stopped": true,
+    "native_reasoning_present": true
+  }
+}

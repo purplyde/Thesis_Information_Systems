@@ -1,0 +1,22 @@
+{
+  "api:zs_enforced": {
+    "independent_sklearn_accuracy": 0.8136363636363636,
+    "independent_sklearn_macro_f1": 0.8411958000585938,
+    "matches_frozen_metrics": true
+  },
+  "api:five_enforced": {
+    "independent_sklearn_accuracy": 0.823051948051948,
+    "independent_sklearn_macro_f1": 0.8498617121445933,
+    "matches_frozen_metrics": true
+  },
+  "api:zs_prompt_only": {
+    "independent_sklearn_accuracy": 0.7892857142857143,
+    "independent_sklearn_macro_f1": 0.8294369829741517,
+    "matches_frozen_metrics": true
+  },
+  "ledger_records": 12201,
+  "usage_unknown_n": 4,
+  "known_cost_usd_before_tax": 3.4734538000000295,
+  "protected_files_unchanged": 120,
+  "original_raw_local_results_unchanged": true
+}

@@ -1,0 +1,13 @@
+...........................
+----------------------------------------------------------------------
+Ran 27 tests in 0.484s
+
+OK
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+GPT-6.1 Sol skipped by execution switch; saved API results remain available for analysis.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+Protocol frozen: /tmp/tmp3yw16bos/runs/fixture/protocol.json
+Pilot completed. Inspect logs and complete technical checks: /tmp/tmp2wychy82/runs/pilot/technical_review_initial.json
+Pilot completed. Inspect logs and complete technical checks: /tmp/tmp2wychy82/runs/pilot/technical_review_initial.json

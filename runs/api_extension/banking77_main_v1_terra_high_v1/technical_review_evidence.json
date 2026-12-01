@@ -1,0 +1,1492 @@
+{
+  "reviewed_at": "2026-10-28T14:05:44.812597+00:00",
+  "reviewer": "Codex technical evidence review",
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "review_script_sha256": "e2964a027e270294cd101d0cdd407c1d53723d55233bc5c7c2aae5254246005e",
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "high",
+  "deadline_signal_verified_on_macOS": true,
+  "provider_resources": "Unobserved; no provider load, RAM, VRAM, power or energy claim.",
+  "classification_accuracy_is_not_a_technical_gate": true,
+  "profiles": {
+    "api:zs_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 19,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 11
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.8190427504887339,
+      "p95_latency_s": 5.002638587195543,
+      "responses_sha256": "eb11e786b06fdddfd446f057223063573e1faa5b16d4a0fb58fe5ff525f044b2",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.0098628
+    },
+    "api:five_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 17,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 9
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.6357098124863114,
+      "p95_latency_s": 3.932219247933245,
+      "responses_sha256": "25760463b73aa2dcaeb768493649f522557fb308d301a702ef8980c43ecf4bfe",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.011445
+    },
+    "api:zs_prompt_only": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 18,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 10
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.3108482499956153,
+      "p95_latency_s": 3.5644133080582843,
+      "responses_sha256": "64e3abd4ee6138c08f8c8f8355d8eef1c89176b40eebbf38074b4d59005114b8",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.008464600000000001
+    }
+  },
+  "request_ledger": [
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_02384",
+      "request_id": "req_4de39fa074b14e11965612dbff59aad4",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0023915,
+      "usage": {
+        "input_tokens": 1848,
+        "input_tokens_details": {
+          "cache_write_tokens": 1794,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1794
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1867
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_00176",
+      "request_id": "req_ee665ca65512412784d2b499f4b7da77",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00036869999999999996,
+      "usage": {
+        "input_tokens": 1823,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 50,
+        "output_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "total_tokens": 1873
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_04606",
+      "request_id": "req_a5e9359a6e87476c8311979623eb8608",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0015427000000000001,
+      "usage": {
+        "input_tokens": 1812,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 287,
+        "output_tokens_details": {
+          "reasoning_tokens": 269
+        },
+        "total_tokens": 2099
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_03737",
+      "request_id": "req_d45cee1162bb4f6fb158bee521ac11af",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00019969999999999998,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 18,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1832
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0040",
+      "request_id": "req_6f6e503a0f7c43eebb77f4b2f29c8108",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0002047,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1833
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_01091",
+      "request_id": "req_3ebdd637dbcb4da383f94b0b22f29d90",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004477,
+      "usage": {
+        "input_tokens": 1817,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 47
+        },
+        "total_tokens": 1884
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_09792",
+      "request_id": "req_8e052a1df7384f36825bb1d6ef1c68af",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0001947,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1831
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_00649",
+      "request_id": "req_cd68196d363a4eb68b821599dc1e4874",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0002037,
+      "usage": {
+        "input_tokens": 1818,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 18,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1836
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_09673",
+      "request_id": "req_4a619f5c280a4d50b37fe8445fafa340",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0015387,
+      "usage": {
+        "input_tokens": 1823,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 284,
+        "output_tokens_details": {
+          "reasoning_tokens": 263
+        },
+        "total_tokens": 2107
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0048",
+      "request_id": "req_ace0735657614e9393abf191b524adfa",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0002037,
+      "usage": {
+        "input_tokens": 1813,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1832
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0000",
+      "request_id": "req_c791a583056740248e5b4c10a29352b6",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00020869999999999998,
+      "usage": {
+        "input_tokens": 1818,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1837
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_03484",
+      "request_id": "req_465e699ec6f24a708f450ada71ae4f0a",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0002217,
+      "usage": {
+        "input_tokens": 1826,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 20,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1846
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0059",
+      "request_id": "req_eea50827a3f74a49b70aa014d1fbd05a",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0002117,
+      "usage": {
+        "input_tokens": 1821,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1840
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0024",
+      "request_id": "req_5dd48496197e4b0d98ddadf2f2bbf4af",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00037769999999999997,
+      "usage": {
+        "input_tokens": 1817,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 53,
+        "output_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "total_tokens": 1870
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0008",
+      "request_id": "req_ca5d228057f6480ba039d9b71f06baec",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003097,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 40,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 1854
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_05639",
+      "request_id": "req_507e1a5c512b46cba56a1c2bf3644977",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00031969999999999996,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 1856
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_02972",
+      "request_id": "req_e8ea814679034ad28697e42d2f807908",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00020869999999999998,
+      "usage": {
+        "input_tokens": 1818,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1837
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0013",
+      "request_id": "req_653dccb6ccf0414f858be66ee65f2477",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00030869999999999997,
+      "usage": {
+        "input_tokens": 1813,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 40,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 1853
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "banking77_train_03150",
+      "request_id": "req_5a600f3e32cc4f0c9400a20a81f5b1f9",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0001947,
+      "usage": {
+        "input_tokens": 1814,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1831
+      }
+    },
+    {
+      "profile": "api:zs_enforced",
+      "sample_id": "clinc150_oos_val_0094",
+      "request_id": "req_7bfe15650d9e49aa935c0f6fba0ef9f1",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00020569999999999999,
+      "usage": {
+        "input_tokens": 1815,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1834
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_02384",
+      "request_id": "req_7eb5a077f8694a28b6780cc2162e742f",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004257,
+      "usage": {
+        "input_tokens": 2035,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2054
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_00176",
+      "request_id": "req_c6be46be9665408aa9d456a17df99df7",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0005807000000000001,
+      "usage": {
+        "input_tokens": 2010,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 55,
+        "output_tokens_details": {
+          "reasoning_tokens": 36
+        },
+        "total_tokens": 2065
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_04606",
+      "request_id": "req_76396bf944f64a3fbaee24fcb884a711",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0019797,
+      "usage": {
+        "input_tokens": 1999,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 337,
+        "output_tokens_details": {
+          "reasoning_tokens": 316
+        },
+        "total_tokens": 2336
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_03737",
+      "request_id": "req_9541761ce10d4e88bd3b7393d42c6099",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00038669999999999997,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 18,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2019
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0040",
+      "request_id": "req_de7bd2e780554b3fa0896d7b4374667f",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003917,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2020
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_01091",
+      "request_id": "req_6a10c8e02caa482a969b26896959e049",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0005397,
+      "usage": {
+        "input_tokens": 2004,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 48,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 2052
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_09792",
+      "request_id": "req_81f102c4e6f04523bd5078c79fc526b6",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003817,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2018
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_00649",
+      "request_id": "req_75c3e885fc2c45d9a3cfbf30f7b5dd15",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003907,
+      "usage": {
+        "input_tokens": 2005,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 18,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2023
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_09673",
+      "request_id": "req_f3b641c643ca45a2be4d803b6d08790f",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0014607,
+      "usage": {
+        "input_tokens": 2010,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 231,
+        "output_tokens_details": {
+          "reasoning_tokens": 212
+        },
+        "total_tokens": 2241
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0048",
+      "request_id": "req_93386a2807f74442adb89a88d05a7084",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003907,
+      "usage": {
+        "input_tokens": 2000,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2019
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0000",
+      "request_id": "req_c47925bb0aef4213b863d71d95ac7268",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0005507,
+      "usage": {
+        "input_tokens": 2005,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 50,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 2055
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_03484",
+      "request_id": "req_4499f4016abd43e7a1216cf28034ef52",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004087,
+      "usage": {
+        "input_tokens": 2013,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 20,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2033
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0059",
+      "request_id": "req_bf0cb798ac1b400696884c53ea0e47d2",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003987,
+      "usage": {
+        "input_tokens": 2008,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2027
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0024",
+      "request_id": "req_be3a9cc357c84032ac560f7496d8e5b4",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0005897000000000001,
+      "usage": {
+        "input_tokens": 2004,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 37
+        },
+        "total_tokens": 2062
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0008",
+      "request_id": "req_c962e7b5247344e6b1111df1a84b1466",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003917,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2020
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_05639",
+      "request_id": "req_7cf4a62c9a744d2f85a56157db1c3fa3",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004717,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 35,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 2036
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_02972",
+      "request_id": "req_1902990fcd104ba3ada07bbf4e1f3e7b",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00039569999999999997,
+      "usage": {
+        "input_tokens": 2005,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 19,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2024
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0013",
+      "request_id": "req_d71dc5c1fae94d9282c64fe426d862c0",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004607,
+      "usage": {
+        "input_tokens": 2000,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 33,
+        "output_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "total_tokens": 2033
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_train_03150",
+      "request_id": "req_518822f3216f4abd9e240c61503d6cb8",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0003817,
+      "usage": {
+        "input_tokens": 2001,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 17,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2018
+      }
+    },
+    {
+      "profile": "api:five_enforced",
+      "sample_id": "clinc150_oos_val_0094",
+      "request_id": "req_598cb7d5b2a449889eb5f12841c4d3e9",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0004677,
+      "usage": {
+        "input_tokens": 2002,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1794
+        },
+        "output_tokens": 34,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 2036
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_02384",
+      "request_id": "req_522c848038ac4c05a2d3d6b2fe237616",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00182275,
+      "usage": {
+        "input_tokens": 1417,
+        "input_tokens_details": {
+          "cache_write_tokens": 1363,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1363
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1430
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_00176",
+      "request_id": "req_36fd357286604129ae3c3b62e198bda7",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00037214999999999997,
+      "usage": {
+        "input_tokens": 1392,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 55,
+        "output_tokens_details": {
+          "reasoning_tokens": 42
+        },
+        "total_tokens": 1447
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_04606",
+      "request_id": "req_c41dced5034e4a93a06452f1f33dcd1a",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.0012461500000000001,
+      "usage": {
+        "input_tokens": 1381,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 232,
+        "output_tokens_details": {
+          "reasoning_tokens": 217
+        },
+        "total_tokens": 1613
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_03737",
+      "request_id": "req_bc2e15d236554d8fabde51b39f0ae71f",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00014815,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1395
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0040",
+      "request_id": "req_6d0e3bc69a53417da821793e0cda3522",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00015315,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1396
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_01091",
+      "request_id": "req_58161c03de0e4bb18b60e7e1958e3491",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00043115,
+      "usage": {
+        "input_tokens": 1386,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "reasoning_tokens": 54
+        },
+        "total_tokens": 1454
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_09792",
+      "request_id": "req_f6940cf5079d4abb8b3a8869c776359a",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00014315,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 11,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1394
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_00649",
+      "request_id": "req_62ed96a0ac4b41e49c7782511735abb6",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00015215,
+      "usage": {
+        "input_tokens": 1387,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 12,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1399
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_09673",
+      "request_id": "req_2d99484eab2f47e594adfa2401c4bd74",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00174215,
+      "usage": {
+        "input_tokens": 1392,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 329,
+        "output_tokens_details": {
+          "reasoning_tokens": 314
+        },
+        "total_tokens": 1721
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0048",
+      "request_id": "req_a0428c8e600d497b84f1f573266f3b6e",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00015215,
+      "usage": {
+        "input_tokens": 1382,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1395
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0000",
+      "request_id": "req_7e5483dfe0554bc1afc51330bd63fd8d",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00027715,
+      "usage": {
+        "input_tokens": 1387,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 37,
+        "output_tokens_details": {
+          "reasoning_tokens": 22
+        },
+        "total_tokens": 1424
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_03484",
+      "request_id": "req_a26728312998498fbc1314af4d966ea9",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00017015000000000002,
+      "usage": {
+        "input_tokens": 1395,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 14,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1409
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0059",
+      "request_id": "req_013711d833a54ea5a70a5378876353bb",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00016015000000000002,
+      "usage": {
+        "input_tokens": 1390,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1403
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0024",
+      "request_id": "req_d46c201aa2b346708c95e766b65e80c9",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00030115,
+      "usage": {
+        "input_tokens": 1386,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "total_tokens": 1428
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0008",
+      "request_id": "req_3c8799e0a3c74614bc9e22885a0ad3c0",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00022815000000000002,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 28,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 1411
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_05639",
+      "request_id": "req_8f3920e6cf9849cbae09f62fd4bbf328",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00023315,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 29,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 1412
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_02972",
+      "request_id": "req_a966fc9eec034f39a0829dcdfcb8c7a4",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00015715,
+      "usage": {
+        "input_tokens": 1387,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1400
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0013",
+      "request_id": "req_6a93535f91084096ba1e9d3ec2f02f59",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00027715,
+      "usage": {
+        "input_tokens": 1382,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 38,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 1420
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_train_03150",
+      "request_id": "req_0781b310f5cc4fcca882f9582241f296",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00014315,
+      "usage": {
+        "input_tokens": 1383,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 11,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1394
+      }
+    },
+    {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "clinc150_oos_val_0094",
+      "request_id": "req_7db39dae415e474da83554822d911fca",
+      "usage_known": true,
+      "cost_usd_before_tax": 0.00015415,
+      "usage": {
+        "input_tokens": 1384,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 1363
+        },
+        "output_tokens": 13,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1397
+      }
+    }
+  ],
+  "tokens": {
+    "ordinary_input": 5198,
+    "cache_reads": 95863,
+    "cache_writes": 3157,
+    "output_including_reasoning": 3167
+  },
+  "known_cost_usd_before_tax": 0.029772400000000004,
+  "cost_is_account_verified": true,
+  "cost_note": "Calculated from saved usage at standard rates, before tax; invoice reconciliation pending. Reasoning is included in output, never added twice.",
+  "technical_review_passed": true
+}

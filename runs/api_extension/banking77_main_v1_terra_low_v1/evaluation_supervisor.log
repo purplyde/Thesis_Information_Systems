@@ -1,0 +1,8 @@
+Supervisor: worker 81195 running from 6543 saved attempts.
+Supervisor: waiting 60s after recorded HTTP 503; failed cases will not be retried.
+Supervisor: worker 82188 running from 7569 saved attempts.
+Supervisor stopped: No new recorded HTTP 503; inspect the stopped runner.
+
+Starting recovery policy v2 2026-10-27T23:38:30.719924+00:00: confirmed HTTP 500 server_error and HTTP 503; no case retries.
+Supervisor: worker 83576 running from 8468 saved attempts.
+Supervisor: full evaluation completed; every planned case has a first-attempt record.

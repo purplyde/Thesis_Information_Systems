@@ -1,0 +1,10 @@
+Parent protocol verified: 2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f
+Terra only: 60 pilot + 12201 final requests.
+API key configured: True
+Account prices verified: True
+Separate output folder: /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1
+pilot: api:zs_enforced (20 cases, resume enabled)
+pilot: api:five_enforced (20 cases, resume enabled)
+pilot: api:zs_prompt_only (20 cases, resume enabled)
+Pilot complete. Inspect requests, payloads, usage and termination, then complete /Users/havin/CodeMA/runs/api_extension/banking77_main_v1_terra_low_v1/technical_review.json.
+Completed stage: pilot

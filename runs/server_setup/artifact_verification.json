@@ -1,0 +1,95 @@
+[
+  {
+    "id": "ministral3",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "phi4",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "phi-4-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "magistral",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "exaone4",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "EXAONE-4.0-32B-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "qwen38",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "muse",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "scout",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      },
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  },
+  {
+    "id": "gptoss",
+    "revision_verified": true,
+    "files": [
+      {
+        "name": "gpt-oss-120b-MXFP4.gguf",
+        "size_matches": true,
+        "sha256_matches": true
+      }
+    ]
+  }
+]

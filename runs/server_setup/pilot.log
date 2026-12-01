@@ -1,0 +1,40 @@
+Matplotlib created a temporary cache directory at /tmp/matplotlib-dvy__i_0 because the default path (/home/RDC/akdaghav/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Stage: pilot; GPT-6.1 Sol calls enabled: False; Python: /home/RDC/akdaghav/CodeMA/ma_env/bin/python; outputs: /home/RDC/akdaghav/CodeMA/results/chapter4
+            id  ...  deployment
+0      llama32  ...  university
+1   ministral3  ...  university
+2         phi4  ...  university
+3    magistral  ...  university
+4       qwen38  ...  university
+5         muse  ...  university
+6      exaone4  ...  university
+7        scout  ...  university
+8       gptoss  ...  university
+9          api  ...    external
+10     encoder  ...  university
+
+[11 rows x 4 columns]
+                         partition     n
+0                  BANKING77 train  8002
+1             BANKING77 validation  2001
+2                   BANKING77 test  3080
+3  CLINC OOS validation candidates   100
+4        CLINC OOS test candidates  1000
+Annotation: complete ; confirmed validation/test: 100 987
+               sample_id  ...                                               text
+0  banking77_train_00171  ...  Can I add a card that I just found (again) to ...
+1  banking77_train_09759  ...  Apple pay is not accepting my American Express...
+2  banking77_train_00603  ...  Why is there an extra pound charge that is pen...
+3  banking77_train_03756  ...           I need to change my contact information.
+4  banking77_train_05658  ...  I think there has been a mistake with my transfer
+
+[5 rows x 3 columns]
+Constructed validator, metric-denominator and threshold checks passed.
+Traceback (most recent call last):
+  File "/home/RDC/akdaghav/CodeMA/runs/server_setup/notebook_code.py", line 1294, in <module>
+    elif STAGE=="pilot": run_pilot()
+                         ^^^^^^^^^^^
+  File "/home/RDC/akdaghav/CodeMA/runs/server_setup/notebook_code.py", line 783, in run_pilot
+    assert FINAL_ANNOTATIONS is not None and CFG['definitions_reviewed'], 'Finish annotation and definition review first.'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Finish annotation and definition review first.

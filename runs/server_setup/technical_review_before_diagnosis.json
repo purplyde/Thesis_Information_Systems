@@ -1,0 +1,541 @@
+{
+  "cycle": "initial",
+  "cases": {
+    "ids": [
+      "banking77_train_02384",
+      "banking77_train_00176",
+      "banking77_train_04606",
+      "banking77_train_03737",
+      "clinc150_oos_val_0040",
+      "banking77_train_01091",
+      "banking77_train_09792",
+      "banking77_train_00649",
+      "banking77_train_09673",
+      "clinc150_oos_val_0048",
+      "clinc150_oos_val_0000",
+      "banking77_train_03484",
+      "clinc150_oos_val_0059",
+      "clinc150_oos_val_0024",
+      "clinc150_oos_val_0008",
+      "banking77_train_05639",
+      "banking77_train_02972",
+      "clinc150_oos_val_0013",
+      "banking77_train_03150",
+      "clinc150_oos_val_0094"
+    ],
+    "shortages": {
+      "banking": 0,
+      "unrelated": 0
+    },
+    "oos_actual": 8,
+    "seed": 42
+  },
+  "profiles": {
+    "encoder_42:encoder": {
+      "fingerprint": "e8d71d910798924de2de3738f7109da73c7d42f7e24023cc27257077eac8bc9a",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      }
+    },
+    "llama32:zs_enforced": {
+      "fingerprint": "d05f63940160d783c926e0a8da865ebc0749d3fb57616340289b454fba9ca677",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 11,
+        "valid_correct": 9
+      }
+    },
+    "llama32:five_enforced": {
+      "fingerprint": "fcc62b2e691fae65621df148acd30e6a639303858287f35e99988a2fc814223d",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 10,
+        "valid_correct": 10
+      }
+    },
+    "llama32:zs_prompt_only": {
+      "fingerprint": "5e475d2357056c7debeed15acc2093cbb2b24b75c3e4516630207bf4a878e5fd",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 8,
+        "json_parse_failure": 3,
+        "valid_correct": 6,
+        "schema_violation": 3
+      }
+    },
+    "gptoss:zs_enforced": {
+      "fingerprint": "c15771ee44f277a1feeaf458856bf13151764f87ed4f47083c1bfabcaa7f36b2",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "gptoss:five_enforced": {
+      "fingerprint": "44139baee0bfd9f20b3f88158f1cb3a713172b21c543ce5150b57049675b5a30",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      }
+    },
+    "gptoss:zs_prompt_only": {
+      "fingerprint": "94a9af379479a5cb41ffcabb8097733320ce557289fb8d878dc3efc25d46e396",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": false
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 15,
+        "valid_incorrect": 1,
+        "transport_failure": 4
+      }
+    },
+    "ministral3:zs_enforced": {
+      "fingerprint": "71334744504532e08adf0dc653bbeb60d49380df5799c462830a216734eb4707",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 16,
+        "valid_incorrect": 4
+      }
+    },
+    "ministral3:five_enforced": {
+      "fingerprint": "9eb01db1243ca95dc76c720bae507b54ea7605fa9214a0d1c8c043f9ebbbc80d",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 15,
+        "valid_incorrect": 5
+      }
+    },
+    "ministral3:zs_prompt_only": {
+      "fingerprint": "70a0ab1b08bd106a8c3a228bdd58ad2f91eb035d761a43b5e26f9503c8b74d45",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "json_parse_failure": 20
+      }
+    },
+    "phi4:zs_enforced": {
+      "fingerprint": "f7e2cb2401d54e0f844534d61e4f9426a1868e46acb7338f86fcc6409ddda68a",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 4,
+        "valid_correct": 16
+      }
+    },
+    "phi4:five_enforced": {
+      "fingerprint": "1e83601d0e8cf6e4f44cb374623e5e25bac04fc189bcdef80060caaee90799f0",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      }
+    },
+    "phi4:zs_prompt_only": {
+      "fingerprint": "0b4b0af9666ec190f2d1dc0fe02916a2cf10491ec0ea43581e1f06486b8566a6",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "json_parse_failure": 20
+      }
+    },
+    "magistral:zs_enforced": {
+      "fingerprint": "4790e1409cbe804e0648c69ebbe1e7e0be4447a857db0bfe64c95bfa7c830faa",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      }
+    },
+    "magistral:five_enforced": {
+      "fingerprint": "b488a7ed011b55e6b450c9aac554e162421cda3bad6a757e3662044ca234c8bd",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      }
+    },
+    "magistral:zs_prompt_only": {
+      "fingerprint": "7dab41b259bcc448c09f1c44edd2e63063d8f4c25f8912853b0d99a3700326de",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      }
+    },
+    "qwen38:zs_enforced": {
+      "fingerprint": "eb17316b8c6a8401a3aabf0b58defd316a8cdce514d84887df9b9af63bdb62d2",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "qwen38:five_enforced": {
+      "fingerprint": "9398d2a7c5a591eca3775ada68a4be7ddce9786eed1f6f55a2bcc6b2ca5621e3",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      }
+    },
+    "qwen38:zs_prompt_only": {
+      "fingerprint": "665608e477067e3ef53d1dda183eee34baca3c9db2f7995717b12c2b57343476",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "muse:zs_enforced": {
+      "fingerprint": "d34fe94bd57590c7d54dd0711efb1617abf8b65ea6a6522e78546af9fee0e5c5",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "muse:five_enforced": {
+      "fingerprint": "6970dc7c226b49a381a07a92f133e7d303392cae495aa9c78b49ef69949bfe23",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      }
+    },
+    "muse:zs_prompt_only": {
+      "fingerprint": "00be3cac570b1418ea67ca5c8c6e9458174b08741c2bd282459faa0a1003f599",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "exaone4:zs_enforced": {
+      "fingerprint": "dde1b6fb7577e31555e759adaceeaf134e87f67c3f5162b0674077f6b8bcc50b",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": false,
+        "termination": true,
+        "logging": true,
+        "token_accounting": false
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 15,
+        "valid_correct": 4,
+        "timeout": 1
+      }
+    },
+    "exaone4:five_enforced": {
+      "fingerprint": "728fa4312ef00886a039f09819f4be87e9c97a659ae5d7e3ef336580bc668615",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_incorrect": 13,
+        "valid_correct": 7
+      }
+    },
+    "exaone4:zs_prompt_only": {
+      "fingerprint": "23e56ca1219e225ac3592313894a72a261b7252e42a96c6f7ace2732aceb6357",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "json_parse_failure": 20
+      }
+    },
+    "scout:zs_enforced": {
+      "fingerprint": "79c24664dcfe369e0140a2535af32372ccb21c4e33a324ba99ee4a829fd2c285",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "scout:five_enforced": {
+      "fingerprint": "1b83cf8c83b76bfbfa19483a8b697932cae9a757aa3018b9736cc51ad7b231c2",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    },
+    "scout:zs_prompt_only": {
+      "fingerprint": "185725178552cdb538df3138bc7f4945240f67112b4beba69b394935bd890435",
+      "n": 20,
+      "reused": false,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex technical evidence review: saved requests, exact validation IDs, rendered/tokenized inputs, response payloads, usage, GPU process and managed-process exit checked. Incorrect predictions remain outcomes; prompt-only contract failures retained. See formal_pilot_progress.json for runtime evidence.",
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      }
+    }
+  },
+  "corrections": []
+}

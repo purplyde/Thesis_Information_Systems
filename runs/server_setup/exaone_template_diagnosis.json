@@ -1,0 +1,7 @@
+{
+  "defect": "Embedded continue drops the system iteration under installed minja; saved rendered inputs lack the system instructions.",
+  "remedy": "Equivalent control flow without continue; unchanged intended prompt bytes and reasoning markers.",
+  "verified_equivalent_to_original_jinja2": 60,
+  "source_sha256": "de64119ec8394ec3619221283a05fc8019c9a319cbdf2a471fe1ee8c36119616",
+  "corrected_sha256": "a6a5a0ca577d2351f974b76642b65cd5ae57b3ecce69839199c774fdf1bb7ec4"
+}

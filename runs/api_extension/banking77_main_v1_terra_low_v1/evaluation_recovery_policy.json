@@ -1,0 +1,99 @@
+{
+  "introduced_at": "2026-10-27T22:47:04.152552+00:00",
+  "reason": "Second observed HTTP 503 stopped the authorized evaluation; add bounded scheduling recovery outside the frozen runner.",
+  "authorization": "Existing direct user order to run the full Terra evaluation remains active; user reported recurring halts.",
+  "base_wait_seconds": 60,
+  "maximum_launches": 10,
+  "maximum_consecutive_503_stops_without_intervening_success": 3,
+  "failed_case_retries": 0,
+  "model_request_or_scoring_changes": false,
+  "classification_health_probes": 0,
+  "unknown_failed_usage": "Preserved as unknown, never zero",
+  "supervisor_sha256": "da162199b87807f392f187ef747d4e4e10cd3fccb6c60f315776cbb74b031779",
+  "checkpoint_before_supervision": {
+    "recorded": 6543,
+    "provider_completed": 6541,
+    "profiles": {
+      "api:zs_enforced": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4066,
+        "planned": 4067
+      },
+      "api:five_enforced": {
+        "recorded": 2476,
+        "submitted": 2476,
+        "provider_completed": 2475,
+        "planned": 4067
+      },
+      "api:zs_prompt_only": {
+        "recorded": 0,
+        "submitted": 0,
+        "provider_completed": 0,
+        "planned": 4067
+      }
+    },
+    "latest_failure": {
+      "profile": "api:five_enforced",
+      "sample_id": "banking77_test_01947",
+      "http_status": 503,
+      "ended_at": "2026-10-27T22:14:51.842439+00:00",
+      "payload": {
+        "error": {
+          "code": "server_is_overloaded",
+          "message": "Our servers are currently overloaded. Please try again later.",
+          "param": null,
+          "type": "service_unavailable_error"
+        }
+      }
+    }
+  },
+  "timing_note": "Recovery waits affect total elapsed run time; original per-attempt deadlines and latency measurements are unchanged.",
+  "version": 2,
+  "revised_at": "2026-10-27T23:38:21.414718+00:00",
+  "revision_date": "2026-10-28",
+  "revision_reason": "Inspected a saved HTTP 500 with error.type=server_error; extend bounded scheduling recovery to this confirmed server error. No request or scoring changes.",
+  "recognized_errors": [
+    "HTTP 503",
+    "HTTP 500 with error.type=server_error"
+  ],
+  "maximum_launches_scope": "Per supervisor session",
+  "checkpoint_before_revision": {
+    "recorded": 8468,
+    "provider_completed": 8464,
+    "profiles": {
+      "api:zs_enforced": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4066,
+        "planned": 4067
+      },
+      "api:five_enforced": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4065,
+        "planned": 4067
+      },
+      "api:zs_prompt_only": {
+        "recorded": 334,
+        "submitted": 334,
+        "provider_completed": 333,
+        "planned": 4067
+      }
+    },
+    "latest_failure": {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_test_00779",
+      "http_status": 500,
+      "ended_at": "2026-10-27T23:33:21.868907+00:00",
+      "payload": {
+        "error": {
+          "code": null,
+          "message": "The server had an error processing your request. Sorry about that! You can retry your request, or contact us through our help center at help.openai.com if you keep seeing this error. (Please include the request ID req_94cef4ec37b647a094487c1bc5ba59cd in your email.)",
+          "param": null,
+          "type": "server_error"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Verified api:zs_enforced 4067 unique ordered attempts
+Verified api:five_enforced 4067 unique ordered attempts
+Verified api:zs_prompt_only 4067 unique ordered attempts
+{
+  "complete": true,
+  "totals": {
+    "provider_completed": 12200,
+    "recorded": 12201,
+    "valid": 12200,
+    "usage_missing": 1,
+    "known_cost_usd_before_tax": 4.792697100000005
+  },
+  "http_failure_count": 1
+}

@@ -1,0 +1,28 @@
+{
+  "amendment_date": "2026-10-28",
+  "parent_study_id": "banking77_main_v1",
+  "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "baseline_extension_id": "banking77_main_v1_terra_low_v1",
+  "extension_id": "banking77_main_v1_terra_high_v1",
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "high",
+  "purpose": "Exploratory sensitivity analysis of reasoning effort, added after inspecting completed local and Terra-low test results. Does not replace the commercial reference or the original 29-comparison family.",
+  "authorized_change": "Prepare Terra high with the same documentation as Terra low. User explicitly reserves launch authorization until a subsequent direct go.",
+  "timing": "Chosen after test results and a descriptive error diagnosis were visible; this is not an original preregistered comparison or untouched test-set model selection.",
+  "single_request_change_from_low": "reasoning.effort: low -> high",
+  "preserved": "Same model alias, endpoint, prompts, five demonstrations, schema, validation/test cases and order, scoring, 4096 output-token budget, 120-second deadline, service tier, explicit caching, sequential execution, first-attempt/no-retry policy and standard token prices. All existing artifacts and frozen source files remain unchanged.",
+  "pilot_policy": "After direct go only: reuse the same 20 validation cases under three conditions (60 requests); audit technical compatibility and the hard deadline. Correctness is descriptive and is not a gate or tuning criterion. Do not silently increase the token budget or deadline if high reasoning exhausts them.",
+  "test_policy": "After the high pilot passes technical review and within the user's explicit launch authorization, run 4067 test cases under each of three conditions (12201 first attempts). Preserve errors and incomplete outcomes. No failed case is retried.",
+  "analysis_plan": "runs/api_extension/banking77_main_v1_terra_high_v1/ANALYSIS_PLAN.md",
+  "execution_policy": "Both pilot and test remain on hold until the user gives a subsequent direct go. execution_hold.json is a separate release record and is not automatically changed by setup or checks.",
+  "limitations": [
+    "Runs are sequential at different times using an unpinned alias; date/provider effects and stochastic variation are not experimentally eliminated.",
+    "The comparison estimates the observed configuration difference under fixed limits; it does not isolate a pure causal effect of internal reasoning.",
+    "Identically named effort levels do not represent equal compute across models.",
+    "No assumption that high improves accuracy, rejection balance or latency. Report all outcomes."
+  ],
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "https://developers.openai.com/api/docs/guides/reasoning"
+  ]
+}

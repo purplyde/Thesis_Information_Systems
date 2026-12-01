@@ -1,0 +1,12 @@
+{
+  "recorded_date": "2026-10-28",
+  "hold": false,
+  "authorized_stages": [
+    "pilot",
+    "evaluate"
+  ],
+  "direct_user_authorization": "Okay run the evaluation for 6.1 Terra High then and give me a command for the terminal to see the progress.",
+  "reason": "Released by the direct user order; full test remains gated by the high pilot technical review.",
+  "release_policy": "A subsequent direct user go must be recorded here with time, exact instruction and authorized stages before any live request. Setup, check, tests and offline analysis cannot release this hold.",
+  "released_at": "2026-10-28T14:03:19.752175+00:00"
+}

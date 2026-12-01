@@ -1,0 +1,11 @@
+{
+  "authorized_at": "2026-10-28T14:03:19.752175+00:00",
+  "direct_user_instruction": "Okay run the evaluation for 6.1 Terra High then and give me a command for the terminal to see the progress.",
+  "authorized_stages": [
+    "pilot",
+    "evaluate"
+  ],
+  "scope": "Run and technically review the frozen high pilot, then launch full high evaluation if technical checks pass. Preserve all prior experiments and first-attempt rules.",
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "source_commit": "7f69196b49f4536bdb1085212fd0d1c9ad850047"
+}

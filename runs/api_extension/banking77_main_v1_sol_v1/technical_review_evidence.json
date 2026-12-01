@@ -1,0 +1,60 @@
+{
+  "manifest_sha256": "ded8db5ac798d2364f9599276f2f8a8ac4f491e4615238af0e2e62710fa4af75",
+  "reviewed_at": "2026-10-26T20:38:08.921503+00:00",
+  "reviewer": "Codex technical evidence review",
+  "deadline_signal_verified_on_macOS": true,
+  "provider_resources": "Unobserved; no provider memory/GPU claim",
+  "profiles": {
+    "api:zs_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "same_order_and_full_prompts": true,
+      "all_provider_completed": true,
+      "valid_responses": 20,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "median_latency_s": 1.8960704585188068,
+      "max_latency_s": 3.745191333000548,
+      "responses_sha256": "80b7b4cc15c421e2b87c6af41f2d42450a7528afec2794eb6d446c00c0d1850a"
+    },
+    "api:five_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "same_order_and_full_prompts": true,
+      "all_provider_completed": true,
+      "valid_responses": 20,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "median_latency_s": 1.8961709994764533,
+      "max_latency_s": 3.0495737500023097,
+      "responses_sha256": "2cdb86b1ef634d7cc430ac565e567e65e88fcc246bde87c1faa57d5b98fb86b8"
+    },
+    "api:zs_prompt_only": {
+      "n": 20,
+      "unique_submissions": 20,
+      "same_order_and_full_prompts": true,
+      "all_provider_completed": true,
+      "valid_responses": 20,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "median_latency_s": 1.5116727915010415,
+      "max_latency_s": 3.2761002500192262,
+      "responses_sha256": "2894583bad19f734a63ba9ada6aeba9d26190fe45b3349d943b87f0c7cf1efcc"
+    }
+  },
+  "tokens": {
+    "ordinary_input": 5198,
+    "cache_reads": 95863,
+    "cache_writes": 3157,
+    "output_including_reasoning": 1291
+  },
+  "public_rate_cost_estimate_usd": 0.0407848,
+  "cost_is_account_verified": false,
+  "cost_note": "Public standard-rate estimate before tax; account pricing confirmation and invoice reconciliation pending. Reasoning tokens are included in output, never added twice."
+}

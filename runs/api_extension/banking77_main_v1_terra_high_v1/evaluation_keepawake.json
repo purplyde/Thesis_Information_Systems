@@ -1,0 +1,6 @@
+{
+  "launched_at": "2026-10-28T14:06:38.599019+00:00",
+  "pid": 90597,
+  "supervisor_pid": 90595,
+  "mode": "prevent idle sleep while supervisor exists"
+}

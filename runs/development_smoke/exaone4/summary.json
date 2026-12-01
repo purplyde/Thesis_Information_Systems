@@ -1,0 +1,107 @@
+{
+  "id": "exaone4",
+  "purpose": "development smoke test; not benchmark estimates",
+  "artifact": {
+    "id": "exaone4",
+    "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+    "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+    "gated": false,
+    "files": [
+      {
+        "name": "EXAONE-4.0-32B-Q4_K_M.gguf",
+        "size": 19343826720,
+        "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+      }
+    ]
+  },
+  "command": [
+    "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp/build/bin/llama-server",
+    "--model",
+    "/run/user/1632606437/scratch/codema-models/exaone4/EXAONE-4.0-32B-Q4_K_M.gguf",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "8",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--fit",
+    "on",
+    "--fit-target",
+    "2048",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--verbosity",
+    "4"
+  ],
+  "gpu": 1,
+  "status": "tested",
+  "cases": [
+    {
+      "text": "I would like to know how to work out where my funds came from?",
+      "reference": "verify_source_of_funds",
+      "sample_id": "banking77_train_06536",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "Can I set up to my account to automatically top up?",
+      "reference": "automatic_top_up",
+      "sample_id": "banking77_train_01153",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "I'd lke my card reactivated, I was thinking it was misplaced but I discovered when I woke up that I had left it in my coat.",
+      "reference": "card_linking",
+      "sample_id": "banking77_train_00237",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    }
+  ],
+  "runtime_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "load_s": 6.463452925905585,
+  "gpu_process": [
+    "3851335, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 19948 MiB"
+  ],
+  "n_requests": 9,
+  "valid": 6,
+  "correct": 1,
+  "elapsed_s": [
+    1.35824728384614,
+    1.007260357029736,
+    1.5769018200226128,
+    1.912952930899337,
+    1.6511436230503023,
+    1.6233540060929954,
+    21.38730996591039,
+    23.460858603939414,
+    18.27618940011598
+  ],
+  "conditions": {
+    "zs_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 0
+    },
+    "five_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 1
+    },
+    "zs_prompt_only": {
+      "requests": 3,
+      "valid": 0,
+      "correct": 0
+    }
+  },
+  "server_stopped": true
+}

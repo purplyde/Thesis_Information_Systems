@@ -1,0 +1,20 @@
+{
+  "id": "scout",
+  "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+  "revision": "72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+  "gated": false,
+  "files": [
+    {
+      "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+      "size": 49848379744,
+      "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"
+    },
+    {
+      "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf",
+      "size": 15511520608,
+      "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"
+    }
+  ],
+  "cache_path": "/home/RDC/akdaghav/SCRATCH/codema-models/scout",
+  "verified_at": 1791422706.885483
+}

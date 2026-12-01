@@ -1,0 +1,18 @@
+{
+  "config/backend_patches/gptoss-final-format-header.patch": "cc66412ed0e6db344ac02718e969d943cb6ed897ac6849d7cd08330096552c42",
+  "config/chat_templates/exaone4-system-preserving.jinja": "a6a5a0ca577d2351f974b76642b65cd5ae57b3ecce69839199c774fdf1bb7ec4",
+  "config/readiness_review.md": "3d18ba84cf1d402830188d6b9dbae4e42d44678e0cbf63c553cb1ca5ecf96d25",
+  "config/requirements.server.txt": "a4c19161226e12f78b63a14e9c4434732acd52213c575c549cdb1b0dde3f7c2f",
+  "config/server_resource_scope.json": "f87f189940dfeec2b62490d456cb8c52da32b74259c1cdccff1b67c27cbb61de",
+  "scripts/audit_readiness.py": "55e2d76d1faa424931a09dc9e6580dd788b1abf9147fbbcf9cace65f54574ee7",
+  "scripts/report_formal_pilot.py": "2b13882ef342781d609fdc69e23c61f4ce345687a8c84b04e6348d63941e7c17",
+  "scripts/run_formal_pilot.py": "edfac5fffe793d66a3f4f82e9b3da400b077401248ed7c29c01b3065276d9bea",
+  "scripts/run_frozen_evaluation.py": "09fe8799540ceb8ccef22d03c6a92be7bcb9fc352d91b60c6f150b1ca2d21ab8",
+  "tests/test_artifact_cache.py": "883cdf380d4390753b33fe7a65ff153de7f1424b13874f56a5b7914f89c9e842",
+  "tests/test_prompt_delivery.py": "6b9e2bd914940d8f4386ef68aef70615ccdebedc15d497a6a9b2538fc975612e",
+  "README.md": "5956265b91878c788ae9aaa711f7e5d0208ff36448e37f21d81847875c7e9dfc",
+  "VALIDATION.md": "69090f68662c38b34724fc57b97090943c85907bb10c157318af7df2e558d850",
+  "config/local.json": "1e9988c89686ad4bafca596000eab7a49a5c3e5dbdffbe9d89172d6b744a48f6",
+  "empirical_chapter4.ipynb": "fc524b7ec742eee0427329806ca7a1b3c26a4bb8aec5fa10dc2f89442fd0bc2d",
+  "tests/test_api_switch.py": "9ab55ebf09413b7c5ccfd5668e6365dbc5e386e7ecdee14e8cd95a5e6545715e"
+}

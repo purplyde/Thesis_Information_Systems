@@ -1,0 +1,7 @@
+{
+  "date": "2026-10-27",
+  "authorized_action": "Run and technically review the GPT-6.1 Terra low validation pilot; retain documented results and reproducibility files in Git.",
+  "evaluation_authorized": false,
+  "test_evaluation_hold": true,
+  "command": "ma_env/bin/python -u scripts/run_terra_api.py pilot"
+}

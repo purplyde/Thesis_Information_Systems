@@ -1,0 +1,15 @@
+{
+  "id": "exaone4",
+  "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+  "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+  "gated": false,
+  "files": [
+    {
+      "name": "EXAONE-4.0-32B-Q4_K_M.gguf",
+      "size": 19343826720,
+      "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+    }
+  ],
+  "cache_path": "/home/RDC/akdaghav/SCRATCH/codema-models/exaone4",
+  "verified_at": 1791424773.5351841
+}

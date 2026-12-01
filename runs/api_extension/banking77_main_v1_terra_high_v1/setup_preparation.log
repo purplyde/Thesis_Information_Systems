@@ -1,0 +1,15 @@
+{
+  "prepared_at": "2026-10-28T13:48:18.367351+00:00",
+  "state": "held_pending_direct_user_go",
+  "source_commit": "618e28689fdfa6cba5c7ad3f51c61bd42f34694c",
+  "inference_requests_sent": 0,
+  "network_calls_sent": 0,
+  "high_pilot_attempts_recorded": 0,
+  "high_test_attempts_recorded": 0,
+  "prospective_pilot_requests": 60,
+  "prospective_test_requests": 12201,
+  "all_prospective_requests_differ_from_low_only_in_effort": 12261,
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "diagnosis_sha256_at_preparation": "7fbc27868175b7aee77aec9c6b1b97694e79dfb1a4dbaa018bc616873975e9e7",
+  "execution_hold_sha256": "77313ff1343873e08a5997677f3c202f7042945f50e12c1f8c5f29009064b47d"
+}

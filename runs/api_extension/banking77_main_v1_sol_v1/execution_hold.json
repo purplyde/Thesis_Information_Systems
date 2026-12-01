@@ -1,0 +1,6 @@
+{
+  "requested_at": "2026-10-26T20:42:56.112364+00:00",
+  "hold": true,
+  "instruction": "Do not start evaluation until the user gives an explicit direct order.",
+  "automatic_start_scheduled": false
+}

@@ -1,0 +1,3 @@
+# Offline completion audit dependencies in addition to the API runtime.
+-r requirements.api.txt
+scipy==1.17.1

@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-10-08T02:04:20.761612+00:00",
+  "api_enabled": false,
+  "models": {
+    "gptoss": {
+      "status": "completed",
+      "duration_s": 1617.0739455770236,
+      "runtime": [
+        {
+          "model_id": "gptoss",
+          "started": true,
+          "terminated": true,
+          "pid": 856696,
+          "gpu_process": [
+            "856696, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 39428 MiB"
+          ]
+        }
+      ]
+    }
+  },
+  "finished_at": "2026-10-08T02:31:17.837484+00:00"
+}

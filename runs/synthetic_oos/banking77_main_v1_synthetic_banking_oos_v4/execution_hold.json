@@ -1,0 +1,9 @@
+{
+  "hold": false,
+  "authorized_groups": [
+    "terra_high",
+    "terra_low"
+  ],
+  "direct_user_authorization": "ALLOW_PAID_API_CALLS = True in empirical_chapter4.ipynb",
+  "recorded_at": "2026-11-02T01:22:57.803116+00:00"
+}

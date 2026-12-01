@@ -1,0 +1,12 @@
+{
+  "completed_at": "2026-10-28T14:06:27.904122+00:00",
+  "technical_review_passed": true,
+  "planned_requests": 60,
+  "recorded_requests": 60,
+  "completed_provider_responses": 60,
+  "valid_responses": 60,
+  "known_cost_usd_before_tax": 0.029772400000000004,
+  "review_sha256": "85589997ba0e1b8ed28b8ae291afbb2e7ab6c45a828b823efe9d368e0a5a7a38",
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "note": "Technical gate only; correctness was not a tuning or execution criterion."
+}

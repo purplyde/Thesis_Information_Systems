@@ -1,0 +1,24 @@
+{
+  "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+  "executable": "/home/RDC/akdaghav/CodeMA/ma_env/bin/python",
+  "platform": "Linux-5.14.0-687.46.1.el9_8.x86_64-x86_64-with-glibc2.34",
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "accelerate": "1.15.0",
+    "sentencepiece": "0.2.2",
+    "numpy": "1.26.4",
+    "pandas": "2.1.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.2.2",
+    "requests": "2.31.0",
+    "jsonschema": "4.19.2",
+    "nbclient": "0.8.0",
+    "nbformat": "5.9.2"
+  },
+  "gpu_snapshot": "index, name, uuid, driver_version, memory.total [MiB], memory.free [MiB]\n0, Quadro RTX 8000, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 610.57.04, 46080 MiB, 8886 MiB\n1, Quadro RTX 8000, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 610.57.04, 46080 MiB, 37800 MiB\n",
+  "runtime_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "notebook_sha256": "99cd49f3a1b2c7d9a790199c59d0187302b81485c463db3cc3ac9564597eb7e5",
+  "purpose": "server development smoke tests; independent from full study dependency lock"
+}

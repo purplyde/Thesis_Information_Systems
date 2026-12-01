@@ -1,0 +1,15 @@
+{
+  "id": "phi4",
+  "repo": "bartowski/phi-4-GGUF",
+  "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+  "gated": false,
+  "files": [
+    {
+      "name": "phi-4-Q4_K_M.gguf",
+      "size": 9053114816,
+      "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+    }
+  ],
+  "cache_path": "/home/RDC/akdaghav/SCRATCH/codema-models/phi4",
+  "verified_at": 1791419478.4096386
+}

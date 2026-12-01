@@ -1,0 +1,346 @@
+[
+  {
+    "id": "ministral3",
+    "repo": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+    "revision": "0102285ad796bd99af90f58de616092e5630e970",
+    "gated": false,
+    "files": [
+      {
+        "name": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+        "size": 5198911904,
+        "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"
+      }
+    ]
+  },
+  {
+    "id": "phi4",
+    "repo": "bartowski/phi-4-GGUF",
+    "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+    "gated": false,
+    "files": [
+      {
+        "name": "phi-4-Q2_K.gguf",
+        "size": 5547348416,
+        "sha256": "84dcd928908d18f723cb9884ba7cd18791a3a0160c7d8bbb8cd6cbd1631394d4"
+      },
+      {
+        "name": "phi-4-Q2_K_L.gguf",
+        "size": 6049108416,
+        "sha256": "9fbfe1a8f3323b609b934488b04460f0e396d3d7b9d53acb4cb4b38ced6d3eaa"
+      },
+      {
+        "name": "phi-4-Q3_K_M.gguf",
+        "size": 7363269056,
+        "sha256": "8bf3e36c72aec8107ed9942bc9f1c89f4b7786f17c795e305b5993426293d14f"
+      },
+      {
+        "name": "phi-4-Q4_0.gguf",
+        "size": 8412090816,
+        "sha256": "7c3e1b5bfb03bb4b13cf7ff4889676c5ad4ea92049352d8e1ded3f443f9b68c6"
+      },
+      {
+        "name": "phi-4-Q4_K_M.gguf",
+        "size": 9053114816,
+        "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+      }
+    ]
+  },
+  {
+    "id": "magistral",
+    "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+    "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+    "gated": false,
+    "files": [
+      {
+        "name": "mistralai_Magistral-Small-2506-Q2_K.gguf",
+        "size": 8890326880,
+        "sha256": "426f545ad0508b675994e7b96326c48f6180be918957923ce81e8f1fd7301f50"
+      },
+      {
+        "name": "mistralai_Magistral-Small-2506-Q2_K_L.gguf",
+        "size": 9545686880,
+        "sha256": "07a42ceb30d4c97690a53038dac981f7cd03771b8622f3f0ffeddb6b1ee61d58"
+      },
+      {
+        "name": "mistralai_Magistral-Small-2506-Q3_K_M.gguf",
+        "size": 11474083680,
+        "sha256": "fab714d82031342823b38dfa4f33ca3b8d53a87f88802bc46dd99f66308067a1"
+      },
+      {
+        "name": "mistralai_Magistral-Small-2506-Q4_0.gguf",
+        "size": 13494230880,
+        "sha256": "8767c4216d6c62f01c649a5fcc82aa62648bb04c3041187069545895159e124c"
+      },
+      {
+        "name": "mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+        "size": 14333910880,
+        "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+      }
+    ]
+  },
+  {
+    "id": "exaone4",
+    "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+    "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+    "gated": false,
+    "files": [
+      {
+        "name": "EXAONE-4.0-32B-Q4_K_M.gguf",
+        "size": 19343826720,
+        "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+      }
+    ]
+  },
+  {
+    "id": "scout",
+    "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+    "revision": "72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+    "gated": false,
+    "files": [
+      {
+        "name": "Llama-4-Scout-17B-16E-Instruct-Q2_K.gguf",
+        "size": 39563317760,
+        "sha256": "bcb64ced7a5acabf1a153e438bba41132f52fa721a1af7e6fe148768d98f461e"
+      },
+      {
+        "name": "Llama-4-Scout-17B-16E-Instruct-Q2_K_L.gguf",
+        "size": 39805775360,
+        "sha256": "f2deba23c989221a05d8d67793cb36ebfd8ce0771fe560bb098ade3670669667"
+      },
+      {
+        "name": "Llama-4-Scout-17B-16E-Instruct-UD-Q2_K_XL.gguf",
+        "size": 42376957440,
+        "sha256": "e5a341b379d5865a33704bf5e04b72eec03461d7f1823b84bf5fa3f1c6acff5b"
+      },
+      {
+        "name": "Q3_K_M/Llama-4-Scout-17B-16E-Instruct-Q3_K_M-00001-of-00002.gguf",
+        "size": 49695573728,
+        "sha256": "af80f364adb86c44176a4f72e4e6090aedb88df2e8af1b8f243d8cfdc29da434"
+      },
+      {
+        "name": "Q3_K_M/Llama-4-Scout-17B-16E-Instruct-Q3_K_M-00002-of-00002.gguf",
+        "size": 2059613664,
+        "sha256": "a9d8db1cfd2ee95da44e8938aa83cbb89eb97eafb566c8479f630a69e4825712"
+      },
+      {
+        "name": "Q4_0/Llama-4-Scout-17B-16E-Instruct-Q4_0-00001-of-00002.gguf",
+        "size": 50008371264,
+        "sha256": "3ded89e3539f45a7f13cfd8aced7dbaceb05cffe7b3382c60bb8cbff3cadc9b5"
+      },
+      {
+        "name": "Q4_0/Llama-4-Scout-17B-16E-Instruct-Q4_0-00002-of-00002.gguf",
+        "size": 11174592128,
+        "sha256": "0570794c96ffe79352129a90df5985f120594c75ece3f65c8205fe30e56558db"
+      },
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+        "size": 49848379744,
+        "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"
+      },
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf",
+        "size": 15511520608,
+        "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"
+      }
+    ]
+  },
+  {
+    "id": "gptoss",
+    "repo": "ggml-org/gpt-oss-120b-GGUF",
+    "revision": "238abdd290bb874b90a5da1b4549881b7d05c091",
+    "gated": false,
+    "files": [
+      {
+        "name": "gpt-oss-120b-MXFP4.gguf",
+        "size": 63387346208,
+        "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"
+      }
+    ]
+  },
+  {
+    "id": "qwen38",
+    "repo": "unsloth/Qwen3.8-27B-GGUF",
+    "revision": "4ca720788d1e01f1bff70c033e0d0028fd02e502",
+    "gated": false,
+    "files": [
+      {
+        "name": "BF16/Qwen3.8-27B-BF16-00001-of-00002.gguf",
+        "size": 49986159616,
+        "sha256": "b9966e82b7a4d87028b5eae061d578ee826305ebf8baea5bfc6e09bad0ba191f"
+      },
+      {
+        "name": "BF16/Qwen3.8-27B-BF16-00002-of-00002.gguf",
+        "size": 4671576000,
+        "sha256": "92e3943c4f9bd6292a7bef82369f65fed9bfed088b9df0fb2fa2ce17c9edfa02"
+      },
+      {
+        "name": "MTP/mtp-Qwen3.8-27B-Q4_0.gguf",
+        "size": 1369590656,
+        "sha256": "50d9ce5a6da381bbcfb31061cf73df94a90e6faf8efeddee379a9cb8f1501c6e"
+      },
+      {
+        "name": "Qwen3.8-27B-Q4_0.gguf",
+        "size": 16056478688,
+        "sha256": "ede16c7b36e578ca87a8c70e011e4b4633a32c831c0ce76d0f474582384e671d"
+      },
+      {
+        "name": "Qwen3.8-27B-Q4_1.gguf",
+        "size": 17540705248,
+        "sha256": "3e020514545c310dfc511dc8d3ddc23482b645189cb9287816d84bed6eddd4ac"
+      },
+      {
+        "name": "Qwen3.8-27B-Q8_0.gguf",
+        "size": 29047086048,
+        "sha256": "a680f44a06920e5d689774823782006aa3acc8db95750323373b24139b67e348"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ1_M.gguf",
+        "size": 6729166848,
+        "sha256": "1b5165a7149ea51e683c8eaf23372188ad9fc9d1a795386f7a1b558acf847dc6"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ1_S.gguf",
+        "size": 6192222208,
+        "sha256": "3895b6eaa91e705c06ad1938d16c22e86f073c6a67df86260a1da79be3d1f887"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ2_S.gguf",
+        "size": 8371970048,
+        "sha256": "7897d2c5a5cee46aef50895141b2c8a0803c1185f3d03c4fda4cd137a7ad77fe"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ2_XXS.gguf",
+        "size": 7266070528,
+        "sha256": "e792d8fb3142fe6d9171876d6da0f71f05a71028718debc72dbec93ff645e67d"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ3_S.gguf",
+        "size": 12040883104,
+        "sha256": "d847e2c1e4aa276e4b7b8e9ad7628050e61e165d49ab995407bc36677a6f3864"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ3_XXS.gguf",
+        "size": 10934860704,
+        "sha256": "c0b7c3038681ed2e3040456c1dd45f9858b6c2290bed172c70388a94874f3eee"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-IQ4_XS.gguf",
+        "size": 14252845984,
+        "sha256": "40fac4050e940397dbf13087afd50f4734a11805bf9d65ef8ddd7483470e6199"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q2_K_XL.gguf",
+        "size": 9828981664,
+        "sha256": "fd4730dd8aad070517978752b63d530aeb1740d2283cab9fa24f1e404032ddb0"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q3_K_XL.gguf",
+        "size": 13146393504,
+        "sha256": "8c2a45ff85e7674ca185ec8eb6cdeab0e617ed9d8018caed0b64380eb2a67a5e"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+        "size": 16464440224,
+        "sha256": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q4_K_S.gguf",
+        "size": 15358213024,
+        "sha256": "75bc9c8adba2842e72f0ab5201aaa07133c5010b566305c09187fcbdcd364017"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q4_K_XL.gguf",
+        "size": 17559178144,
+        "sha256": "3f227079003add2511437e5b1e94812e363385225bf6a9b47b0054a72bc8b01e"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q5_K_M.gguf",
+        "size": 19771509664,
+        "sha256": "2de73110cb254cbf09b54b717578dadff12ef1194e7271527e68202f39ba4bfd"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q5_K_S.gguf",
+        "size": 18665753504,
+        "sha256": "d8d62ffcf84d42658dd6ccf9782b4d0404700af78b26d750507510c7597b5bfe"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q5_K_XL.gguf",
+        "size": 20876938144,
+        "sha256": "8601193d3d5760c37fb8ce1b43afebc69df5fb24e1fbc5a547c32e2200305276"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q6_K.gguf",
+        "size": 21983677344,
+        "sha256": "c9c206812fbe4ac7b76a729e25928b63f2ae89d37f69da7a71c20aec763cd436"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q6_K_L.gguf",
+        "size": 24193919904,
+        "sha256": "121355b4c7422771da25adc74090e3c90138f77ce5c92d348687d47824ec80f4"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q6_K_M.gguf",
+        "size": 23088409504,
+        "sha256": "493301830a596b8ad56dc1329f80bbcb578c8e910da395feafdc9cd8263430bb"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q6_K_XL.gguf",
+        "size": 25299061664,
+        "sha256": "701d8fa9ed214ab21bfc130cd2a7df19ca89bbef7713e2dfb19f3c63696aa917"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q8_K_L.gguf",
+        "size": 28045695904,
+        "sha256": "2a13bba36d2efa213f9275abc430c40e4d914b145bfde976f30f1bb5b7e23ac2"
+      },
+      {
+        "name": "Qwen3.8-27B-UD-Q8_K_XL.gguf",
+        "size": 31457991680,
+        "sha256": "af36ecb6b5db1407953345b746c14ac93f0657dda413910b4348683a2d990377"
+      },
+      {
+        "name": "imatrix_unsloth.gguf",
+        "size": 13642656,
+        "sha256": "0ee5b10bd0c2fa2127c6f4b43dbfe1efd71e383b63217af9dade1de36599f1c1"
+      },
+      {
+        "name": "mmproj-BF16.gguf",
+        "size": 931146432,
+        "sha256": "83ee4f4f205fa514161778c41df1ea14144faa0f713510893b63c2395f5c2d53"
+      },
+      {
+        "name": "mmproj-F16.gguf",
+        "size": 927607488,
+        "sha256": "cbb841a9ee0636b2ec172f5bb8df2ea8dfeb01e90fe7c6126581d662a0b4e43e"
+      }
+    ]
+  },
+  {
+    "id": "muse",
+    "repo": "meta-models/Muse-Glimmer-30B-GGUF",
+    "revision": "70bf1b61ac09f91b24d39038091b41c582bc5d7a",
+    "gated": false,
+    "files": [
+      {
+        "name": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+        "size": 16756683904,
+        "sha256": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"
+      },
+      {
+        "name": "Muse-Glimmer-30B-KQuant-Dynamic-Q4_K_XL.gguf",
+        "size": 19653960832,
+        "sha256": "ac7023d6a4c704eb9af54ab53e476a66b7f5b6c0ef2fc4a8dde5253c291a6c38"
+      },
+      {
+        "name": "dflash-Muse-Glimmer-30B-Q4_K_M.gguf",
+        "size": 1631208128,
+        "sha256": "b2e808bf656086fe86bd0d0bd990f01d33e377537a07c02d45371517c8b264ef"
+      },
+      {
+        "name": "mmproj-Muse-Glimmer-30B-Q4_K_M.gguf",
+        "size": 1400328928,
+        "sha256": "f48b452316f9b213758e8659444029b961a24a07f99a1abb2a9f88b06f7c00c6"
+      }
+    ]
+  }
+]

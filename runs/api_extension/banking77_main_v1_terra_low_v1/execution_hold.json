@@ -1,0 +1,9 @@
+{
+  "requested_date": "2026-10-27",
+  "hold": false,
+  "instruction": "Do not start evaluation until the user gives an explicit direct order. Setup changes do not authorize either pilot or final inference.",
+  "automatic_start_scheduled": false,
+  "released_at": "2026-10-27T19:35:20.829776+00:00",
+  "release_reason": "Direct user order to start the full Terra evaluation.",
+  "authorization_file": "evaluation_authorization.json"
+}

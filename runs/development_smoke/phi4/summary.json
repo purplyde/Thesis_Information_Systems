@@ -1,0 +1,107 @@
+{
+  "id": "phi4",
+  "purpose": "development smoke test; not benchmark estimates",
+  "artifact": {
+    "id": "phi4",
+    "repo": "bartowski/phi-4-GGUF",
+    "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+    "gated": false,
+    "files": [
+      {
+        "name": "phi-4-Q4_K_M.gguf",
+        "size": 9053114816,
+        "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"
+      }
+    ]
+  },
+  "command": [
+    "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp/build/bin/llama-server",
+    "--model",
+    "/run/user/1632606437/scratch/codema-models/phi4/phi-4-Q4_K_M.gguf",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "8",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--fit",
+    "on",
+    "--fit-target",
+    "2048",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--verbosity",
+    "4"
+  ],
+  "gpu": 1,
+  "status": "tested",
+  "cases": [
+    {
+      "text": "I would like to know how to work out where my funds came from?",
+      "reference": "verify_source_of_funds",
+      "sample_id": "banking77_train_06536",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "Can I set up to my account to automatically top up?",
+      "reference": "automatic_top_up",
+      "sample_id": "banking77_train_01153",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "I'd lke my card reactivated, I was thinking it was misplaced but I discovered when I woke up that I had left it in my coat.",
+      "reference": "card_linking",
+      "sample_id": "banking77_train_00237",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    }
+  ],
+  "runtime_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "load_s": 3.121085565071553,
+  "gpu_process": [
+    "3846240, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 10300 MiB"
+  ],
+  "n_requests": 9,
+  "valid": 6,
+  "correct": 4,
+  "elapsed_s": [
+    1.6673758369870484,
+    1.5978736220858991,
+    1.461324640084058,
+    1.798553525004536,
+    1.7368068580981344,
+    1.7458646500017494,
+    1.8527091739233583,
+    1.7838699400890619,
+    1.7122270970139652
+  ],
+  "conditions": {
+    "zs_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    },
+    "five_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    },
+    "zs_prompt_only": {
+      "requests": 3,
+      "valid": 0,
+      "correct": 0
+    }
+  },
+  "server_stopped": true
+}

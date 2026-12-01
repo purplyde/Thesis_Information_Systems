@@ -1,0 +1,15 @@
+{
+  "launched_at": "2026-10-28T14:03:19.752175+00:00",
+  "pid": 90278,
+  "command": [
+    "/Users/havin/CodeMA/ma_env/bin/python",
+    "-u",
+    "/Users/havin/CodeMA/scripts/run_terra_high_api.py",
+    "pilot"
+  ],
+  "cwd": "/Users/havin/CodeMA",
+  "planned_requests": 60,
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "authorization": "evaluation_authorization.json",
+  "log": "pilot_execution.log"
+}

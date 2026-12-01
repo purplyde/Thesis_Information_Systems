@@ -1,0 +1,67 @@
+Matplotlib created a temporary cache directory at /tmp/matplotlib-jvqcyilm because the default path (/home/RDC/akdaghav/.config/matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Stage: analyse; GPT-6.1 Sol calls enabled: False; Python: /home/RDC/akdaghav/CodeMA/ma_env/bin/python; outputs: /home/RDC/akdaghav/CodeMA/results/chapter4
+            id  ...  deployment
+0      llama32  ...  university
+1   ministral3  ...  university
+2         phi4  ...  university
+3    magistral  ...  university
+4       qwen38  ...  university
+5         muse  ...  university
+6      exaone4  ...  university
+7        scout  ...  university
+8       gptoss  ...  university
+9          api  ...    external
+10     encoder  ...  university
+
+[11 rows x 4 columns]
+                         partition     n
+0                  BANKING77 train  8002
+1             BANKING77 validation  2001
+2                   BANKING77 test  3080
+3  CLINC OOS validation candidates   100
+4        CLINC OOS test candidates  1000
+Annotation: complete ; confirmed validation/test: 100 987
+               sample_id  ...                                               text
+0  banking77_train_00171  ...  Can I add a card that I just found (again) to ...
+1  banking77_train_09759  ...  Apple pay is not accepting my American Express...
+2  banking77_train_00603  ...  Why is there an extra pound charge that is pen...
+3  banking77_train_03756  ...           I need to change my contact information.
+4  banking77_train_05658  ...  I think there has been a mistake with my transfer
+
+[5 rows x 3 columns]
+Constructed validator, metric-denominator and threshold checks passed.
+WARNING: The directory '/home/RDC/akdaghav/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+                                             profile  ... false_rejection_ci_high
+llama32:zs_enforced              llama32:zs_enforced  ...                0.000974
+llama32:five_enforced          llama32:five_enforced  ...                     0.0
+llama32:zs_prompt_only        llama32:zs_prompt_only  ...                0.000974
+ministral3:zs_enforced        ministral3:zs_enforced  ...                0.002922
+ministral3:five_enforced    ministral3:five_enforced  ...                0.008117
+ministral3:zs_prompt_only  ministral3:zs_prompt_only  ...                     0.0
+phi4:zs_enforced                    phi4:zs_enforced  ...                0.049675
+phi4:five_enforced                phi4:five_enforced  ...                0.036364
+phi4:zs_prompt_only              phi4:zs_prompt_only  ...                     0.0
+magistral:zs_enforced          magistral:zs_enforced  ...                 0.03539
+magistral:five_enforced      magistral:five_enforced  ...                0.012987
+magistral:zs_prompt_only    magistral:zs_prompt_only  ...                0.034748
+qwen38:zs_enforced                qwen38:zs_enforced  ...                 0.02306
+qwen38:five_enforced            qwen38:five_enforced  ...                0.030195
+qwen38:zs_prompt_only          qwen38:zs_prompt_only  ...                 0.02306
+muse:zs_enforced                    muse:zs_enforced  ...                0.096429
+muse:five_enforced                muse:five_enforced  ...                0.024351
+muse:zs_prompt_only              muse:zs_prompt_only  ...                0.096429
+exaone4:zs_enforced              exaone4:zs_enforced  ...                0.032143
+exaone4:five_enforced          exaone4:five_enforced  ...                0.051299
+exaone4:zs_prompt_only        exaone4:zs_prompt_only  ...                0.021761
+scout:zs_enforced                  scout:zs_enforced  ...                0.036364
+scout:five_enforced              scout:five_enforced  ...                0.052922
+scout:zs_prompt_only            scout:zs_prompt_only  ...                0.036364
+gptoss:zs_enforced                gptoss:zs_enforced  ...                0.017532
+gptoss:five_enforced            gptoss:five_enforced  ...                0.014286
+gptoss:zs_prompt_only          gptoss:zs_prompt_only  ...                0.014943
+encoder_13:encoder                encoder_13:encoder  ...                0.055195
+encoder_42:encoder                encoder_42:encoder  ...                0.051623
+encoder_2026:encoder            encoder_2026:encoder  ...                0.056494
+
+[30 rows x 15 columns]
+Chapter 4 exports written: /home/RDC/akdaghav/CodeMA/results/chapter4

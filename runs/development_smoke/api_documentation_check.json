@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "structured_output": "text.format json_schema strict=true",
+  "official_model_documentation": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+  "official_structured_output_documentation": "https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses",
+  "status": "documentation checked; no API calls; credential pending"
+}

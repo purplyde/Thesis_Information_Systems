@@ -1,0 +1,29 @@
+[
+  {
+    "text": "I would like to know how to work out where my funds came from?",
+    "reference": "verify_source_of_funds",
+    "sample_id": "banking77_train_06536",
+    "source_partition": "train",
+    "partition": "validation",
+    "scope": "in",
+    "domain": "banking"
+  },
+  {
+    "text": "Can I set up to my account to automatically top up?",
+    "reference": "automatic_top_up",
+    "sample_id": "banking77_train_01153",
+    "source_partition": "train",
+    "partition": "validation",
+    "scope": "in",
+    "domain": "banking"
+  },
+  {
+    "text": "I'd lke my card reactivated, I was thinking it was misplaced but I discovered when I woke up that I had left it in my coat.",
+    "reference": "card_linking",
+    "sample_id": "banking77_train_00237",
+    "source_partition": "train",
+    "partition": "validation",
+    "scope": "in",
+    "domain": "banking"
+  }
+]

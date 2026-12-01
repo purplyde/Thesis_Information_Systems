@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-10-26T20:42:56.111867+00:00",
+  "ready": true,
+  "evaluation_started": false,
+  "account_prices_verified": true,
+  "parent_inputs_verified": true,
+  "extension_manifest_verified": true,
+  "pilot_technical_review_verified": true,
+  "execution_hold": true,
+  "release_condition": "An explicit direct user order to start evaluation.",
+  "network_requests_made_by_this_check": 0
+}

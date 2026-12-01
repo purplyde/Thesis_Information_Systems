@@ -1,0 +1,11 @@
+{
+  "launched_at": "2026-10-28T14:08:25.905441+00:00",
+  "pid": 90731,
+  "command": [
+    "/Users/havin/CodeMA/ma_env/bin/python",
+    "-u",
+    "/Users/havin/CodeMA/scripts/finalize_terra_high.py"
+  ],
+  "log": "evaluation_finalizer.log",
+  "purpose": "Offline audit only after supervisor completes; no inference or automatic resubmission."
+}

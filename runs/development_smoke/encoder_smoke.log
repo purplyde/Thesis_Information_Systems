@@ -1,0 +1,55 @@
+Some weights of DebertaV2ForSequenceClassification were not initialized from the model checkpoint at microsoft/deberta-v3-large and are newly initialized: ['classifier.bias', 'classifier.weight', 'pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+DeBERTa loaded Quadro RTX 8000 bf16_native_supported False
+Forward pass and training step passed
+{
+  "id": "encoder",
+  "purpose": "runtime smoke test; newly initialized classifier head; no accuracy claims",
+  "artifact": {
+    "repo": "microsoft/deberta-v3-large",
+    "status_code": 200,
+    "revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "gated": false,
+    "pipeline_tag": "fill-mask",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "generator_config.json",
+      "pytorch_model.bin",
+      "pytorch_model.generator.bin",
+      "spm.model",
+      "tf_model.h5",
+      "tokenizer_config.json"
+    ]
+  },
+  "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "transformers": "4.57.6",
+    "sentencepiece": "0.2.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "device": "Quadro RTX 8000",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "bf16_native_supported": false,
+  "bf16_emulation_supported": true,
+  "precision": "fp32",
+  "status": "tested",
+  "load_and_download_s": 2.0978081859648228,
+  "forward_s": 0.19176561408676207,
+  "logits_shape": [
+    2,
+    77
+  ],
+  "logits_finite": true,
+  "training_step_s": 0.742540662875399,
+  "loss": 3.9583065509796143,
+  "gradients_finite": true,
+  "peak_gpu_memory_mib": 8315.908203125,
+  "n_examples": 2,
+  "checkpoints_saved": false
+}

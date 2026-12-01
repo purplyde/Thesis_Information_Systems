@@ -1,0 +1,55 @@
+{"at": "2026-10-08T15:19:01.091279+00:00", "bytes": 5198911904, "event": "verified_download", "file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf", "model_id": "ministral3", "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"}
+{"at": "2026-10-08T18:19:15.174667+00:00", "bytes": 9053114816, "event": "verified_download", "file": "phi-4-Q4_K_M.gguf", "model_id": "phi4", "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"}
+{"at": "2026-10-08T22:50:12.641273+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-10-08T22:50:13.445539+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-10-08T22:54:49.328875+00:00", "bytes": 14333910880, "event": "verified_download", "file": "mistralai_Magistral-Small-2506-Q4_K_M.gguf", "model_id": "magistral", "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"}
+{"at": "2026-10-09T06:07:30.714629+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-10-09T06:07:30.715526+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-10-09T06:07:31.920417+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-10-09T06:10:13.707796+00:00", "bytes": 16464440224, "event": "verified_download", "file": "Qwen3.8-27B-UD-Q4_K_M.gguf", "model_id": "qwen38", "sha256": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"}
+{"at": "2026-10-10T16:06:39.414614+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-10-10T16:06:39.415775+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-10-10T16:06:39.416513+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-10-10T16:06:40.891377+00:00", "event": "evict_owned_weights", "model_id": "qwen38"}
+{"at": "2026-10-10T16:06:45.230997+00:00", "event": "evict_owned_weights", "model_id": "gptoss"}
+{"at": "2026-10-10T16:09:34.725149+00:00", "bytes": 16756683904, "event": "verified_download", "file": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf", "model_id": "muse", "sha256": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"}
+{"at": "2026-10-12T03:32:25.527004+00:00", "bytes": 19343826720, "event": "verified_download", "file": "EXAONE-4.0-32B-Q4_K_M.gguf", "model_id": "exaone4", "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"}
+{"at": "2026-10-12T17:24:39.924945+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-10-12T17:24:39.925875+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-10-12T17:24:39.926624+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-10-12T17:24:39.927338+00:00", "event": "evict_owned_weights", "model_id": "qwen38"}
+{"at": "2026-10-12T17:24:41.436864+00:00", "event": "evict_owned_weights", "model_id": "muse"}
+{"at": "2026-10-12T17:24:42.982010+00:00", "event": "evict_owned_weights", "model_id": "exaone4"}
+{"at": "2026-10-12T17:32:45.646371+00:00", "bytes": 49848379744, "event": "verified_download", "file": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf", "model_id": "scout", "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"}
+{"at": "2026-10-12T17:37:10.774635+00:00", "bytes": 15511520608, "event": "verified_download", "file": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf", "model_id": "scout", "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"}
+{"at": "2026-10-16T03:24:02.859448+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-10-16T03:24:02.860432+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-10-16T03:24:02.861219+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-10-16T03:24:02.861983+00:00", "event": "evict_owned_weights", "model_id": "qwen38"}
+{"at": "2026-10-16T03:24:02.862721+00:00", "event": "evict_owned_weights", "model_id": "muse"}
+{"at": "2026-10-16T03:24:02.863675+00:00", "event": "evict_owned_weights", "model_id": "exaone4"}
+{"at": "2026-10-16T03:24:07.965364+00:00", "event": "evict_owned_weights", "model_id": "scout"}
+{"at": "2026-10-16T03:34:25.581585+00:00", "bytes": 63387346208, "event": "verified_download", "file": "gpt-oss-120b-MXFP4.gguf", "model_id": "gptoss", "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"}
+{"at": "2026-11-01T19:01:46.365382+00:00", "bytes": 5198911904, "event": "verified_download", "file": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf", "model_id": "ministral3", "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761"}
+{"at": "2026-11-01T19:07:49.088030+00:00", "bytes": 9053114816, "event": "verified_download", "file": "phi-4-Q4_K_M.gguf", "model_id": "phi4", "sha256": "009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9"}
+{"at": "2026-11-01T19:17:06.971285+00:00", "bytes": 14333910880, "event": "verified_download", "file": "mistralai_Magistral-Small-2506-Q4_K_M.gguf", "model_id": "magistral", "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"}
+{"at": "2026-11-01T19:30:43.705749+00:00", "bytes": 16464440224, "event": "verified_download", "file": "Qwen3.8-27B-UD-Q4_K_M.gguf", "model_id": "qwen38", "sha256": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"}
+{"at": "2026-11-01T20:31:12.764131+00:00", "bytes": 16756683904, "event": "verified_download", "file": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf", "model_id": "muse", "sha256": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"}
+{"at": "2026-11-01T21:54:00.533078+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-11-01T21:57:08.856553+00:00", "bytes": 19343826720, "event": "verified_download", "file": "EXAONE-4.0-32B-Q4_K_M.gguf", "model_id": "exaone4", "sha256": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"}
+{"at": "2026-11-01T22:17:31.018724+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-11-01T22:17:31.643375+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-11-01T22:17:32.593742+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-11-01T22:17:33.683957+00:00", "event": "evict_owned_weights", "model_id": "qwen38"}
+{"at": "2026-11-01T22:17:34.799271+00:00", "event": "evict_owned_weights", "model_id": "muse"}
+{"at": "2026-11-01T22:17:36.120968+00:00", "event": "evict_owned_weights", "model_id": "exaone4"}
+{"at": "2026-11-01T22:25:32.119428+00:00", "bytes": 49848379744, "event": "verified_download", "file": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf", "model_id": "scout", "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"}
+{"at": "2026-11-01T22:29:50.948761+00:00", "bytes": 15511520608, "event": "verified_download", "file": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf", "model_id": "scout", "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"}
+{"at": "2026-11-01T23:38:06.433552+00:00", "event": "evict_owned_weights", "model_id": "ministral3"}
+{"at": "2026-11-01T23:38:06.434465+00:00", "event": "evict_owned_weights", "model_id": "phi4"}
+{"at": "2026-11-01T23:38:06.435372+00:00", "event": "evict_owned_weights", "model_id": "magistral"}
+{"at": "2026-11-01T23:38:06.436146+00:00", "event": "evict_owned_weights", "model_id": "qwen38"}
+{"at": "2026-11-01T23:38:06.436900+00:00", "event": "evict_owned_weights", "model_id": "muse"}
+{"at": "2026-11-01T23:38:06.437739+00:00", "event": "evict_owned_weights", "model_id": "exaone4"}
+{"at": "2026-11-01T23:38:11.004699+00:00", "event": "evict_owned_weights", "model_id": "scout"}
+{"at": "2026-11-01T23:48:26.852993+00:00", "bytes": 63387346208, "event": "verified_download", "file": "gpt-oss-120b-MXFP4.gguf", "model_id": "gptoss", "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d"}

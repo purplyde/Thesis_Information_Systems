@@ -1,0 +1,14 @@
+{
+  "upstream": "Qwen/Qwen3.8-27B",
+  "upstream_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "artifact": {
+    "repo": "unsloth/Qwen3.8-27B-GGUF",
+    "revision": "4ca720788d1e01f1bff70c033e0d0028fd02e502",
+    "files": [
+      "Qwen3.8-27B-UD-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/SCRATCH/codema-models/qwen38/Qwen3.8-27B-UD-Q4_K_M.gguf": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482"
+  }
+}

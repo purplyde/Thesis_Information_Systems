@@ -1,0 +1,92 @@
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>final <|constrain|>commentary<|message|>{"intent":"card_acceptance"}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>commentary<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I'm
+thinking<|end|><|start|>assistant<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I'm
+thinking<|end|><|start|>assistant<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I'm
+thinking
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+ to=functions.special_function<|channel|>analysis<|message|>{"arg1": 1}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis to=functions.special_function<|message|>{"arg1": 1}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+ to=functions.special_function<|channel|>analysis <|constrain|>json<|message|>{"arg1": 1}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>commentary to=functions.special_function<|message|>{"arg1": 1}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I'm
+thinking<|end|><|start|>assistant to=functions.special_function<|channel|>analysis<|message|>{"arg1": 1}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>Thinking about edit...<|end|><|start|>assistant<|channel|>commentary to=functions.edit <|constrain|>json<|message|>{"oldString": "if (part < railCount - 1) {", "newString": "if (part < 4) {", "replaceAll": false}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I need to output the invoice details in JSON<|end|><|start|>assistant<|channel|>final <|constrain|>json<|message|>{"amount": 123.45, "date": "2025-12-03"}
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I will execute python to say hello<|end|><|start|>assistant to=container.exec<|channel|>commentary<|message|>python3 -c 'print("hello")'
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I will execute python to say hello<|end|><|start|>assistant<|channel|>commentary to=python <|constrain|>code<|message|>print("hello")
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>commentary to=assistant<|channel|>analysis<|message|>I'm
+thinking<|end|><|start|>assistant<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+<|channel|>analysis<|message|>I'm
+thinking<|end|><|start|>assistant<|channel|>commentary to=assistant<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+world!
+What's up?
+
+
+[38;5;126m[models/templates/openai-gpt-oss-120b.jinja][0m
+ thinking<|end|><|start|>assistant<|channel|>final<|message|>Hello, world!
+What's up?
+
+
+[chat] All template tests passed!

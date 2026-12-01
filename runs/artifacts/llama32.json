@@ -1,0 +1,14 @@
+{
+  "upstream": "meta-llama/Llama-3.2-3B-Instruct",
+  "upstream_revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+  "artifact": {
+    "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+    "files": [
+      "Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "scout",
+  "purpose": "development smoke test; not benchmark estimates",
+  "artifact": {
+    "id": "scout",
+    "repo": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
+    "revision": "72a6853f56a66dc13a3a4b6bdc9cf7ee4c364b47",
+    "gated": false,
+    "files": [
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+        "size": 49848379744,
+        "sha256": "fbe956902467171ed7c0c326e5d868771a84d46468d407abecd0f289297313f9"
+      },
+      {
+        "name": "Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf",
+        "size": 15511520608,
+        "sha256": "e7330ae14527f08e8a44a6a573b45084052b8822c4b8a5179c5cad9cd6f6f795"
+      }
+    ]
+  },
+  "command": [
+    "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp/build/bin/llama-server",
+    "--model",
+    "/run/user/1632606437/scratch/codema-models/scout/Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "8",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--fit",
+    "on",
+    "--fit-target",
+    "2048",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--verbosity",
+    "4"
+  ],
+  "gpu": 1,
+  "status": "tested",
+  "cases": [
+    {
+      "text": "I would like to know how to work out where my funds came from?",
+      "reference": "verify_source_of_funds",
+      "sample_id": "banking77_train_06536",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "Can I set up to my account to automatically top up?",
+      "reference": "automatic_top_up",
+      "sample_id": "banking77_train_01153",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "I'd lke my card reactivated, I was thinking it was misplaced but I discovered when I woke up that I had left it in my coat.",
+      "reference": "card_linking",
+      "sample_id": "banking77_train_00237",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    }
+  ],
+  "runtime_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "load_s": 18.126559901051223,
+  "gpu_process": [
+    "3861489, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 35682 MiB"
+  ],
+  "n_requests": 9,
+  "valid": 9,
+  "correct": 5,
+  "elapsed_s": [
+    19.74440437182784,
+    19.380126069067046,
+    22.28604309190996,
+    27.294617088977247,
+    26.791469880845398,
+    29.49824892100878,
+    19.139946897979826,
+    18.979033571202308,
+    21.989851604914293
+  ],
+  "conditions": {
+    "zs_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    },
+    "five_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 1
+    },
+    "zs_prompt_only": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    }
+  },
+  "server_stopped": true
+}

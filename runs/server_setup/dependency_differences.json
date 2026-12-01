@@ -1,0 +1,657 @@
+[
+  {
+    "package": "anyio",
+    "required": "==4.15.1",
+    "actual": "4.2.0"
+  },
+  {
+    "package": "argon2-cffi",
+    "required": "==25.1.0",
+    "actual": "21.3.0"
+  },
+  {
+    "package": "argon2-cffi-bindings",
+    "required": "==26.1.0",
+    "actual": "21.2.0"
+  },
+  {
+    "package": "arrow",
+    "required": "==1.4.0",
+    "actual": "1.2.3"
+  },
+  {
+    "package": "asttokens",
+    "required": "==3.0.2",
+    "actual": "2.0.5"
+  },
+  {
+    "package": "async-lru",
+    "required": "==2.3.0",
+    "actual": "2.0.4"
+  },
+  {
+    "package": "attrs",
+    "required": "==26.1.0",
+    "actual": "23.1.0"
+  },
+  {
+    "package": "babel",
+    "required": "==2.18.0",
+    "actual": "2.11.0"
+  },
+  {
+    "package": "beautifulsoup4",
+    "required": "==4.15.0",
+    "actual": "4.12.2"
+  },
+  {
+    "package": "bleach",
+    "required": "==6.4.0",
+    "actual": "4.1.0"
+  },
+  {
+    "package": "certifi",
+    "required": "==2026.7.22",
+    "actual": "2024.2.2"
+  },
+  {
+    "package": "cffi",
+    "required": "==2.1.1",
+    "actual": "1.16.0"
+  },
+  {
+    "package": "charset-normalizer",
+    "required": "==3.5.2",
+    "actual": "2.0.4"
+  },
+  {
+    "package": "cloudpickle",
+    "required": "==3.1.2",
+    "actual": "2.2.1"
+  },
+  {
+    "package": "comm",
+    "required": "==0.2.3",
+    "actual": "0.1.2"
+  },
+  {
+    "package": "contourpy",
+    "required": "==1.3.3",
+    "actual": "1.2.0"
+  },
+  {
+    "package": "cuda-bindings",
+    "required": "==13.4.3",
+    "actual": null
+  },
+  {
+    "package": "cuda-pathfinder",
+    "required": "==1.8.3",
+    "actual": null
+  },
+  {
+    "package": "cuda-toolkit",
+    "required": "==13.0.3.0",
+    "actual": null
+  },
+  {
+    "package": "cycler",
+    "required": "==0.12.1",
+    "actual": "0.11.0"
+  },
+  {
+    "package": "debugpy",
+    "required": "==1.8.22",
+    "actual": "1.6.7"
+  },
+  {
+    "package": "executing",
+    "required": "==2.2.1",
+    "actual": "0.8.3"
+  },
+  {
+    "package": "fastjsonschema",
+    "required": "==2.22.2",
+    "actual": "2.16.2"
+  },
+  {
+    "package": "filelock",
+    "required": "==4.0.12",
+    "actual": "3.13.1"
+  },
+  {
+    "package": "fonttools",
+    "required": "==4.66.1",
+    "actual": "4.25.0"
+  },
+  {
+    "package": "fqdn",
+    "required": "==1.6.0",
+    "actual": null
+  },
+  {
+    "package": "fsspec",
+    "required": "==2026.9.0",
+    "actual": "2023.10.0"
+  },
+  {
+    "package": "h11",
+    "required": "==0.16.0",
+    "actual": null
+  },
+  {
+    "package": "httpcore",
+    "required": "==1.0.9",
+    "actual": null
+  },
+  {
+    "package": "httpx",
+    "required": "==0.28.1",
+    "actual": null
+  },
+  {
+    "package": "idna",
+    "required": "==3.20",
+    "actual": "3.4"
+  },
+  {
+    "package": "ipykernel",
+    "required": "==7.4.0",
+    "actual": "6.28.0"
+  },
+  {
+    "package": "ipython",
+    "required": "==9.17.1",
+    "actual": "8.20.0"
+  },
+  {
+    "package": "ipython-pygments-lexers",
+    "required": "==1.1.1",
+    "actual": null
+  },
+  {
+    "package": "isoduration",
+    "required": "==20.11.0",
+    "actual": null
+  },
+  {
+    "package": "jedi",
+    "required": "==0.20.0",
+    "actual": "0.18.1"
+  },
+  {
+    "package": "jinja2",
+    "required": "==3.1.6",
+    "actual": "3.1.3"
+  },
+  {
+    "package": "joblib",
+    "required": "==1.6.0",
+    "actual": "1.2.0"
+  },
+  {
+    "package": "json5",
+    "required": "==0.15.0",
+    "actual": "0.9.6"
+  },
+  {
+    "package": "jsonpointer",
+    "required": "==3.1.1",
+    "actual": "2.1"
+  },
+  {
+    "package": "jsonschema",
+    "required": "==4.26.0",
+    "actual": "4.19.2"
+  },
+  {
+    "package": "jsonschema-specifications",
+    "required": "==2025.9.1",
+    "actual": "2023.7.1"
+  },
+  {
+    "package": "jupyter-builder",
+    "required": "==1.2.3",
+    "actual": null
+  },
+  {
+    "package": "jupyter-client",
+    "required": "==8.10.0",
+    "actual": "8.6.0"
+  },
+  {
+    "package": "jupyter-core",
+    "required": "==5.9.1",
+    "actual": "5.5.0"
+  },
+  {
+    "package": "jupyter-events",
+    "required": "==0.12.1",
+    "actual": "0.8.0"
+  },
+  {
+    "package": "jupyter-lsp",
+    "required": "==2.3.1",
+    "actual": "2.2.0"
+  },
+  {
+    "package": "jupyter-server",
+    "required": "==2.21.1",
+    "actual": "2.10.0"
+  },
+  {
+    "package": "jupyter-server-terminals",
+    "required": "==0.5.4",
+    "actual": "0.4.4"
+  },
+  {
+    "package": "jupyterlab",
+    "required": "==4.6.4",
+    "actual": "4.0.11"
+  },
+  {
+    "package": "jupyterlab-pygments",
+    "required": "==0.3.0",
+    "actual": "0.1.2"
+  },
+  {
+    "package": "jupyterlab-server",
+    "required": "==2.28.1",
+    "actual": "2.25.1"
+  },
+  {
+    "package": "kiwisolver",
+    "required": "==1.5.1",
+    "actual": "1.4.4"
+  },
+  {
+    "package": "lark",
+    "required": "==1.3.1",
+    "actual": null
+  },
+  {
+    "package": "markupsafe",
+    "required": "==3.0.4",
+    "actual": "2.1.3"
+  },
+  {
+    "package": "matplotlib",
+    "required": "==3.11.2",
+    "actual": "3.8.0"
+  },
+  {
+    "package": "matplotlib-inline",
+    "required": "==0.2.2",
+    "actual": "0.1.6"
+  },
+  {
+    "package": "mistune",
+    "required": "==3.3.4",
+    "actual": "2.0.4"
+  },
+  {
+    "package": "narwhals",
+    "required": "==2.26.0",
+    "actual": null
+  },
+  {
+    "package": "nbclient",
+    "required": "==0.11.0",
+    "actual": "0.8.0"
+  },
+  {
+    "package": "nbconvert",
+    "required": "==7.17.1",
+    "actual": "7.10.0"
+  },
+  {
+    "package": "nbformat",
+    "required": "==5.11.1",
+    "actual": "5.9.2"
+  },
+  {
+    "package": "nest-asyncio2",
+    "required": "==1.7.3",
+    "actual": null
+  },
+  {
+    "package": "networkx",
+    "required": "==3.6.1",
+    "actual": "3.1"
+  },
+  {
+    "package": "notebook-shim",
+    "required": "==0.2.4",
+    "actual": "0.2.3"
+  },
+  {
+    "package": "numpy",
+    "required": "==2.4.6",
+    "actual": "1.26.4"
+  },
+  {
+    "package": "nvidia-cublas",
+    "required": "==13.1.1.3",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cuda-cupti",
+    "required": "==13.0.85",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cuda-nvrtc",
+    "required": "==13.0.88",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cuda-runtime",
+    "required": "==13.0.96",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cudnn-cu13",
+    "required": "==9.24.0.43",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cufft",
+    "required": "==12.0.0.61",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cufile",
+    "required": "==1.15.1.6",
+    "actual": null
+  },
+  {
+    "package": "nvidia-curand",
+    "required": "==10.4.0.35",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cusolver",
+    "required": "==12.0.4.66",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cusparse",
+    "required": "==12.6.3.3",
+    "actual": null
+  },
+  {
+    "package": "nvidia-cusparselt-cu13",
+    "required": "==0.8.1",
+    "actual": null
+  },
+  {
+    "package": "nvidia-nccl-cu13",
+    "required": "==2.30.7",
+    "actual": null
+  },
+  {
+    "package": "nvidia-nvjitlink",
+    "required": "==13.4.92",
+    "actual": null
+  },
+  {
+    "package": "nvidia-nvshmem-cu13",
+    "required": "==3.4.5",
+    "actual": null
+  },
+  {
+    "package": "nvidia-nvtx",
+    "required": "==13.0.85",
+    "actual": null
+  },
+  {
+    "package": "overrides",
+    "required": "==7.7.0",
+    "actual": "7.4.0"
+  },
+  {
+    "package": "packaging",
+    "required": "==26.3",
+    "actual": "23.1"
+  },
+  {
+    "package": "pandas",
+    "required": "==2.3.3",
+    "actual": "2.1.4"
+  },
+  {
+    "package": "pandocfilters",
+    "required": "==1.5.1",
+    "actual": "1.5.0"
+  },
+  {
+    "package": "parso",
+    "required": "==0.8.7",
+    "actual": "0.8.3"
+  },
+  {
+    "package": "pexpect",
+    "required": "==4.9.0",
+    "actual": "4.8.0"
+  },
+  {
+    "package": "pillow",
+    "required": "==12.3.0",
+    "actual": "10.2.0"
+  },
+  {
+    "package": "platformdirs",
+    "required": "==4.12.3",
+    "actual": "3.10.0"
+  },
+  {
+    "package": "prometheus-client",
+    "required": "==0.26.0",
+    "actual": "0.14.1"
+  },
+  {
+    "package": "prompt-toolkit",
+    "required": "==3.0.53",
+    "actual": "3.0.43"
+  },
+  {
+    "package": "protobuf",
+    "required": "==6.33.6",
+    "actual": "3.20.3"
+  },
+  {
+    "package": "psutil",
+    "required": "==7.2.2",
+    "actual": "5.9.0"
+  },
+  {
+    "package": "pure-eval",
+    "required": "==0.2.4",
+    "actual": "0.2.2"
+  },
+  {
+    "package": "pycparser",
+    "required": "==3.0",
+    "actual": "2.21"
+  },
+  {
+    "package": "pygments",
+    "required": "==2.21.0",
+    "actual": "2.15.1"
+  },
+  {
+    "package": "pyparsing",
+    "required": "==3.3.3",
+    "actual": "3.0.9"
+  },
+  {
+    "package": "python-dateutil",
+    "required": "==2.9.0.post0",
+    "actual": "2.8.2"
+  },
+  {
+    "package": "python-dotenv",
+    "required": "==1.2.4",
+    "actual": "0.21.0"
+  },
+  {
+    "package": "python-json-logger",
+    "required": "==4.2.0",
+    "actual": "2.0.7"
+  },
+  {
+    "package": "pytz",
+    "required": "==2026.5",
+    "actual": "2023.3.post1"
+  },
+  {
+    "package": "pyyaml",
+    "required": "==6.0.3",
+    "actual": "6.0.1"
+  },
+  {
+    "package": "pyzmq",
+    "required": "==27.2.0",
+    "actual": "25.1.2"
+  },
+  {
+    "package": "referencing",
+    "required": "==0.37.0",
+    "actual": "0.30.2"
+  },
+  {
+    "package": "regex",
+    "required": "==2026.9.29",
+    "actual": "2023.10.3"
+  },
+  {
+    "package": "requests",
+    "required": "==2.34.2",
+    "actual": "2.31.0"
+  },
+  {
+    "package": "rfc3987-syntax",
+    "required": "==1.1.0",
+    "actual": null
+  },
+  {
+    "package": "rpds-py",
+    "required": "==2026.9.1",
+    "actual": "0.10.6"
+  },
+  {
+    "package": "scikit-learn",
+    "required": "==1.9.1",
+    "actual": "1.2.2"
+  },
+  {
+    "package": "scipy",
+    "required": "==1.17.1",
+    "actual": "1.11.4"
+  },
+  {
+    "package": "seaborn",
+    "required": "==0.13.2",
+    "actual": "0.12.2"
+  },
+  {
+    "package": "send2trash",
+    "required": "==2.1.0",
+    "actual": "1.8.2"
+  },
+  {
+    "package": "setuptools",
+    "required": "==84.0.0",
+    "actual": "65.5.0"
+  },
+  {
+    "package": "six",
+    "required": "==1.17.0",
+    "actual": "1.16.0"
+  },
+  {
+    "package": "soupsieve",
+    "required": "==2.10",
+    "actual": "2.5"
+  },
+  {
+    "package": "stack-data",
+    "required": "==0.6.3",
+    "actual": "0.2.0"
+  },
+  {
+    "package": "terminado",
+    "required": "==0.18.1",
+    "actual": "0.17.1"
+  },
+  {
+    "package": "threadpoolctl",
+    "required": "==3.7.0",
+    "actual": "2.2.0"
+  },
+  {
+    "package": "tinycss2",
+    "required": "==1.5.1",
+    "actual": "1.2.1"
+  },
+  {
+    "package": "torch",
+    "required": "==2.14.1",
+    "actual": "2.7.1+cu118"
+  },
+  {
+    "package": "tornado",
+    "required": "==6.5.10",
+    "actual": "6.3.3"
+  },
+  {
+    "package": "tqdm",
+    "required": "==4.70.1",
+    "actual": "4.65.0"
+  },
+  {
+    "package": "traitlets",
+    "required": "==5.16.1",
+    "actual": "5.7.1"
+  },
+  {
+    "package": "triton",
+    "required": "==3.8.0",
+    "actual": "3.3.1"
+  },
+  {
+    "package": "tzdata",
+    "required": "==2026.5",
+    "actual": "2023.3"
+  },
+  {
+    "package": "uri-template",
+    "required": "==1.3.0",
+    "actual": null
+  },
+  {
+    "package": "urllib3",
+    "required": "==2.8.0",
+    "actual": "2.0.7"
+  },
+  {
+    "package": "wcwidth",
+    "required": "==0.9.2",
+    "actual": "0.2.5"
+  },
+  {
+    "package": "webcolors",
+    "required": "==25.10.0",
+    "actual": null
+  },
+  {
+    "package": "webencodings",
+    "required": "==0.6.1",
+    "actual": "0.5.1"
+  },
+  {
+    "package": "websocket-client",
+    "required": "==1.9.2",
+    "actual": "0.58.0"
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "id": "magistral",
+  "purpose": "development smoke test; not benchmark estimates",
+  "artifact": {
+    "id": "magistral",
+    "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+    "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+    "gated": false,
+    "files": [
+      {
+        "name": "mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+        "size": 14333910880,
+        "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+      }
+    ]
+  },
+  "command": [
+    "/home/RDC/akdaghav/CodeMA/.runtime/llama.cpp/build/bin/llama-server",
+    "--model",
+    "/run/user/1632606437/scratch/codema-models/magistral/mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "8",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--fit",
+    "on",
+    "--fit-target",
+    "2048",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--verbosity",
+    "4"
+  ],
+  "gpu": 1,
+  "status": "tested",
+  "cases": [
+    {
+      "text": "I would like to know how to work out where my funds came from?",
+      "reference": "verify_source_of_funds",
+      "sample_id": "banking77_train_06536",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "Can I set up to my account to automatically top up?",
+      "reference": "automatic_top_up",
+      "sample_id": "banking77_train_01153",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    },
+    {
+      "text": "I'd lke my card reactivated, I was thinking it was misplaced but I discovered when I woke up that I had left it in my coat.",
+      "reference": "card_linking",
+      "sample_id": "banking77_train_00237",
+      "source_partition": "train",
+      "partition": "validation",
+      "scope": "in",
+      "domain": "banking"
+    }
+  ],
+  "runtime_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "load_s": 5.01156857307069,
+  "gpu_process": [
+    "3848864, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15018 MiB"
+  ],
+  "n_requests": 9,
+  "valid": 9,
+  "correct": 6,
+  "elapsed_s": [
+    2.817988283932209,
+    2.698068198049441,
+    2.6741085168905556,
+    2.9825579759199172,
+    2.905746948905289,
+    2.651412001810968,
+    2.7806406659074128,
+    2.6860722538549453,
+    2.648579932982102
+  ],
+  "conditions": {
+    "zs_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    },
+    "five_enforced": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    },
+    "zs_prompt_only": {
+      "requests": 3,
+      "valid": 3,
+      "correct": 2
+    }
+  },
+  "server_stopped": true
+}

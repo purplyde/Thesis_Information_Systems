@@ -1,0 +1,10 @@
+{
+  "pid": 1036494,
+  "started_at": "2026-10-08T13:59:55.301493+00:00",
+  "status": "completed",
+  "protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "commercial_api_enabled": false,
+  "physical_gpu": 0,
+  "cuda_device": "Quadro RTX 8000",
+  "ended_at": "2026-10-18T08:03:31.417589+00:00"
+}

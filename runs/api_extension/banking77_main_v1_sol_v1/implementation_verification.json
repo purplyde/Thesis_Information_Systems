@@ -1,0 +1,10 @@
+{
+  "tests": {
+    "command": "ma_env/bin/python -m unittest discover -s tests -q",
+    "passed": 42
+  },
+  "original_tracked_files_unchanged": true,
+  "parent_protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "extension_runner_matches_archive": true,
+  "frozen_api_settings_unchanged": true
+}

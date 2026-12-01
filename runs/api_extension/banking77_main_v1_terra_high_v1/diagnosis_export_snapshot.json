@@ -1,0 +1,38 @@
+{
+  "exported_at": "2026-10-28T19:59:49.693188+00:00",
+  "inference_requests_sent": 0,
+  "purpose": "High diagnostic exports and pre-planned exploratory paired high-minus-low analysis.",
+  "sources": {
+    "scripts/diagnose_terra_high.py": "3821607d75d45cc3130444bb18169f809e0c478cf2a7a2254e2701500774d911",
+    "scripts/export_terra_reasoning_comparison.py": "7d1eccc0638188d50691dc8b06ff974c6ad0ca375664dc39399625c855ba49dd"
+  },
+  "result_files": {
+    "results/chapter4/terra_high_diagnosis/REPORT.md": "632441b8753bbe7f24a5218d8ad3d75f3f10dc4161ebffcfd178ea23c960e58e",
+    "results/chapter4/terra_high_diagnosis/artifact_checksums.json": "9db875c188fc8f4c498d611a3af8f9e33172e8229d8dbcd48455c3bc3b4cf47d",
+    "results/chapter4/terra_high_diagnosis/condition_changes.csv": "36c56bd6c5d8dcbd6972216e3954ab9a1b26403e407e78146fa7d2bf9c820820",
+    "results/chapter4/terra_high_diagnosis/confusion_pairs.csv": "0e0665a3495a02e241edcb79b52f1323244fab3088f76ad2e4cd48da29366e69",
+    "results/chapter4/terra_high_diagnosis/diagnosis.json": "b0082dc56ed9a4e2ae6c2b950507777e1284e18d4b5cead8a989a38d7c7b8cae",
+    "results/chapter4/terra_high_diagnosis/diagnosis_execution.log": "fe2bba55a42b2a48276fccbe5eca928de9f71b28918d1535117d1c7c64dd7e58",
+    "results/chapter4/terra_high_diagnosis/export_verification.json": "d4796365e96f1f33c67fca55b4aa6e458166842b5a04eb2382b1b0b5aaac0eee",
+    "results/chapter4/terra_high_diagnosis/illustrative_rejections.csv": "a4830d65c23836fa7e4e70e11d14642d00aba05de2ba5e3f2a18619c94c9e0b2",
+    "results/chapter4/terra_high_diagnosis/low_high_error_transitions.csv": "005010dd23637b2c00dcf47fecaff115d620e6d73009a5eadcf10538ab2bd744",
+    "results/chapter4/terra_high_diagnosis/low_high_summary.csv": "ed7e248308def49c2377cf31423c1c90f7015f9883674ffdbb26af063ae942ca",
+    "results/chapter4/terra_high_diagnosis/paired_gptoss.csv": "b89701b2be29c00083157279d475f3c6878521d3982f36e0e2180d9222d7c1e6",
+    "results/chapter4/terra_high_diagnosis/per_class_errors.csv": "535b3bebfdd495248008810168603c6670037f63cc681c63de1471ec6a78e50b",
+    "results/chapter4/terra_high_diagnosis/previous_low_examples_followup.csv": "5b7c636f4e0d2e61cf1c9bafcef69e58a144319a8724622e8436bb0995cdbf49",
+    "results/chapter4/terra_high_diagnosis/reported_reasoning_by_outcome.csv": "e1114e49feef67cdd796c2b252ed4ac6e8b6b075343cc328e04fae2278671a72",
+    "results/chapter4/terra_high_diagnosis/summary.csv": "53c108133ec3bdc3299c8ea49727da9fe9d3f21b0646cb030b7249b18c52bfb8",
+    "results/chapter4/terra_reasoning_comparison/REPORT.md": "1fbf129c622c5e091d5895070985606c47c4cb8955c1d5d9ee7af84e3bd94dd6",
+    "results/chapter4/terra_reasoning_comparison/analysis_manifest.json": "cd646c26073f25fc499f7fcb2112040ed938921ae548d28ad3b63446b27e9c59",
+    "results/chapter4/terra_reasoning_comparison/artifact_checksums.json": "62665513285c40db67ff9b96d9ce9d058988d8117938d2eab77423485abc04fd",
+    "results/chapter4/terra_reasoning_comparison/case_comparison.csv": "3b9cff327bef7e08b71fa152ae3620fdcd51e437f69105da7fd1b9890f36da45",
+    "results/chapter4/terra_reasoning_comparison/cost_and_tokens.csv": "4f079f266eb7879277a34eac3af2826191a68ff4b99548ac5438c5c4ab8552c3",
+    "results/chapter4/terra_reasoning_comparison/latency.csv": "3b92487d5e05a05874db07254cd3198698f3d05a844291b80cf65601ee18adc3",
+    "results/chapter4/terra_reasoning_comparison/oos_rejection.csv": "3f3847ad66136b300932d34ed3f44ddc3680db5c184993cf919553eab5f45632",
+    "results/chapter4/terra_reasoning_comparison/per_class_changes.csv": "31c2bae669e34f363f59f34da00656d14718580571936d52eb7afbb46da949f0",
+    "results/chapter4/terra_reasoning_comparison/primary_accuracy_comparisons.csv": "ff175e0b2c5571abd809b2c362498a878097d2d30f2d0f18dc83d19073c0d8a6",
+    "results/chapter4/terra_reasoning_comparison/quality_summary.csv": "35d7b25e208d777a36d6e6e1ed9df6ca9b22ecbc48488cf49338c04763a8bbb2"
+  },
+  "original_completed_run_inventory": "evaluation_artifact_checksums.json (unchanged completion snapshot)",
+  "original_results_preserved": true
+}

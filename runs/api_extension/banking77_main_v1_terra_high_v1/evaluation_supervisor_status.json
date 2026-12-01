@@ -1,0 +1,60 @@
+{
+  "supervisor_pid": 90595,
+  "started_at": "2026-10-28T14:06:38.650395+00:00",
+  "launches": 2,
+  "policy": {
+    "base_delay_s": 60,
+    "max_launches": 10,
+    "max_consecutive_transient_stops_without_success": 3,
+    "recognized_errors": [
+      "HTTP 503",
+      "HTTP 500 with error.type=server_error"
+    ],
+    "failed_case_retries": 0
+  },
+  "state": "completed",
+  "checkpoint_captured_at": "2026-10-28T19:47:26.140052+00:00",
+  "updated_at": "2026-10-28T19:47:26.140061+00:00",
+  "checkpoint": {
+    "recorded": 12201,
+    "provider_completed": 12200,
+    "profiles": {
+      "api:zs_enforced": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4067,
+        "planned": 4067
+      },
+      "api:five_enforced": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4067,
+        "planned": 4067
+      },
+      "api:zs_prompt_only": {
+        "recorded": 4067,
+        "submitted": 4067,
+        "provider_completed": 4066,
+        "planned": 4067
+      }
+    },
+    "latest_failure": {
+      "profile": "api:zs_prompt_only",
+      "sample_id": "banking77_test_01469",
+      "http_status": 503,
+      "ended_at": "2026-10-28T18:37:45.304726+00:00",
+      "payload": {
+        "error": {
+          "code": null,
+          "message": "Sorry, something went wrong.",
+          "param": null,
+          "type": "server_error"
+        }
+      }
+    }
+  },
+  "next_delay_s": 60,
+  "worker_pid": 14575,
+  "worker_exit_code": 0,
+  "completed_at": "2026-10-28T19:47:26.140083+00:00"
+}

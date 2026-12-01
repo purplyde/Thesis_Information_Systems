@@ -1,0 +1,14 @@
+{
+  "upstream": "LGAI-EXAONE/EXAONE-4.0-32B",
+  "upstream_revision": "a1d54d1c148c30881ed27e035b650da489b51b92",
+  "artifact": {
+    "repo": "LGAI-EXAONE/EXAONE-4.0-32B-GGUF",
+    "revision": "b390c77d8be64849356ff7bc6213c8049b5a34b2",
+    "files": [
+      "EXAONE-4.0-32B-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/SCRATCH/codema-models/exaone4/EXAONE-4.0-32B-Q4_K_M.gguf": "738060fec3193ccbd4615b1ac7e6404805af25c0f627093d89cf04a099dfdde8"
+  }
+}

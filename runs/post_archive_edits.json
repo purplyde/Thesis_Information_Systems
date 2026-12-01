@@ -1,0 +1,76 @@
+{
+  "recorded_at": "2026-11-30T17:05:59.027020+00:00",
+  "recorded_from": "Working tree of the full-history repository purplyde/CodeMA, based on commit 3b2a9f25bcc937efb1b0f368dab4c869cc41d84c",
+  "purpose": "Files edited after an API run was archived, verified against the Git history. Audits use this record only when that history is not available. The archive commits refer to the full-history repository.",
+  "records": {
+    "runs/api_extension/banking77_main_v1_terra_high_v1/evaluation_completion.json": {
+      "archived_in_commit": "9d285e79293f9e2beaf89a95aeb5ea441eba7206",
+      "files": {
+        "empirical_chapter4.ipynb": {
+          "sha256_at_run": "fc524b7ec742eee0427329806ca7a1b3c26a4bb8aec5fa10dc2f89442fd0bc2d",
+          "sha256_after_edit": "84e6ef186251184a6ec9f09ea19df02700ff91c226706f077f46d125f368f3b5"
+        },
+        "results/chapter4/4_5_discordant_review.csv": {
+          "sha256_at_run": "e6bf0dde7c8b5e2bcaa34adab962b88d7dc9b8c9ca96d8dd1f14aa2e5477f341",
+          "sha256_after_edit": "5a3ffc198163084e52f7783d58588d7a6bb3d7916246746a63e1f7e7bf6c59b6"
+        },
+        "results/chapter4/4_5_discordant_review.tex": {
+          "sha256_at_run": "e185b525398218411a2a40da07b94396adf8fc948cdd8a2018db413b056db4f4",
+          "sha256_after_edit": "09a5762103a97158f2f6e3c0306bee81c4955c070a52f4975fbccf08008bdb64"
+        },
+        "results/chapter4/4_5_error_review.csv": {
+          "sha256_at_run": "3a3ce10a6c7bfcc210e6f8fb4e199a128048add8dbad07f53ddbd70b163080ea",
+          "sha256_after_edit": "aae9e3be020f7be5d459c750f854087b90d4c1f429cc920fd19817d69f4def22"
+        },
+        "results/chapter4/4_5_error_review.tex": {
+          "sha256_at_run": "c2cd7f7ea134015ca15d17d5489db62f76432c470185fa8d176ff460051d692a",
+          "sha256_after_edit": "9e0e53aefa197ffb7afcc58867302f74c85d7da6a0273ffc9bf7e487c86e8986"
+        },
+        "results/chapter4/analysis_manifest.json": {
+          "sha256_at_run": "d32e096c9ced35b7dec7a05c970341d37205ea9b532ecc461c28af5f45713d98",
+          "sha256_after_edit": "e4aa1a8f6e7915e0150cf42b0e75bd226d2aa8c0d9f962553449a75141d1731c"
+        },
+        "results/chapter4/chapter4_export_guide.md": {
+          "sha256_at_run": "da0de872b16aba25c591bf3fd61756031c2d298aba17560e36b80f79f5edaa98",
+          "sha256_after_edit": "065051db2fa109f568bbb9dd6be5adbb8faa93dc33fb38cbfb9cb697d472f107"
+        },
+        "scripts/audit_terra_evaluation.py": {
+          "sha256_at_run": "eba627c571a2a51dd2a94bcf5e128f9186c43c5b749be6afc18025e9bbeef8fd",
+          "sha256_after_edit": "718828e8e416c4cb66f07e73be9820e8b1dc2a74198d7a8be18b5830f74da89a"
+        },
+        "scripts/audit_terra_high_evaluation.py": {
+          "sha256_at_run": "d76a369dfdf33b55e16d5d2eb140e52b220a6ae56557a1340bb20358f2853c39",
+          "sha256_after_edit": "b0181ecbc3fc4a1ac1f7ff3ff8cf9a1834c78d5c8046ecb3f490caa780088b30"
+        },
+        "scripts/diagnose_terra_low.py": {
+          "sha256_at_run": "bfaf405bc98f309313f2e1870b93fdad8a49e4e265c7502af09c3e5b838fb7ca",
+          "sha256_after_edit": "0beac36b9533c7d9995de18f7b1c7ea87cb395935d88645b5b254427c995a174"
+        },
+        "scripts/export_chapter4_with_terra.py": {
+          "sha256_at_run": "486ef505a393890effb5858a4b333c632500b759ef5aa1d425fb330be1c19cf7",
+          "sha256_after_edit": "a8d04bfd057af1defe9e229780b13055171175a6d5500a3408f60ed19727816d"
+        },
+        "scripts/prepare_terra_high.py": {
+          "sha256_at_run": "e04c0f8c12aed52fcd2e35cbc613a10cfa03f06512aeeebe8143a53d5b784508",
+          "sha256_after_edit": "5dfbdf5a1e185863747052a2560f7227584cea415d6c22bdc8f525d5dca6c17e"
+        },
+        "scripts/review_terra_high_pilot.py": {
+          "sha256_at_run": "e2964a027e270294cd101d0cdd407c1d53723d55233bc5c7c2aae5254246005e",
+          "sha256_after_edit": "9aff31125d94db9d75f782bc276a12006338ccc681d660172a98abc1dd09226f"
+        },
+        "scripts/review_terra_pilot.py": {
+          "sha256_at_run": "09a84e9e94a0c2fe5a118682447c33b0d835cfa876dc3f1509d5e4116f9e4073",
+          "sha256_after_edit": "72bdfac3ec51390873b7dd4e9397d7c34ddbc26ab35785fe07e4182946ff8994"
+        },
+        "scripts/run_terra_api.py": {
+          "sha256_at_run": "f2590b097ad87f6c5bd731836ed7a7c08273e714be8a6727b1ba293d8cbf97e5",
+          "sha256_after_edit": "8ad86ebb29c0122e36f6cb4295010773d960d99f3601bdd4db3608e7ee485004"
+        },
+        "scripts/run_terra_high_api.py": {
+          "sha256_at_run": "c3fa3ebececf67c611b8e6158ed0cb3ea1838a60c2264413b439663afa12c676",
+          "sha256_after_edit": "5bccc31390c40fcfce80bf3d956443f753ae6a14130486b4b235e5ab711b4d63"
+        }
+      }
+    }
+  }
+}

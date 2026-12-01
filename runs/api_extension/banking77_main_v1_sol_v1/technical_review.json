@@ -1,0 +1,41 @@
+{
+  "manifest_sha256": "ded8db5ac798d2364f9599276f2f8a8ac4f491e4615238af0e2e62710fa4af75",
+  "profiles": {
+    "api:zs_enforced": {
+      "responses_sha256": "80b7b4cc15c421e2b87c6af41f2d42450a7528afec2794eb6d446c00c0d1850a",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex reviewed all 20 original validation IDs and complete frozen API requests, exact prompts/schema, completed provider statuses, request IDs, usage categories and preserved raw payloads. Actual macOS Unix deadline checked; one first attempt per case, no retries. API access is verified; provider load/memory are unobserved. Wrong predictions are retained outcomes; no accuracy-based changes. Evidence: technical_review_evidence.json."
+    },
+    "api:five_enforced": {
+      "responses_sha256": "2cdb86b1ef634d7cc430ac565e567e65e88fcc246bde87c1faa57d5b98fb86b8",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex reviewed all 20 original validation IDs and complete frozen API requests, exact prompts/schema, completed provider statuses, request IDs, usage categories and preserved raw payloads. Actual macOS Unix deadline checked; one first attempt per case, no retries. API access is verified; provider load/memory are unobserved. Wrong predictions are retained outcomes; no accuracy-based changes. Evidence: technical_review_evidence.json."
+    },
+    "api:zs_prompt_only": {
+      "responses_sha256": "2894583bad19f734a63ba9ada6aeba9d26190fe45b3349d943b87f0c7cf1efcc",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Codex reviewed all 20 original validation IDs and complete frozen API requests, exact prompts/schema, completed provider statuses, request IDs, usage categories and preserved raw payloads. Actual macOS Unix deadline checked; one first attempt per case, no retries. API access is verified; provider load/memory are unobserved. Wrong predictions are retained outcomes; no accuracy-based changes. Evidence: technical_review_evidence.json."
+    }
+  }
+}

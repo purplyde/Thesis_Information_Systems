@@ -1,0 +1,8 @@
+{
+  "recorded_date": "2026-10-28",
+  "hold": true,
+  "authorized_stages": [],
+  "direct_user_authorization": null,
+  "reason": "User requested preparation and diagnosis, and explicitly said they will give a go before Terra-high evaluation starts. No pilot, access probe or test call is authorized yet.",
+  "release_policy": "A subsequent direct user go must be recorded here with time, exact instruction and authorized stages before any live request. Setup, check, tests and offline analysis cannot release this hold."
+}

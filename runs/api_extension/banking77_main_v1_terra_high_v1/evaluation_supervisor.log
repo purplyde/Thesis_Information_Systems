@@ -1,0 +1,4 @@
+Supervisor: worker 90598 running from 0 saved attempts.
+Supervisor: waiting 60s after recorded service error; failed cases will not be retried.
+Supervisor: worker 14575 running from 9697 saved attempts.
+Supervisor: full evaluation completed; every planned case has a first-attempt record.

@@ -1,0 +1,14 @@
+{
+  "upstream": "meta-models/Muse-Glimmer-30B",
+  "upstream_revision": "a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+  "artifact": {
+    "repo": "meta-models/Muse-Glimmer-30B-GGUF",
+    "revision": "70bf1b61ac09f91b24d39038091b41c582bc5d7a",
+    "files": [
+      "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/SCRATCH/codema-models/muse/Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manifest_sha256": "f8ed5dd86f765086507db8e559d7157538006e93e7497ed9ec405532163ac2e7",
+  "profiles": {
+    "api:zs_enforced": {
+      "responses_sha256": "e1be501677edd455969cb6c009b3b374be03c9f78406e6fb66f88e25a08598fc",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Reviewed every original validation case, full frozen prompt and adapted Terra-low request, schema, raw payload, request ID, usage, scoring and first-attempt journal. macOS hard deadline independently checked. API access verified; provider compute/memory unobserved. Wrong predictions retained; no accuracy tuning. Evidence: technical_review_evidence.json and review_terra_pilot.py."
+    },
+    "api:five_enforced": {
+      "responses_sha256": "3d52266fc85887761c42aa720b995334fa2ae63f61f4bc9b8bd731c3e1a2be64",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Reviewed every original validation case, full frozen prompt and adapted Terra-low request, schema, raw payload, request ID, usage, scoring and first-attempt journal. macOS hard deadline independently checked. API access verified; provider compute/memory unobserved. Wrong predictions retained; no accuracy tuning. Evidence: technical_review_evidence.json and review_terra_pilot.py."
+    },
+    "api:zs_prompt_only": {
+      "responses_sha256": "b614ccc7275199689f5ab8f540237cbe4f53a7735f1d0f0f66a42516ec91f7c9",
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      },
+      "reviewer_note": "Reviewed every original validation case, full frozen prompt and adapted Terra-low request, schema, raw payload, request ID, usage, scoring and first-attempt journal. macOS hard deadline independently checked. API access verified; provider compute/memory unobserved. Wrong predictions retained; no accuracy tuning. Evidence: technical_review_evidence.json and review_terra_pilot.py."
+    }
+  }
+}

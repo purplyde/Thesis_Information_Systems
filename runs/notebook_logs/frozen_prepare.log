@@ -1,0 +1,6 @@
+Stage: prepare; GPT-6.1 Sol calls enabled: False; Python: /home/RDC/akdaghav/CodeMA/ma_env/bin/python; outputs: /home/RDC/akdaghav/CodeMA/results/chapter4
+Annotation: complete ; confirmed validation/test: 100 987
+Constructed validator, metric-denominator and threshold checks passed.
+Preparation and constructed checks completed; no empirical predictions made.
+Next: annotations are complete when reported above; finish definition and deployment review, then run train and pilot before protocol freeze.
+Then configure verified university artifacts/hardware in config/local.json and use train -> pilot -> freeze -> evaluate.

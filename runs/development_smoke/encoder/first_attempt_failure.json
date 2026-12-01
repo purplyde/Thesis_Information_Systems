@@ -1,0 +1,46 @@
+{
+  "id": "encoder",
+  "purpose": "runtime smoke test; newly initialized classifier head; no accuracy claims",
+  "artifact": {
+    "repo": "microsoft/deberta-v3-large",
+    "status_code": 200,
+    "revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "gated": false,
+    "pipeline_tag": "fill-mask",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "generator_config.json",
+      "pytorch_model.bin",
+      "pytorch_model.generator.bin",
+      "spm.model",
+      "tf_model.h5",
+      "tokenizer_config.json"
+    ]
+  },
+  "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "transformers": "4.57.6",
+    "sentencepiece": "0.2.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "device": "Quadro RTX 8000",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "bf16_native_supported": false,
+  "bf16_emulation_supported": true,
+  "precision": "fp32",
+  "status": "failed",
+  "load_and_download_s": 4.1465522409416735,
+  "forward_s": 0.3898117190692574,
+  "logits_shape": [
+    2,
+    77
+  ],
+  "logits_finite": true,
+  "error": "RuntimeError: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward."
+}

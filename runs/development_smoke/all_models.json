@@ -1,0 +1,186 @@
+[
+  {
+    "id": "llama32",
+    "status": "tested",
+    "requests": 9,
+    "valid": 8,
+    "correct": 7,
+    "load_s": 5.0173798247706145,
+    "note": "Initial test used a different three-case validation sample and output budget."
+  },
+  {
+    "id": "ministral3",
+    "status": "tested",
+    "requests": 9,
+    "valid": 6,
+    "correct": 4,
+    "load_s": 3.011006618849933,
+    "gpu_process": [
+      "3844460, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 6068 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 1.0007226769812405,
+    "max_s": 1.1366314531769603,
+    "gpu_layers": {
+      "offloaded": 35,
+      "total": 35
+    }
+  },
+  {
+    "id": "phi4",
+    "status": "tested",
+    "requests": 9,
+    "valid": 6,
+    "correct": 4,
+    "load_s": 3.121085565071553,
+    "gpu_process": [
+      "3846240, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 10300 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 1.461324640084058,
+    "max_s": 1.8527091739233583,
+    "gpu_layers": {
+      "offloaded": 41,
+      "total": 41
+    }
+  },
+  {
+    "id": "magistral",
+    "status": "tested",
+    "requests": 9,
+    "valid": 9,
+    "correct": 6,
+    "load_s": 5.01156857307069,
+    "gpu_process": [
+      "3848864, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15018 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 2.648579932982102,
+    "max_s": 2.9825579759199172,
+    "gpu_layers": {
+      "offloaded": 41,
+      "total": 41
+    }
+  },
+  {
+    "id": "exaone4",
+    "status": "tested",
+    "requests": 9,
+    "valid": 6,
+    "correct": 1,
+    "load_s": 6.463452925905585,
+    "gpu_process": [
+      "3851335, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 19948 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 1.007260357029736,
+    "max_s": 23.460858603939414,
+    "gpu_layers": {
+      "offloaded": 65,
+      "total": 65
+    }
+  },
+  {
+    "id": "qwen38",
+    "status": "tested",
+    "requests": 9,
+    "valid": 9,
+    "correct": 7,
+    "load_s": 5.933798284968361,
+    "gpu_process": [
+      "3854464, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15690 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 6.763969444902614,
+    "max_s": 22.476412574993446,
+    "gpu_layers": {
+      "offloaded": 66,
+      "total": 66
+    }
+  },
+  {
+    "id": "muse",
+    "status": "tested",
+    "requests": 9,
+    "valid": 9,
+    "correct": 4,
+    "load_s": 6.175999723142013,
+    "gpu_process": [
+      "3856080, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15824 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 3.4269364380743355,
+    "max_s": 48.84570769080892,
+    "gpu_layers": {
+      "offloaded": 53,
+      "total": 53
+    }
+  },
+  {
+    "id": "scout",
+    "status": "tested",
+    "requests": 9,
+    "valid": 9,
+    "correct": 5,
+    "load_s": 18.126559901051223,
+    "gpu_process": [
+      "3861489, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 35682 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": false,
+    "min_s": 18.979033571202308,
+    "max_s": 29.49824892100878,
+    "gpu_layers": {
+      "offloaded": 49,
+      "total": 49
+    },
+    "cpu_overflow_layers": 26
+  },
+  {
+    "id": "gptoss",
+    "status": "tested",
+    "requests": 9,
+    "valid": 9,
+    "correct": 6,
+    "load_s": 17.54041161085479,
+    "gpu_process": [
+      "3866895, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 35630 MiB"
+    ],
+    "server_stopped": true,
+    "error": null,
+    "weights_cached": true,
+    "min_s": 15.785833182977512,
+    "max_s": 25.920406403951347,
+    "gpu_layers": {
+      "offloaded": 37,
+      "total": 37
+    },
+    "cpu_overflow_layers": 17
+  },
+  {
+    "id": "encoder",
+    "status": "tested",
+    "note": "runtime smoke test; newly initialized classifier head; no accuracy claims",
+    "forward_s": 0.19176561408676207,
+    "training_step_s": 0.742540662875399,
+    "error": null
+  },
+  {
+    "id": "api",
+    "status": "not_run",
+    "note": "No OpenAI API key configured; execution switch remains off."
+  }
+]

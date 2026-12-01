@@ -1,0 +1,16 @@
+Uploading: seed_13 1740611956 bytes
+Verifying by streamed download: seed_13
+Uploaded and download-verified: seed_13
+Uploading: seed_42 1740611956 bytes
+Verifying by streamed download: seed_42
+Uploaded and download-verified: seed_42
+Uploading: seed_2026 1740611956 bytes
+Verifying by streamed download: seed_2026
+Uploaded and download-verified: seed_2026
+Uploading: search_lr_1e-05 1740611956 bytes
+Verifying by streamed download: search_lr_1e-05
+Uploaded and download-verified: search_lr_1e-05
+Uploading: search_lr_2e-05 1740611956 bytes
+Verifying by streamed download: search_lr_2e-05
+Uploaded and download-verified: search_lr_2e-05
+All five original checkpoint assets published and verified: https://github.com/purplyde/CodeMA/releases/tag/codema-trained-encoder-snapshot-2026-10-18

@@ -1,0 +1,157 @@
+{
+  "started_at": "2026-10-08T00:09:24.823707+00:00",
+  "api_enabled": false,
+  "models": {
+    "encoder_42": {
+      "status": "completed",
+      "duration_s": 8.591031613992527,
+      "runtime": [
+        {
+          "model_id": "encoder_42",
+          "started": true,
+          "terminated": true,
+          "pid": 797163,
+          "gpu_process": [
+            "797163, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 1840 MiB"
+          ]
+        }
+      ]
+    },
+    "llama32": {
+      "status": "completed",
+      "duration_s": 30.601558338152245,
+      "runtime": [
+        {
+          "model_id": "llama32",
+          "started": true,
+          "terminated": true,
+          "pid": 797316,
+          "gpu_process": [
+            "797316, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 3088 MiB"
+          ]
+        }
+      ]
+    },
+    "gptoss": {
+      "status": "completed",
+      "duration_s": 1070.8383404770866,
+      "runtime": [
+        {
+          "model_id": "gptoss",
+          "started": true,
+          "terminated": true,
+          "pid": 798421,
+          "gpu_process": [
+            "798421, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 39428 MiB"
+          ]
+        }
+      ]
+    },
+    "ministral3": {
+      "status": "completed",
+      "duration_s": 117.4160963180475,
+      "runtime": [
+        {
+          "model_id": "ministral3",
+          "started": true,
+          "terminated": true,
+          "pid": 806926,
+          "gpu_process": [
+            "806926, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 6068 MiB"
+          ]
+        }
+      ]
+    },
+    "phi4": {
+      "status": "completed",
+      "duration_s": 188.34143891488202,
+      "runtime": [
+        {
+          "model_id": "phi4",
+          "started": true,
+          "terminated": true,
+          "pid": 807885,
+          "gpu_process": [
+            "807885, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 10300 MiB"
+          ]
+        }
+      ]
+    },
+    "magistral": {
+      "status": "completed",
+      "duration_s": 320.5300136639271,
+      "runtime": [
+        {
+          "model_id": "magistral",
+          "started": true,
+          "terminated": true,
+          "pid": 809512,
+          "gpu_process": [
+            "809512, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 15018 MiB"
+          ]
+        }
+      ]
+    },
+    "qwen38": {
+      "status": "completed",
+      "duration_s": 680.5818698308431,
+      "runtime": [
+        {
+          "model_id": "qwen38",
+          "started": true,
+          "terminated": true,
+          "pid": 811701,
+          "gpu_process": [
+            "811701, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 15690 MiB"
+          ]
+        }
+      ]
+    },
+    "muse": {
+      "status": "completed",
+      "duration_s": 804.7147287528496,
+      "runtime": [
+        {
+          "model_id": "muse",
+          "started": true,
+          "terminated": true,
+          "pid": 816866,
+          "gpu_process": [
+            "816866, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 15824 MiB"
+          ]
+        }
+      ]
+    },
+    "exaone4": {
+      "status": "completed",
+      "duration_s": 701.6668560430408,
+      "runtime": [
+        {
+          "model_id": "exaone4",
+          "started": true,
+          "terminated": true,
+          "pid": 825355,
+          "gpu_process": [
+            "825355, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 19948 MiB"
+          ]
+        }
+      ]
+    },
+    "scout": {
+      "status": "completed",
+      "duration_s": 1913.8082326999865,
+      "runtime": [
+        {
+          "model_id": "scout",
+          "started": true,
+          "terminated": true,
+          "pid": 832154,
+          "gpu_process": [
+            "832154, GPU-4ed95c57-9689-3b1d-76dc-918e581a993b, 39086 MiB"
+          ]
+        }
+      ]
+    }
+  },
+  "finished_at": "2026-10-08T01:46:41.932700+00:00"
+}

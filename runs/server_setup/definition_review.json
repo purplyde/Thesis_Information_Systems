@@ -1,0 +1,11 @@
+{
+  "reviewer": "Codex assistant",
+  "source": "remaining training only",
+  "labels": 77,
+  "examples": 385,
+  "definitions_sha256": "76fe4692a08c3f657a4da4d2a4410f584369618c75dbeac998ac13124b16343b",
+  "codebook_sha256": "bf4760a9a75012b3f3936adf41aeb82c9d602dd67c0b5f0be04468bf651d7b81",
+  "wording_changes": false,
+  "author_approval": "Approved by user in this session",
+  "approval_recorded_at": "2026-10-07T22:19:25.115863+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "api:zs_enforced": {
+    "independent_sklearn_accuracy": 0.8165584415584416,
+    "independent_sklearn_macro_f1": 0.8429956519072145,
+    "independent_false_rejection": 0.08149350649350649,
+    "matches_frozen_metrics": true
+  },
+  "api:five_enforced": {
+    "independent_sklearn_accuracy": 0.8214285714285714,
+    "independent_sklearn_macro_f1": 0.8474963025501118,
+    "independent_false_rejection": 0.07987012987012987,
+    "matches_frozen_metrics": true
+  },
+  "api:zs_prompt_only": {
+    "independent_sklearn_accuracy": 0.7902597402597402,
+    "independent_sklearn_macro_f1": 0.8290195327582123,
+    "independent_false_rejection": 0.11233766233766233,
+    "matches_frozen_metrics": true
+  },
+  "protected_files_unchanged": 297,
+  "original_results_unchanged": true
+}

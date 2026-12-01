@@ -1,0 +1,116 @@
+Stage: prepare; GPT-6.1 Sol calls enabled: False; Python: /home/RDC/akdaghav/CodeMA/ma_env/bin/python; outputs: /home/RDC/akdaghav/CodeMA/results/chapter4
+            id  ...  deployment
+0      llama32  ...  university
+1   ministral3  ...  university
+2         phi4  ...  university
+3    magistral  ...  university
+4       qwen38  ...  university
+5         muse  ...  university
+6      exaone4  ...  university
+7        scout  ...  university
+8       gptoss  ...  university
+9          api  ...    external
+10     encoder  ...  university
+
+[11 rows x 4 columns]
+                         partition     n
+0                  BANKING77 train  8002
+1             BANKING77 validation  2001
+2                   BANKING77 test  3080
+3  CLINC OOS validation candidates   100
+4        CLINC OOS test candidates  1000
+Annotation: complete ; confirmed validation/test: 100 987
+               sample_id  ...                                               text
+0  banking77_train_00171  ...  Can I add a card that I just found (again) to ...
+1  banking77_train_09759  ...  Apple pay is not accepting my American Express...
+2  banking77_train_00603  ...  Why is there an extra pound charge that is pen...
+3  banking77_train_03756  ...           I need to change my contact information.
+4  banking77_train_05658  ...  I think there has been a mistake with my transfer
+
+[5 rows x 3 columns]
+Constructed validator, metric-denominator and threshold checks passed.
+Preparation and constructed checks completed; no empirical predictions made.
+Next: annotations are complete when reported above; finish definition and deployment review, then run train and pilot before protocol freeze.
+Then configure verified university artifacts/hardware in config/local.json and use train -> pilot -> freeze -> evaluate.
+Formal pilot: encoder_42
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: llama32
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: gptoss
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: ministral3
+Downloading ministral3: Ministral-3-8B-Instruct-2512-Q4_K_M.gguf (5.20 GB)
+  ministral3: 2.6/5.2 GB
+  Verified ministral3 in 51.6s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: phi4
+Downloading phi4: phi-4-Q4_K_M.gguf (9.05 GB)
+  phi4: 2.8/9.1 GB
+  phi4: 6.8/9.1 GB
+  Verified phi4 in 86.1s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: magistral
+Evicting tested scratch cache gptoss; artifact and responses retained
+Downloading magistral: mistralai_Magistral-Small-2506-Q4_K_M.gguf (14.33 GB)
+  magistral: 2.7/14.3 GB
+  magistral: 6.5/14.3 GB
+  magistral: 10.3/14.3 GB
+  magistral: 13.2/14.3 GB
+  Verified magistral in 146.7s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: qwen38
+Downloading qwen38: Qwen3.8-27B-UD-Q4_K_M.gguf (16.46 GB)
+  qwen38: 2.7/16.5 GB
+  qwen38: 6.6/16.5 GB
+  qwen38: 10.3/16.5 GB
+  qwen38: 13.2/16.5 GB
+  Verified qwen38 in 157.2s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: muse
+Downloading muse: Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf (16.76 GB)
+  muse: 2.7/16.8 GB
+  muse: 5.5/16.8 GB
+  muse: 9.3/16.8 GB
+  muse: 13.2/16.8 GB
+  Verified muse in 159.8s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: exaone4
+Evicting tested scratch cache ministral3; artifact and responses retained
+Downloading exaone4: EXAONE-4.0-32B-Q4_K_M.gguf (19.34 GB)
+  exaone4: 2.5/19.3 GB
+  exaone4: 5.7/19.3 GB
+  exaone4: 8.9/19.3 GB
+  exaone4: 12.5/19.3 GB
+  exaone4: 15.7/19.3 GB
+  Verified exaone4 in 183.4s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot: scout
+Evicting tested scratch cache phi4; artifact and responses retained
+Evicting tested scratch cache magistral; artifact and responses retained
+Evicting tested scratch cache qwen38; artifact and responses retained
+Evicting tested scratch cache muse; artifact and responses retained
+Evicting tested scratch cache exaone4; artifact and responses retained
+Downloading scout: Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf (49.85 GB)
+  scout: 2.5/49.8 GB
+  scout: 6.3/49.8 GB
+  scout: 10.0/49.8 GB
+  scout: 13.7/49.8 GB
+  scout: 16.8/49.8 GB
+  scout: 20.5/49.8 GB
+  scout: 24.0/49.8 GB
+  scout: 27.6/49.8 GB
+  scout: 30.4/49.8 GB
+  scout: 34.2/49.8 GB
+  scout: 37.0/49.8 GB
+  scout: 40.9/49.8 GB
+  scout: 44.3/49.8 GB
+  scout: 47.0/49.8 GB
+  Verified scout in 466.6s
+Downloading scout: Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf (15.51 GB)
+  scout: 2.7/15.5 GB
+  scout: 6.2/15.5 GB
+  scout: 9.7/15.5 GB
+  scout: 13.7/15.5 GB
+  Verified scout in 146.7s
+Pilot completed. Inspect logs and complete technical checks: /home/RDC/akdaghav/CodeMA/runs/pilot/technical_review_initial.json
+Formal pilot attempts finished; inspect saved technical checks and failures.

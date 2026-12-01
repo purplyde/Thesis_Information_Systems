@@ -1,0 +1,15 @@
+{
+  "launched_at": "2026-10-28T14:06:38.599019+00:00",
+  "pid": 90595,
+  "command": [
+    "/Users/havin/CodeMA/ma_env/bin/python",
+    "-u",
+    "/Users/havin/CodeMA/scripts/supervise_terra_high_evaluation.py"
+  ],
+  "log": "evaluation_supervisor.log",
+  "cwd": "/Users/havin/CodeMA",
+  "planned_test_attempts": 12201,
+  "pilot_archive_commit": "d03627859a2299bfa66cb355ec09f1ad1e83ed4b",
+  "authorization": "evaluation_authorization.json",
+  "technical_review": "technical_review.json"
+}

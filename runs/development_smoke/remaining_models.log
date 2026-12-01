@@ -1,0 +1,201 @@
+Downloading ministral3: Ministral-3-8B-Instruct-2512-Q4_K_M.gguf (5.20 GB)
+  ministral3: 3.0/5.2 GB
+  Verified ministral3 in 53.4s
+Loaded ministral3 in 3.01s; GPU process ['3844460, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 6068 MiB']
+ministral3 zs_enforced banking77_train_06536: correct, 1.09s
+ministral3 zs_enforced banking77_train_01153: correct, 1.02s
+ministral3 zs_enforced banking77_train_00237: wrong_intent, 1.00s
+ministral3 five_enforced banking77_train_06536: correct, 1.13s
+ministral3 five_enforced banking77_train_01153: correct, 1.08s
+ministral3 five_enforced banking77_train_00237: wrong_intent, 1.08s
+ministral3 zs_prompt_only banking77_train_06536: invalid_output, 1.12s
+ministral3 zs_prompt_only banking77_train_01153: invalid_output, 1.12s
+ministral3 zs_prompt_only banking77_train_00237: invalid_output, 1.14s
+RESULT {"id": "ministral3", "status": "tested", "n_requests": 9, "valid": 6, "correct": 4}
+Downloading phi4: phi-4-Q4_K_M.gguf (9.05 GB)
+  phi4: 1.3/9.1 GB
+  phi4: 2.9/9.1 GB
+  phi4: 3.9/9.1 GB
+  phi4: 5.1/9.1 GB
+  phi4: 6.4/9.1 GB
+  phi4: 8.1/9.1 GB
+  Verified phi4 in 196.6s
+Loaded phi4 in 3.12s; GPU process ['3846240, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 10300 MiB']
+phi4 zs_enforced banking77_train_06536: correct, 1.67s
+phi4 zs_enforced banking77_train_01153: correct, 1.60s
+phi4 zs_enforced banking77_train_00237: wrong_intent, 1.46s
+phi4 five_enforced banking77_train_06536: correct, 1.80s
+phi4 five_enforced banking77_train_01153: correct, 1.74s
+phi4 five_enforced banking77_train_00237: wrong_intent, 1.75s
+phi4 zs_prompt_only banking77_train_06536: invalid_output, 1.85s
+phi4 zs_prompt_only banking77_train_01153: invalid_output, 1.78s
+phi4 zs_prompt_only banking77_train_00237: invalid_output, 1.71s
+RESULT {"id": "phi4", "status": "tested", "n_requests": 9, "valid": 6, "correct": 4}
+Downloading magistral: mistralai_Magistral-Small-2506-Q4_K_M.gguf (14.33 GB)
+  magistral: 0.7/14.3 GB
+  magistral: 0.9/14.3 GB
+  magistral: 2.6/14.3 GB
+Skipping completed ministral3
+Skipping completed phi4
+Downloading magistral: mistralai_Magistral-Small-2506-Q4_K_M.gguf (14.33 GB)
+  Resuming verified-prefix download at 3.56 GB
+  magistral: 5.5/14.3 GB
+  magistral: 8.5/14.3 GB
+  magistral: 11.4/14.3 GB
+  Verified magistral in 118.8s
+Loaded magistral in 5.01s; GPU process ['3848864, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15018 MiB']
+magistral zs_enforced banking77_train_06536: correct, 2.82s
+magistral zs_enforced banking77_train_01153: correct, 2.70s
+magistral zs_enforced banking77_train_00237: wrong_intent, 2.67s
+magistral five_enforced banking77_train_06536: correct, 2.98s
+magistral five_enforced banking77_train_01153: correct, 2.91s
+magistral five_enforced banking77_train_00237: wrong_intent, 2.65s
+magistral zs_prompt_only banking77_train_06536: correct, 2.78s
+magistral zs_prompt_only banking77_train_01153: correct, 2.69s
+magistral zs_prompt_only banking77_train_00237: wrong_intent, 2.65s
+RESULT {"id": "magistral", "status": "tested", "n_requests": 9, "valid": 9, "correct": 6}
+Downloading exaone4: EXAONE-4.0-32B-Q4_K_M.gguf (19.34 GB)
+  exaone4: 1.3/19.3 GB
+  exaone4: 2.8/19.3 GB
+  exaone4: 4.2/19.3 GB
+  exaone4: 5.7/19.3 GB
+Skipping completed ministral3
+Skipping completed phi4
+Skipping completed magistral
+Downloading exaone4: EXAONE-4.0-32B-Q4_K_M.gguf (19.34 GB)
+  Resuming verified-prefix download at 7.05 GB
+  exaone4: 7.2/19.3 GB
+  exaone4: 10.8/19.3 GB
+  exaone4: 14.0/19.3 GB
+  exaone4: 18.4/19.3 GB
+  Verified exaone4 in 135.0s
+Loaded exaone4 in 6.46s; GPU process ['3851335, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 19948 MiB']
+exaone4 zs_enforced banking77_train_06536: wrong_intent, 1.36s
+exaone4 zs_enforced banking77_train_01153: wrong_intent, 1.01s
+exaone4 zs_enforced banking77_train_00237: wrong_intent, 1.58s
+exaone4 five_enforced banking77_train_06536: wrong_intent, 1.91s
+exaone4 five_enforced banking77_train_01153: correct, 1.65s
+exaone4 five_enforced banking77_train_00237: wrong_intent, 1.62s
+exaone4 zs_prompt_only banking77_train_06536: invalid_output, 21.39s
+exaone4 zs_prompt_only banking77_train_01153: invalid_output, 23.46s
+exaone4 zs_prompt_only banking77_train_00237: invalid_output, 18.28s
+RESULT {"id": "exaone4", "status": "tested", "n_requests": 9, "valid": 6, "correct": 1}
+Downloading qwen38: Qwen3.8-27B-UD-Q4_K_M.gguf (16.46 GB)
+  qwen38: 2.4/16.5 GB
+  qwen38: 7.1/16.5 GB
+  qwen38: 10.7/16.5 GB
+  qwen38: 14.4/16.5 GB
+  Verified qwen38 in 151.6s
+Loaded qwen38 in 6.01s; GPU process ['3853083, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15690 MiB']
+qwen38 zs_enforced banking77_train_06536: invalid_output, 3.89s
+qwen38 zs_enforced banking77_train_01153: invalid_output, 3.76s
+qwen38 zs_enforced banking77_train_00237: invalid_output, 3.90s
+qwen38 five_enforced banking77_train_06536: invalid_output, 3.94s
+qwen38 five_enforced banking77_train_01153: invalid_output, 3.93s
+qwen38 five_enforced banking77_train_00237: invalid_output, 4.10s
+qwen38 zs_prompt_only banking77_train_06536: correct, 9.47s
+qwen38 zs_prompt_only banking77_train_01153: correct, 7.12s
+qwen38 zs_prompt_only banking77_train_00237: wrong_intent, 22.07s
+RESULT {"id": "qwen38", "status": "tested", "n_requests": 9, "valid": 3, "correct": 2}
+Evicting tested scratch cache ministral3; artifact and responses retained
+Downloading muse: Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf (16.76 GB)
+  muse: 2.4/16.8 GB
+  muse: 6.2/16.8 GB
+Loaded qwen38 in 5.93s; GPU process ['3854464, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15690 MiB']
+qwen38 zs_enforced banking77_train_06536: correct, 9.36s
+qwen38 zs_enforced banking77_train_01153: correct, 7.26s
+qwen38 zs_enforced banking77_train_00237: wrong_intent, 22.34s
+qwen38 five_enforced banking77_train_06536: correct, 8.79s
+qwen38 five_enforced banking77_train_01153: correct, 6.76s
+qwen38 five_enforced banking77_train_00237: correct, 9.69s
+qwen38 zs_prompt_only banking77_train_06536: correct, 9.44s
+qwen38 zs_prompt_only banking77_train_01153: correct, 7.06s
+qwen38 zs_prompt_only banking77_train_00237: wrong_intent, 22.48s
+RESULT {"id": "qwen38", "status": "tested", "n_requests": 9, "valid": 9, "correct": 7}
+Skipping completed ministral3
+Skipping completed phi4
+Skipping completed magistral
+Skipping completed exaone4
+Skipping completed qwen38
+Evicting tested scratch cache phi4; artifact and responses retained
+Downloading muse: Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf (16.76 GB)
+  Resuming verified-prefix download at 7.40 GB
+  muse: 7.5/16.8 GB
+  muse: 12.3/16.8 GB
+  Verified muse in 104.1s
+Loaded muse in 6.18s; GPU process ['3856080, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 15824 MiB']
+muse zs_enforced banking77_train_06536: wrong_intent, 48.85s
+muse zs_enforced banking77_train_01153: correct, 10.61s
+muse zs_enforced banking77_train_00237: wrong_intent, 20.00s
+muse five_enforced banking77_train_06536: correct, 3.62s
+muse five_enforced banking77_train_01153: correct, 3.64s
+muse five_enforced banking77_train_00237: wrong_intent, 3.43s
+muse zs_prompt_only banking77_train_06536: wrong_intent, 48.79s
+muse zs_prompt_only banking77_train_01153: correct, 10.29s
+muse zs_prompt_only banking77_train_00237: wrong_intent, 19.88s
+RESULT {"id": "muse", "status": "tested", "n_requests": 9, "valid": 9, "correct": 4}
+Evicting tested scratch cache magistral; artifact and responses retained
+Evicting tested scratch cache exaone4; artifact and responses retained
+Evicting tested scratch cache qwen38; artifact and responses retained
+Evicting tested scratch cache muse; artifact and responses retained
+Downloading scout: Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00001-of-00002.gguf (49.85 GB)
+  scout: 2.7/49.8 GB
+  scout: 5.2/49.8 GB
+  scout: 10.1/49.8 GB
+  scout: 13.5/49.8 GB
+  scout: 16.6/49.8 GB
+  scout: 21.3/49.8 GB
+  scout: 23.9/49.8 GB
+  scout: 28.5/49.8 GB
+  scout: 31.2/49.8 GB
+  scout: 35.9/49.8 GB
+  scout: 39.9/49.8 GB
+  scout: 44.6/49.8 GB
+  scout: 48.4/49.8 GB
+  Verified scout in 442.9s
+Downloading scout: Q4_K_M/Llama-4-Scout-17B-16E-Instruct-Q4_K_M-00002-of-00002.gguf (15.51 GB)
+  scout: 2.3/15.5 GB
+  scout: 5.4/15.5 GB
+  scout: 10.2/15.5 GB
+  scout: 12.9/15.5 GB
+  Verified scout in 144.7s
+Loaded scout in 18.13s; GPU process ['3861489, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 35682 MiB']
+scout zs_enforced banking77_train_06536: correct, 19.74s
+scout zs_enforced banking77_train_01153: correct, 19.38s
+scout zs_enforced banking77_train_00237: wrong_intent, 22.29s
+scout five_enforced banking77_train_06536: wrong_intent, 27.29s
+scout five_enforced banking77_train_01153: correct, 26.79s
+scout five_enforced banking77_train_00237: wrong_intent, 29.50s
+scout zs_prompt_only banking77_train_06536: correct, 19.14s
+scout zs_prompt_only banking77_train_01153: correct, 18.98s
+scout zs_prompt_only banking77_train_00237: wrong_intent, 21.99s
+RESULT {"id": "scout", "status": "tested", "n_requests": 9, "valid": 9, "correct": 5}
+Evicting tested scratch cache scout; artifact and responses retained
+Downloading gptoss: gpt-oss-120b-MXFP4.gguf (63.39 GB)
+  gptoss: 2.2/63.4 GB
+  gptoss: 6.5/63.4 GB
+  gptoss: 10.9/63.4 GB
+  gptoss: 15.2/63.4 GB
+  gptoss: 19.4/63.4 GB
+  gptoss: 23.4/63.4 GB
+  gptoss: 27.9/63.4 GB
+  gptoss: 32.2/63.4 GB
+  gptoss: 36.5/63.4 GB
+  gptoss: 40.9/63.4 GB
+  gptoss: 45.3/63.4 GB
+  gptoss: 49.8/63.4 GB
+  gptoss: 52.1/63.4 GB
+  gptoss: 56.9/63.4 GB
+  gptoss: 61.3/63.4 GB
+  Verified gptoss in 553.8s
+Loaded gptoss in 17.54s; GPU process ['3866895, GPU-7fd1162a-90a2-99c8-889f-03bb0e2c0577, 35630 MiB']
+gptoss zs_enforced banking77_train_06536: correct, 16.96s
+gptoss zs_enforced banking77_train_01153: correct, 15.79s
+gptoss zs_enforced banking77_train_00237: wrong_intent, 20.18s
+gptoss five_enforced banking77_train_06536: correct, 21.94s
+gptoss five_enforced banking77_train_01153: correct, 19.86s
+gptoss five_enforced banking77_train_00237: wrong_intent, 25.92s
+gptoss zs_prompt_only banking77_train_06536: correct, 16.63s
+gptoss zs_prompt_only banking77_train_01153: correct, 15.90s
+gptoss zs_prompt_only banking77_train_00237: wrong_intent, 20.17s
+RESULT {"id": "gptoss", "status": "tested", "n_requests": 9, "valid": 9, "correct": 6}

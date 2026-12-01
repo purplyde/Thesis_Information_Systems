@@ -1,0 +1,18 @@
+{
+  "launched_at": "2026-10-27T23:38:31.578415+00:00",
+  "pid": 83576,
+  "command": [
+    "/Users/havin/CodeMA/ma_env/bin/python",
+    "-u",
+    "/Users/havin/CodeMA/scripts/run_terra_api.py",
+    "evaluate"
+  ],
+  "cwd": "/Users/havin/CodeMA",
+  "log": "evaluation_execution.log",
+  "extension_id": "banking77_main_v1_terra_low_v1",
+  "planned_requests": 12201,
+  "resume": true,
+  "supervisor_pid": 83574,
+  "prior_recorded_attempts": 8468,
+  "record_type": "Supervised launch event; check evaluation_supervisor_status.json for live state."
+}

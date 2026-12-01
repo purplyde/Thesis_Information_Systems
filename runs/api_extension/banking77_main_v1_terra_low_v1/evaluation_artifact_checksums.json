@@ -1,0 +1,262 @@
+{
+  "date": "2026-10-28",
+  "scope": "Full-evaluation completion snapshot; excludes this inventory itself. Regenerating audit reports changes timestamps and requires a new inventory.",
+  "files": {
+    "EVALUATION_PROGRESS.md": {
+      "sha256": "4c79b6ad542f952197b3ffff5dd475e016cec0e4106194878bbf5d374cffb7e6",
+      "bytes": 1035
+    },
+    "EVALUATION_REPORT.md": {
+      "sha256": "45b959862a0190adc4ceac01c0624ce54cc1b6238f6174fdfbad1132b20a11e4",
+      "bytes": 2087
+    },
+    "PILOT_REPORT.md": {
+      "sha256": "cc3de9869b716f62ffea3192da41fedef307ff47f8936a2ae0ae61b0c65a1605",
+      "bytes": 1237
+    },
+    "REPRODUCTION.md": {
+      "sha256": "38f4d3ca0895b0de423ae4bf3a51213bbdfdbcb1a3ad7c4ad22f3fce536e9c21",
+      "bytes": 3790
+    },
+    "access_check.json": {
+      "sha256": "a04e2915fef12e8f03da612c837f378fde5ca37c994bb783cedaae181e365a7a",
+      "bytes": 194
+    },
+    "archive/.env.example": {
+      "sha256": "c70705b038a2e13b1b82b163d611c54a00b74f0579bda4163f0e2c95c54f0716",
+      "bytes": 179
+    },
+    "archive/api_environment.json": {
+      "sha256": "824c23c6df0711646fcfc89b25b3045eada280083b348c952cd684650bcc7765",
+      "bytes": 3862
+    },
+    "archive/audit_terra_evaluation.py": {
+      "sha256": "eba627c571a2a51dd2a94bcf5e128f9186c43c5b749be6afc18025e9bbeef8fd",
+      "bytes": 15427
+    },
+    "archive/empirical_chapter4.ipynb": {
+      "sha256": "fc524b7ec742eee0427329806ca7a1b3c26a4bb8aec5fa10dc2f89442fd0bc2d",
+      "bytes": 137885
+    },
+    "archive/evaluation_recovery_policy.v1.json": {
+      "sha256": "5f9020ab08bbd3d3c2f7e0e4a1d2ef227e58de0b88cf7fc794c807d39151be74",
+      "bytes": 1849
+    },
+    "archive/evaluation_supervisor_session1_status.json": {
+      "sha256": "193f095df0691046714e75127ac7b895760c15d8309d253bc05f804ff07aa624",
+      "bytes": 1710
+    },
+    "archive/requirements.analysis.txt": {
+      "sha256": "532e0231fee5b35f56f47bf3abf5c6c399b3abcf79394e37f56418243e0db54a",
+      "bytes": 110
+    },
+    "archive/requirements.api.txt": {
+      "sha256": "fddd0b5479af9b0e7ed2024a4de06880995672673ab660e71b4500987479c351",
+      "bytes": 509
+    },
+    "archive/review_terra_pilot.py": {
+      "sha256": "09a84e9e94a0c2fe5a118682447c33b0d835cfa876dc3f1509d5e4116f9e4073",
+      "bytes": 11329
+    },
+    "archive/run_terra_api.py": {
+      "sha256": "f2590b097ad87f6c5bd731836ed7a7c08273e714be8a6727b1ba293d8cbf97e5",
+      "bytes": 17709
+    },
+    "archive/supervise_terra_evaluation.py": {
+      "sha256": "ce9047a56582c5b7cd3c7baf7ce1b7a8ee35615a55a4e2a19854b5c1ef521e87",
+      "bytes": 9643
+    },
+    "archive/supervise_terra_evaluation.v2.py": {
+      "sha256": "da162199b87807f392f187ef747d4e4e10cd3fccb6c60f315776cbb74b031779",
+      "bytes": 10194
+    },
+    "archive/terra_api_amendment.json": {
+      "sha256": "352f4687d219d17938a702a30fab4b532ca6e368bdd812a767e8a1a0ac811c3f",
+      "bytes": 1713
+    },
+    "archive/terra_api_prices.json": {
+      "sha256": "68198afc7457ed40a4d4ae48cd4d894f1c5e4c05c8beeee7203cc60da425c7cd",
+      "bytes": 616
+    },
+    "billing_verification.jsonl": {
+      "sha256": "21fe413a28488caeb952b942fa8759f415174c9f79bb31a57144313a8dee269b",
+      "bytes": 4521
+    },
+    "completion_verification.json": {
+      "sha256": "cc12a12b27d7469fb5f811b467a3224109071f712d100a5a869d712d05dd7459",
+      "bytes": 417
+    },
+    "evaluation_audit.log": {
+      "sha256": "6d3dddff3aa3248209e73bf56f93025facd837c5be5aca3468cd0bc95eebb639",
+      "bytes": 387
+    },
+    "evaluation_authorization.json": {
+      "sha256": "5d89d4658d246ad16b033a68d04468e2f954390a2b6d7cb5aa3cb53a01e1d6f8",
+      "bytes": 523
+    },
+    "evaluation_completion.json": {
+      "sha256": "3627d4b6fcd0e2a01043a23528179a05f8ca14975988016a6001ad322dcf87a5",
+      "bytes": 20282
+    },
+    "evaluation_execution.log": {
+      "sha256": "ab0284fbfbcc185b1158a4ef0d624663278f84b8ac8940ab8868928afbcb962a",
+      "bytes": 6320
+    },
+    "evaluation_incidents.jsonl": {
+      "sha256": "09de0315da175caccf10cf7c31d4f3d941d1722892c066fa9419f19abcaf37f0",
+      "bytes": 2634
+    },
+    "evaluation_independent_checks.json": {
+      "sha256": "14c335489cec97a36969ad709e89517e507d8c0ca6bb0065cd1a519755a2c8ab",
+      "bytes": 718
+    },
+    "evaluation_launch.json": {
+      "sha256": "8dbd3bd752976dbbf9dc03003ecc441740d036c6320b8354f5c4ee84794b988c",
+      "bytes": 545
+    },
+    "evaluation_launches.jsonl": {
+      "sha256": "c71d15e400dd630850057945cde59d3e1aa4608086615372c928bb9cc5d7634d",
+      "bytes": 2803
+    },
+    "evaluation_recovery_events.jsonl": {
+      "sha256": "687e12720d59cac08acbfd85b8b50af914a56b340cf73b98691bc0c75b8432bb",
+      "bytes": 1264
+    },
+    "evaluation_recovery_policy.json": {
+      "sha256": "4f0049d98d535ffa98d751987f1e790dfca3028924480b327e83d36d20cf4616",
+      "bytes": 3460
+    },
+    "evaluation_request_ledger.jsonl": {
+      "sha256": "437ca354311283c063a813d3a79aed12d8fbea5c319d778e8bf85a998dca568d",
+      "bytes": 4282213
+    },
+    "evaluation_supervisor.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "evaluation_supervisor.log": {
+      "sha256": "17cd7f37e8f0b11ad465b3b1121d2ffd9413e3f1e298edcf418fe4099f5ec931",
+      "bytes": 546
+    },
+    "evaluation_supervisor_launch.json": {
+      "sha256": "57e837338324146c89210c521d5908cfbcf7c861cec7752604b170eb5b0fac8a",
+      "bytes": 503
+    },
+    "evaluation_supervisor_launches.jsonl": {
+      "sha256": "6ccdc327f6eee4001c10f0c80c09e59d8cb3bc6b912a07d1173e659f48a81ce6",
+      "bytes": 829
+    },
+    "evaluation_supervisor_status.json": {
+      "sha256": "90cfebd48cee3de3916ee8d5cc3867c28d0c0063f959bbfe3b9b2c958254693c",
+      "bytes": 1790
+    },
+    "execution_hold.json": {
+      "sha256": "60014c794e7bab4129818e0fe051ed11f476166bab8dc85836a1a4295ecf908c",
+      "bytes": 434
+    },
+    "manifest.json": {
+      "sha256": "f8ed5dd86f765086507db8e559d7157538006e93e7497ed9ec405532163ac2e7",
+      "bytes": 4600127
+    },
+    "manifest_hash.json": {
+      "sha256": "c071cf6bf738618ca0bb9146cb8429575cc5d357f93d4c58107a1344f2e6f34c",
+      "bytes": 83
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__five_enforced/responses.jsonl": {
+      "sha256": "3d52266fc85887761c42aa720b995334fa2ae63f61f4bc9b8bd731c3e1a2be64",
+      "bytes": 359217
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__five_enforced/submissions.jsonl": {
+      "sha256": "5cb14dd77a1b0aa757527e93a05065f4bd4fb51cd19445194e193046204a0258",
+      "bytes": 257032
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__zs_enforced/responses.jsonl": {
+      "sha256": "e1be501677edd455969cb6c009b3b374be03c9f78406e6fb66f88e25a08598fc",
+      "bytes": 341220
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__zs_enforced/submissions.jsonl": {
+      "sha256": "ef853597b7d0b1709850e484d0b36ef13a4ef738bd90669b7bb22520c50da120",
+      "bytes": 235372
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__zs_prompt_only/responses.jsonl": {
+      "sha256": "b614ccc7275199689f5ab8f540237cbe4f53a7735f1d0f0f66a42516ec91f7c9",
+      "bytes": 256599
+    },
+    "pilot/banking77_main_v1_terra_low_v1/api__zs_prompt_only/submissions.jsonl": {
+      "sha256": "325a6cb1d38e63cf3d13c55c198609acad7f09190fb9ccc4433f3955207922ed",
+      "bytes": 192912
+    },
+    "pilot/banking77_main_v1_terra_low_v1/resources.jsonl": {
+      "sha256": "4e6d798e4e1ccc4a4f5827f568f3ae2ac5fe3274ff347e018eab8d7061617c43",
+      "bytes": 1067
+    },
+    "pilot_artifact_checksums.json": {
+      "sha256": "e0e9648e04e16075d3fdab894e307e86784fb4871e3d9a41b7d8798e4411bfba",
+      "bytes": 5105
+    },
+    "pilot_authorization.json": {
+      "sha256": "b4f0b9b63d69caa3a8070b1df8cad509b320486ec5425af7b97463c12162caf6",
+      "bytes": 314
+    },
+    "pilot_execution.log": {
+      "sha256": "7e294052e1be729cdbb81088b2391c94c9943f5bcb0b8be7c74cceeabc509bf5",
+      "bytes": 637
+    },
+    "pilot_review.log": {
+      "sha256": "bfd5d64a7f05c4947869176d3c6369eb168ae6e75669986b8d48f99e670c34a7",
+      "bytes": 2364
+    },
+    "runner.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "setup_access_check.json": {
+      "sha256": "8625593068ba64990a28915bd54d4e9ea647b3ea9e55337b7bd8298d27faf9bf",
+      "bytes": 114
+    },
+    "setup_verification.json": {
+      "sha256": "29fe00fd36f05e4f95c3d50e9690733ba9a59fd04253e4eb7703489c0fceef05",
+      "bytes": 16356
+    },
+    "technical_review.json": {
+      "sha256": "eb363ee9e8f57635024179ae020dac609c1de5754bdd8d3ebbb143960645fc52",
+      "bytes": 2382
+    },
+    "technical_review_evidence.json": {
+      "sha256": "449c4b16bae53763e86cfa5fe110a7c8362205ec29f8d5c4bb74f6f105cfffc3",
+      "bytes": 42074
+    },
+    "test/banking77_main_v1_terra_low_v1/api__five_enforced/responses.jsonl": {
+      "sha256": "029e51f3fc9e95ce52d707f5e0db5616fb358ac91e7a55b61694f1e7712997a6",
+      "bytes": 73160279
+    },
+    "test/banking77_main_v1_terra_low_v1/api__five_enforced/submissions.jsonl": {
+      "sha256": "bc1eb17f28948faa7edc775df226f34bc61dbc6eb40d694ee3d10a17b3867356",
+      "bytes": 52242115
+    },
+    "test/banking77_main_v1_terra_low_v1/api__zs_enforced/responses.jsonl": {
+      "sha256": "16806da9108eeef192f68f3153d91e1eb5db3c52e339205233127beffe0290bc",
+      "bytes": 69691322
+    },
+    "test/banking77_main_v1_terra_low_v1/api__zs_enforced/submissions.jsonl": {
+      "sha256": "c09c49267c9579d5ee4476d3bcc520331995730595200669c61abcc3262830dd",
+      "bytes": 47837554
+    },
+    "test/banking77_main_v1_terra_low_v1/api__zs_prompt_only/responses.jsonl": {
+      "sha256": "4dd1eac6235ac2dcbcab00f5df5085a848142ce435f744d9988d5edca7b1b64d",
+      "bytes": 52820812
+    },
+    "test/banking77_main_v1_terra_low_v1/api__zs_prompt_only/submissions.jsonl": {
+      "sha256": "9008166abde5847c0e602fc7b6239c9eacd00335d4b79e1aaa4c0b70d3414a5a",
+      "bytes": 39203313
+    },
+    "test/banking77_main_v1_terra_low_v1/resources.jsonl": {
+      "sha256": "d544dd1a00fcd29f400e6fc4d086ecdb5bfc164c1e67dc80d9a1e77da14cc91c",
+      "bytes": 2494
+    },
+    "tests.log": {
+      "sha256": "0f349be37a5c1007fb436b626a823792ecf695ba1e3723bab97a664062240771",
+      "bytes": 2226
+    }
+  }
+}

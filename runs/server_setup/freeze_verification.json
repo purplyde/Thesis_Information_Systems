@@ -1,0 +1,11 @@
+{
+  "frozen_protocol_verified": true,
+  "protocol_sha256": "2a1551271895427fa557aea6aff221d677bc2bc5a020c064588fd0267c2b3c2f",
+  "case_count": 4067,
+  "banking_oos_count": 24,
+  "profile_count": 33,
+  "enabled_executable_profiles": 30,
+  "test_inference_started": false,
+  "commercial_api_enabled": false,
+  "missing_metadata_serialized_as": "null"
+}

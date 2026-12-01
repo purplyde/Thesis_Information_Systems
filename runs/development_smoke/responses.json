@@ -1,0 +1,407 @@
+[
+  {
+    "sample_id": "banking77_train_00005",
+    "condition": "zs_enforced",
+    "reference": "card_arrival",
+    "raw": "{\n  \"intent\": \"order_physical_card\"\n}",
+    "valid": true,
+    "correct": false,
+    "elapsed_s": 0.5201328168623149,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"intent\": \"order_physical_card\"\n}"
+          }
+        }
+      ],
+      "created": 1791233403,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1397,
+        "total_tokens": 1409,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-ZnY6uralVVuYA6Mj4JoFwkmHmpPBu2oo",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1397,
+        "prompt_ms": 383.188,
+        "prompt_per_token_ms": 0.27429348604151754,
+        "prompt_per_second": 3645.7300332995815,
+        "predicted_n": 12,
+        "predicted_ms": 118.954,
+        "predicted_per_token_ms": 10.814,
+        "predicted_per_second": 92.47272054743851
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00006",
+    "condition": "zs_enforced",
+    "reference": "card_arrival",
+    "raw": "{\n  \"intent\": \"card_arrival\"\n}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.457422505132854,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"intent\": \"card_arrival\"\n}"
+          }
+        }
+      ],
+      "created": 1791233404,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1398,
+        "total_tokens": 1410,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-T07aeBzEy4MYkZrUh7ok3N0wOca11kYB",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1398,
+        "prompt_ms": 338.321,
+        "prompt_per_token_ms": 0.24200357653791132,
+        "prompt_per_second": 4132.170335273305,
+        "predicted_n": 12,
+        "predicted_ms": 110.602,
+        "predicted_per_token_ms": 10.054727272727273,
+        "predicted_per_second": 99.45570604509864
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00012",
+    "condition": "zs_enforced",
+    "reference": "card_arrival",
+    "raw": "{\n  \"intent\": \"card_arrival\"\n}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.37020216695964336,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"intent\": \"card_arrival\"\n}"
+          }
+        }
+      ],
+      "created": 1791233404,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1396,
+        "total_tokens": 1408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-Om2VuwZTyjvOsPUOhWxMIymGbQWWwyEa",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1396,
+        "prompt_ms": 276.497,
+        "prompt_per_token_ms": 0.1980637535816619,
+        "prompt_per_second": 5048.879373013088,
+        "predicted_n": 12,
+        "predicted_ms": 85.525,
+        "predicted_per_token_ms": 7.775,
+        "predicted_per_second": 128.61736334405145
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00005",
+    "condition": "five_enforced",
+    "reference": "card_arrival",
+    "raw": "{\"intent\": \"card_arrival\"}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.4715662160888314,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"intent\": \"card_arrival\"}"
+          }
+        }
+      ],
+      "created": 1791233405,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 1583,
+        "total_tokens": 1592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-FXafiDDhqvXdjH72ZrklrCnPM0AsBvtV",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1583,
+        "prompt_ms": 372.14,
+        "prompt_per_token_ms": 0.235085281111813,
+        "prompt_per_second": 4253.775460848068,
+        "predicted_n": 9,
+        "predicted_ms": 84.888,
+        "predicted_per_token_ms": 10.611,
+        "predicted_per_second": 94.24182452172273
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00006",
+    "condition": "five_enforced",
+    "reference": "card_arrival",
+    "raw": "{\"intent\": \"card_arrival\"}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.485777887981385,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"intent\": \"card_arrival\"}"
+          }
+        }
+      ],
+      "created": 1791233405,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 1584,
+        "total_tokens": 1593,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-dyQgAqOfh0pAr0SzxTmZiZb3ltNclwOY",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1584,
+        "prompt_ms": 384.322,
+        "prompt_per_token_ms": 0.24262752525252526,
+        "prompt_per_second": 4121.543913697368,
+        "predicted_n": 9,
+        "predicted_ms": 91.968,
+        "predicted_per_token_ms": 11.496,
+        "predicted_per_second": 86.98677800974252
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00012",
+    "condition": "five_enforced",
+    "reference": "card_arrival",
+    "raw": "{\"intent\": \"card_arrival\"}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.4787316620349884,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"intent\": \"card_arrival\"}"
+          }
+        }
+      ],
+      "created": 1791233405,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 1582,
+        "total_tokens": 1591,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-u1wqN6i8LRVXRjZcufttuBxjkJb15mhW",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1582,
+        "prompt_ms": 381.476,
+        "prompt_per_token_ms": 0.24113527180783817,
+        "prompt_per_second": 4147.049879940022,
+        "predicted_n": 9,
+        "predicted_ms": 87.776,
+        "predicted_per_token_ms": 10.972,
+        "predicted_per_second": 91.14108640174992
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00005",
+    "condition": "zs_prompt_only",
+    "reference": "card_arrival",
+    "raw": "```\n{\n  \"intent\": \"card_arrival\"\n}\n```",
+    "valid": false,
+    "correct": false,
+    "elapsed_s": 0.481535485945642,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```\n{\n  \"intent\": \"card_arrival\"\n}\n```"
+          }
+        }
+      ],
+      "created": 1791233406,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 1397,
+        "total_tokens": 1412,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-rFypJmt7z8awhCzDNbNVmdaWEd0Gb1f3",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1397,
+        "prompt_ms": 326.509,
+        "prompt_per_token_ms": 0.23372154617036509,
+        "prompt_per_second": 4278.595689552202,
+        "predicted_n": 15,
+        "predicted_ms": 146.908,
+        "predicted_per_token_ms": 10.49342857142857,
+        "predicted_per_second": 95.29773735943584
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00006",
+    "condition": "zs_prompt_only",
+    "reference": "card_arrival",
+    "raw": "{\n  \"intent\": \"card_arrival\"\n}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.45300052990205586,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"intent\": \"card_arrival\"\n}"
+          }
+        }
+      ],
+      "created": 1791233406,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1398,
+        "total_tokens": 1410,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-mgHsbYMr1fTXqwkLq9Cm1ZBjun0uBVFP",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1398,
+        "prompt_ms": 328.582,
+        "prompt_per_token_ms": 0.23503719599427753,
+        "prompt_per_second": 4254.645720094223,
+        "predicted_n": 12,
+        "predicted_ms": 115.951,
+        "predicted_per_token_ms": 10.540999999999999,
+        "predicted_per_second": 94.86765961483731
+      }
+    }
+  },
+  {
+    "sample_id": "banking77_train_00012",
+    "condition": "zs_prompt_only",
+    "reference": "card_arrival",
+    "raw": "{\n  \"intent\": \"card_arrival\"\n}",
+    "valid": true,
+    "correct": true,
+    "elapsed_s": 0.4474714200478047,
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\n  \"intent\": \"card_arrival\"\n}"
+          }
+        }
+      ],
+      "created": 1791233407,
+      "model": "/home/RDC/akdaghav/CodeMA/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "system_fingerprint": "b1-7049ff0",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 1396,
+        "total_tokens": 1408,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "id": "chatcmpl-CJXGjJvk0sWio9H8UEpbdfN6Ae3Q9I0v",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1396,
+        "prompt_ms": 327.878,
+        "prompt_per_token_ms": 0.2348696275071633,
+        "prompt_per_second": 4257.681210694222,
+        "predicted_n": 12,
+        "predicted_ms": 111.359,
+        "predicted_per_token_ms": 10.123545454545454,
+        "predicted_per_second": 98.77962266184143
+      }
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "base_commit": "7049ff0cbeb1f5ead231de4522af6b75d8d773c0",
+  "patch": "config/backend_patches/gptoss-final-format-header.patch",
+  "patch_sha256": "cc66412ed0e6db344ac02718e969d943cb6ed897ac6849d7cd08330096552c42",
+  "parser_change": "Accept optional native final formatting header in unconstrained answers, without output-content validation or generation grammar.",
+  "build_status": "CUDA architecture 75 llama-server and native test-chat built successfully",
+  "regression_status": "Native GPT-OSS template tests pass, including exact formerly rejected header and unchanged JSON payload",
+  "binary_sha256": "de29f8a32c62d8e5e6d5df41a6a4356e8e69385374cd7b872b780d80340b97cd"
+}

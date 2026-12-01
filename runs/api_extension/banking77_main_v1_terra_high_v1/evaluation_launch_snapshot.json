@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-10-28T14:09:30.029551+00:00",
+  "record_type": "Historical full-evaluation launch snapshot; use journals and watcher for live counts.",
+  "planned_test_attempts": 12201,
+  "pilot_technical_review_passed": true,
+  "manifest_sha256": "3d88e8166151a235bc230294bfe44d19817b9188670f7926a94aac64d9b2699e",
+  "technical_review_sha256": "85589997ba0e1b8ed28b8ae291afbb2e7ab6c45a828b823efe9d368e0a5a7a38",
+  "source_sha256": {
+    "scripts/run_terra_high_api.py": "c3fa3ebececf67c611b8e6158ed0cb3ea1838a60c2264413b439663afa12c676",
+    "scripts/supervise_terra_high_evaluation.py": "00c787f0486836c5a8e66b0698e8d8682bbdf67f4f19dfda4364bfdb3b52c85d",
+    "scripts/finalize_terra_high.py": "282e13346428a748a5cb185942365a0e1e97ff8bd1b957a56dabe68bd8626f7e",
+    "scripts/watch_terra_high_progress.py": "7c4a7bceeb8da18a8725da7e287efb8b0ca4d7958350693a66ce31e0e46a8fc3"
+  },
+  "offline_finalizer_checks": "Two isolated mock checks passed: stopped execution does not audit; completed execution audits with network blocked.",
+  "preserved": "Original local, Terra-low and Sol artifacts; high frozen inputs and execution limits."
+}

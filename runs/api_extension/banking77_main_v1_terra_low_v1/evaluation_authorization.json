@@ -1,0 +1,9 @@
+{
+  "authorized_at": "2026-10-27T19:35:20.826412+00:00",
+  "user_order": "do that and then, start the full terra evaluation",
+  "scope": "Full GPT-6.1 Terra low evaluation: 4067 frozen test cases under each of three conditions, 12201 first-attempt requests total. No local-model reruns.",
+  "pilot_archive_commit": "25aecc1a48293c83b34ddb676fdc833839c60d84",
+  "pilot_archive_pushed_to": "origin/main",
+  "manifest_sha256": "f8ed5dd86f765086507db8e559d7157538006e93e7497ed9ec405532163ac2e7",
+  "automatic_retries": false
+}

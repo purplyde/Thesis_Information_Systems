@@ -1,0 +1,1 @@
+{"at": "2026-10-08T00:32:33.004492+00:00", "condition_duration_s": 26.80420382414013, "device_energy_estimate_wh": 3.454406153042578, "device_memory_peak_mib": 58666.0, "device_power_peak_w": 521.5, "new_attempts": 20, "process_tree_rss_peak_bytes": 699518976, "profile": "phi4:five_enforced", "sample_interval_s": 0.5, "scope": "process tree RSS; device-wide NVIDIA telemetry"}

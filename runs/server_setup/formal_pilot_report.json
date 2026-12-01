@@ -1,0 +1,543 @@
+{
+  "purpose": "20-case validation pilot; not final accuracy estimates",
+  "completed_profiles": [
+    {
+      "profile": "encoder_42:encoder",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "llama32:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 9,
+      "outcomes": {
+        "valid_incorrect": 11,
+        "valid_correct": 9
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "llama32:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 10,
+      "outcomes": {
+        "valid_incorrect": 10,
+        "valid_correct": 10
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "llama32:zs_prompt_only",
+      "requests": 20,
+      "valid": 14,
+      "correct": 6,
+      "outcomes": {
+        "valid_incorrect": 8,
+        "json_parse_failure": 3,
+        "valid_correct": 6,
+        "schema_violation": 3
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "gptoss:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "gptoss:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "gptoss:zs_prompt_only",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "ministral3:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 16,
+      "outcomes": {
+        "valid_correct": 16,
+        "valid_incorrect": 4
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "ministral3:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 15,
+      "outcomes": {
+        "valid_correct": 15,
+        "valid_incorrect": 5
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "ministral3:zs_prompt_only",
+      "requests": 20,
+      "valid": 0,
+      "correct": 0,
+      "outcomes": {
+        "json_parse_failure": 20
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "phi4:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 16,
+      "outcomes": {
+        "valid_incorrect": 4,
+        "valid_correct": 16
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "phi4:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 17,
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "phi4:zs_prompt_only",
+      "requests": 20,
+      "valid": 0,
+      "correct": 0,
+      "outcomes": {
+        "json_parse_failure": 20
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "magistral:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 17,
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "magistral:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "magistral:zs_prompt_only",
+      "requests": 20,
+      "valid": 20,
+      "correct": 17,
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "qwen38:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "qwen38:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "qwen38:zs_prompt_only",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "muse:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "muse:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "muse:zs_prompt_only",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "exaone4:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 18,
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "exaone4:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "exaone4:zs_prompt_only",
+      "requests": 20,
+      "valid": 14,
+      "correct": 12,
+      "outcomes": {
+        "json_parse_failure": 6,
+        "valid_incorrect": 2,
+        "valid_correct": 12
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "scout:zs_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "scout:five_enforced",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    },
+    {
+      "profile": "scout:zs_prompt_only",
+      "requests": 20,
+      "valid": 20,
+      "correct": 19,
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "technical_checks_passed": true,
+      "checks": {
+        "load_and_memory": true,
+        "full_prompt_delivery": true,
+        "enforcement_support": true,
+        "termination": true,
+        "logging": true,
+        "token_accounting": true
+      }
+    }
+  ],
+  "pending_profiles": [],
+  "all_local_pilots_reviewed": true,
+  "freeze_performed": false,
+  "test_evaluation_performed": false,
+  "api_calls": 0
+}

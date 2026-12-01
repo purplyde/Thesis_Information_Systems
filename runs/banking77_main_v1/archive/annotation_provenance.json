@@ -1,0 +1,21 @@
+{
+  "method": "Claude proposals followed by one human review of every entry",
+  "blind_consistency_performed": false,
+  "independent_human_validation": false,
+  "reviewer": "H.A.",
+  "rows": 1100,
+  "approved_entries": 1088,
+  "changed_entries": 12,
+  "imported_at": "2026-10-07T23:48:19+02:00",
+  "source_review_path": "/Users/havin/Desktop/first_pass_claude_review.csv",
+  "first_pass_sha256": "872d749e18f5bfe0b097196c85c52a5938e0640954f041699f9d5d14906f91ba",
+  "archived_files_sha256": {
+    "data/annotation/first_pass.csv": "872d749e18f5bfe0b097196c85c52a5938e0640954f041699f9d5d14906f91ba",
+    "data/annotation/import_evidence/claude_review_156ade251b52378a541fab05e6e7c1db0a5d598cd5f761fe0221c01020b64810.csv": "156ade251b52378a541fab05e6e7c1db0a5d598cd5f761fe0221c01020b64810",
+    "data/annotation/import_evidence/first_pass_before_import_e1a359eb6b340757c1d93c50fa99ed9613983001364e1859855a7839c3783ed1.csv": "e1a359eb6b340757c1d93c50fa99ed9613983001364e1859855a7839c3783ed1",
+    "data/annotation/import_evidence/first_pass_claude_proposals_ac63be1a3f6c2f310b5e814a71ff989f0af21b48f91a43547bd4fcd16c5af8cd.csv": "ac63be1a3f6c2f310b5e814a71ff989f0af21b48f91a43547bd4fcd16c5af8cd",
+    "data/annotation/import_evidence/first_pass_claude_proposals_manifest_0fddff5ddf2de03433b746290c187cc1a1514f41677766094d789367130bed19.json": "0fddff5ddf2de03433b746290c187cc1a1514f41677766094d789367130bed19",
+    "data/annotation/import_evidence/first_pass_claude_review_history_74c2ae95dfddc47169fb22c314343c175b5b38ae93b0ad83089219717c9f35cf.jsonl": "74c2ae95dfddc47169fb22c314343c175b5b38ae93b0ad83089219717c9f35cf"
+  },
+  "limitation": "No repeated blind assessment or independent agreement estimate; anchoring and annotation errors may remain."
+}

@@ -1,0 +1,95 @@
+{
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "high",
+  "profiles": {
+    "api:zs_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 19,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 11
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 19,
+        "valid_incorrect": 1
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.8190427504887339,
+      "p95_latency_s": 5.002638587195543,
+      "responses_sha256": "eb11e786b06fdddfd446f057223063573e1faa5b16d4a0fb58fe5ff525f044b2",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.0098628
+    },
+    "api:five_enforced": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 17,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 9
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 17,
+        "valid_incorrect": 3
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.6357098124863114,
+      "p95_latency_s": 3.932219247933245,
+      "responses_sha256": "25760463b73aa2dcaeb768493649f522557fb308d301a702ef8980c43ecf4bfe",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.011445
+    },
+    "api:zs_prompt_only": {
+      "n": 20,
+      "unique_submissions": 20,
+      "provider_completed_n": 20,
+      "valid_n": 20,
+      "correct_n": 18,
+      "by_scope": {
+        "in": {
+          "n": 12,
+          "correct_n": 10
+        },
+        "oos": {
+          "n": 8,
+          "correct_n": 8
+        }
+      },
+      "outcomes": {
+        "valid_correct": 18,
+        "valid_incorrect": 2
+      },
+      "returned_models": [
+        "gpt-6.1-terra"
+      ],
+      "median_latency_s": 1.3108482499956153,
+      "p95_latency_s": 3.5644133080582843,
+      "responses_sha256": "64e3abd4ee6138c08f8c8f8355d8eef1c89176b40eebbf38074b4d59005114b8",
+      "usage_missing_n": 0,
+      "known_cost_usd_before_tax": 0.008464600000000001
+    }
+  },
+  "known_cost_usd_before_tax": 0.029772400000000004,
+  "technical_review_passed": true
+}

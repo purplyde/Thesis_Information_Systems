@@ -1,0 +1,34 @@
+test_autosave_draft_and_complete_preserves_source_and_other_rows (test_annotation_app.AnnotationAppTests.test_autosave_draft_and_complete_preserves_source_and_other_rows) ... ok
+test_berlin_seasonal_offset (test_annotation_app.AnnotationAppTests.test_berlin_seasonal_offset) ... ok
+test_import_preserves_evidence_and_human_review_time (test_annotation_app.AnnotationAppTests.test_import_preserves_evidence_and_human_review_time) ... ok
+test_import_rejects_bad_identity_before_writing (test_annotation_app.AnnotationAppTests.test_import_rejects_bad_identity_before_writing) ... ok
+test_invalid_nearest_rejected (test_annotation_app.AnnotationAppTests.test_invalid_nearest_rejected) ... ok
+test_position_persists_without_annotating (test_annotation_app.AnnotationAppTests.test_position_persists_without_annotating) ... ok
+test_read_does_not_change_csv_or_expose_previous_annotations (test_annotation_app.AnnotationAppTests.test_read_does_not_change_csv_or_expose_previous_annotations) ... ok
+test_stale_save_rejected (test_annotation_app.AnnotationAppTests.test_stale_save_rejected) ... ok
+test_unsupported_all_domains_allow_no_meaningful_nearest (test_annotation_app.AnnotationAppTests.test_unsupported_all_domains_allow_no_meaningful_nearest) ... ok
+test_missing_or_unknown_nearest_is_not_silently_accepted (test_annotation_contract.AnnotationContractTests.test_missing_or_unknown_nearest_is_not_silently_accepted) ... ok
+test_overlapping_and_ambiguous_scope_require_a_real_label (test_annotation_contract.AnnotationContractTests.test_overlapping_and_ambiguous_scope_require_a_real_label) ... ok
+test_rationale_and_traceability_are_still_required (test_annotation_contract.AnnotationContractTests.test_rationale_and_traceability_are_still_required) ... ok
+test_unrelated_unsupported_can_have_no_meaningful_nearest_intent (test_annotation_contract.AnnotationContractTests.test_unrelated_unsupported_can_have_no_meaningful_nearest_intent) ... ok
+test_unsupported_banking_and_uncertain_can_have_no_meaningful_nearest (test_annotation_contract.AnnotationContractTests.test_unsupported_banking_and_uncertain_can_have_no_meaningful_nearest) ... ok
+test_coverage_discloses_skip_and_keeps_saved_api_results (test_api_switch.ApiSwitchTests.test_coverage_discloses_skip_and_keeps_saved_api_results) ... ok
+test_default_and_direct_api_guards (test_api_switch.ApiSwitchTests.test_default_and_direct_api_guards) ... ok
+test_deferred_api_requires_review_before_first_api_evaluation (test_api_switch.ApiSwitchTests.test_deferred_api_requires_review_before_first_api_evaluation) ... ok
+test_evaluation_toggle_and_saved_request_reuse (test_api_switch.ApiSwitchTests.test_evaluation_toggle_and_saved_request_reuse) ... ok
+test_local_freeze_defers_api_pilot_without_removing_roster (test_api_switch.ApiSwitchTests.test_local_freeze_defers_api_pilot_without_removing_roster) ... ok
+test_pilot_off_preserves_existing_api_review_then_on_schedules_api (test_api_switch.ApiSwitchTests.test_pilot_off_preserves_existing_api_review_then_on_schedules_api) ... ok
+test_switch_can_change_without_changing_frozen_code_hash (test_api_switch.ApiSwitchTests.test_switch_can_change_without_changing_frozen_code_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.306s
+
+OK
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+GPT-6.1 Sol skipped by execution switch; saved API results remain available for analysis.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+All enabled executable profiles completed; skipped, unavailable and unresolved configurations remain in the roster.
+Protocol frozen: /tmp/tmpbanl1n1q/runs/fixture/protocol.json
+Pilot completed. Inspect logs and complete technical checks: /tmp/tmph94j7qw3/runs/pilot/technical_review_initial.json
+Pilot completed. Inspect logs and complete technical checks: /tmp/tmph94j7qw3/runs/pilot/technical_review_initial.json

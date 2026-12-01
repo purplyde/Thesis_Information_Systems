@@ -1,0 +1,15 @@
+{
+  "id": "magistral",
+  "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+  "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+  "gated": false,
+  "files": [
+    {
+      "name": "mistralai_Magistral-Small-2506-Q4_K_M.gguf",
+      "size": 14333910880,
+      "sha256": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+    }
+  ],
+  "cache_path": "/home/RDC/akdaghav/SCRATCH/codema-models/magistral",
+  "verified_at": 1791419732.2678835
+}

@@ -1,0 +1,14 @@
+{
+  "upstream": "mistralai/Magistral-Small-2506",
+  "upstream_revision": "ad2fce5b4113139e1877dcadfd826c9262ad8e8c",
+  "artifact": {
+    "repo": "bartowski/mistralai_Magistral-Small-2506-GGUF",
+    "revision": "dbf2f0bcf878662f61035a89542d10bc8fdca801",
+    "files": [
+      "mistralai_Magistral-Small-2506-Q4_K_M.gguf"
+    ]
+  },
+  "sha256": {
+    "/home/RDC/akdaghav/SCRATCH/codema-models/magistral/mistralai_Magistral-Small-2506-Q4_K_M.gguf": "b681b81ba30238b7654db77b4b3afa7b0f6226c84d8bbd5a5dfb1a5a3cb95816"
+  }
+}

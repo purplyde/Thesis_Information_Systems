@@ -1,0 +1,37 @@
+{
+  "release_id": 416395259,
+  "release_url": "https://github.com/purplyde/CodeMA/releases/tag/codema-trained-encoder-snapshot-2026-10-18",
+  "files": {
+    "seed_13": {
+      "asset_id": 653257731,
+      "bytes": 1740611956,
+      "sha256": "0555dc50f639eea235181bdab3b18b9b261a02f890e41eb1f3a6b460ca37be27",
+      "download_verified": true
+    },
+    "seed_42": {
+      "asset_id": 653263641,
+      "bytes": 1740611956,
+      "sha256": "864979d4370104d32339777b665b04016c00fe902f41bedb1c02676d6bdb0fab",
+      "download_verified": true
+    },
+    "seed_2026": {
+      "asset_id": 653269431,
+      "bytes": 1740611956,
+      "sha256": "cbe6819867820c2710521423d1482acf4fef1c4d47ea8b5bf541ef146a869467",
+      "download_verified": true
+    },
+    "search_lr_1e-05": {
+      "asset_id": 653275410,
+      "bytes": 1740611956,
+      "sha256": "b7bfa44b71571fa14c4a38ba3a0fbf3d11779ef832d74285fca2ece4a21762db",
+      "download_verified": true
+    },
+    "search_lr_2e-05": {
+      "asset_id": 653282879,
+      "bytes": 1740611956,
+      "sha256": "ecd87e5b0d2b5a00c9d5572ff0c1abc3bc604cdfbf4ad8e3f07e33206141081d",
+      "download_verified": true
+    }
+  },
+  "complete": true
+}
