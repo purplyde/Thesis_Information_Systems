@@ -26,21 +26,11 @@
 
 ## Summary
 
-Classification accuracy alone cannot tell a bank whether a router rejects unsupported
-requests or delivers decisions on time. The thesis uses Task-Technology Fit to organise
-banking requirements into a matrix and evaluates 36 configurations on routing customer
-queries to the 77 BANKING77 intents and rejecting queries no intent covers: nine local
-generative models, the commercial model GPT-6.1 Terra at two reasoning levels, and a
-DeBERTa-v3-large encoder fine-tuned with three seeds. Generative configurations vary the
-prompt examples and whether the JSON output format is enforced.
+When a bank sends a customer’s request to the wrong service, someone has to redirect it and the customer waits longer for help. Some requests are difficult to route because they use familiar banking terms to ask about services the routing system does not cover. A system may classify most supported requests correctly but still send customers to a service that cannot help them.
 
-DeBERTa routed 91.10% of supported requests correctly on average with a median response
-time of 32 ms. With five examples and enforced JSON, the local GPT-OSS 120B beat Terra (low
-reasoning) by 4.25 percentage points on supported requests, but its median response time of
-17.4 s exceeds the longest deadline of five seconds. No configuration qualified for
-automatic routing: every generative configuration missed the 90% accuracy target, and
-DeBERTa's confidence threshold alone cannot meet both the false-rejection and the
-banking-rejection criterion.
+This thesis aims to help banks assess whether a routing system can correctly assign supported requests, recognize unsupported ones and return its decision on time in a format the next system can read. It uses Task-Technology Fit to turn these requirements into evaluation criteria. The same tests are applied to locally hosted generative models, a commercial language model and a fine-tuned encoder so that a bank can compare their performance under the same conditions.
+
+No configuration met all the criteria for automatic routing. Even without a time limit, none of the generative configurations met the accuracy requirement for supported requests. The encoder correctly routed 91.1% of supported requests on average and had the shortest median response time. However, no adjustment to its decision threshold could meet both rejection criteria in this evaluation. Before automating routing, a bank should test how often a system turns away requests it could handle and how often it assigns unsupported requests to a service that cannot help.
 
 **Keywords**: intent classification, large language models, small language models,
 banking, out-of-scope detection, Task-Technology Fit, structured output, BANKING77
@@ -104,9 +94,8 @@ Open [empirical_chapter4.ipynb](empirical_chapter4.ipynb) from the repository ro
 Every step checks for saved results first and only runs what is missing. All results are in
 the repository, so a fresh clone shows them without running any model. **Run All** therefore
 does not repeat the study. A complete new run requires moving the saved run records under
-`runs/` aside first. Paid API calls are
-off unless `ALLOW_PAID_API_CALLS = True` is set in the notebook. The full local evaluation
-took about 10 days on one GPU.
+`runs/` aside first. Paid API calls are off unless `ALLOW_PAID_API_CALLS = True` is set in
+the notebook. The full local evaluation took about 10 days on one GPU.
 
 The frozen study code is in [chapter4_frozen.py](chapter4_frozen.py), moved verbatim from
 the original notebook. [frozen_source.py](frozen_source.py) checks it against the code
@@ -148,8 +137,7 @@ exports. Every saved run can be re-checked offline without any model, for exampl
 
 ## Results
 
-Five-example prompt with enforced JSON (the setting compared in the summary) and the three
-encoder seeds. Accuracy, macro-F1 and false rejection refer to the 3,080 supported test
+Five-example prompt with enforced JSON and the three encoder seeds. Accuracy, macro-F1 and false rejection refer to the 3,080 supported test
 queries. OOS recall refers to 987 unsupported CLINC150 queries, of which 24 concern banking.
 Synthetic counts rejections of the 98 unsupported synthetic banking requests.
 
